@@ -1,6 +1,6 @@
 # Wstęp: Bazy danych
 
-* [bazy danych](bazydanych)
+* [bazy danych](Bazy danych)
  * [Bazy danych - ćwiczenia](Bazy danych - ćwiczenia)
 
 # Chemoinformatyka
