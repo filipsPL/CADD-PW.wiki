@@ -57,9 +57,3 @@
 * https://www.ebi.ac.uk/chembl/drugstore
 * http://www.drugbank.ca/
 * http://bidd.nus.edu.sg/group/ttd/ttd.asp
-
-# ADMET
-
-* http://humanmetabolism.org/
-* http://lmmd.ecust.edu.cn:8000/ - A comprehensive source and free tool for evaluating chemical ADMET properties
-* http://tox.charite.de/tox/ - a webserver for the prediction of oral toxicities of small molecules in rodents! 
