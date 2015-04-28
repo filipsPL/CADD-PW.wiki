@@ -1,3 +1,1 @@
-
-***
-(copyrights and copylefts: Filip Stefaniak)
+Computer Aided Drug Design @ Politechnika Warszawska, Filip Stefaniak
