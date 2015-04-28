@@ -1,7 +1,26 @@
-# Bazy danych
+# Wstęp: Bazy danych
 
 * [bazy danych](bazydanych)
  * [ćwiczenia](bazy_cwiczenia)
+
+# Chemoinformatyka
+* Rysowanie struktur chemicznych
+* Konwersja struktur chemicznych 
+* Optymalizacja geometrii 
+* Podobieństwo cząsteczek chemicznych:
+ 1. fingerprinty 
+ 1. farmakofory 
+ 1. inne 
+
+# Bioinformatyka
+* Baza PDB
+* PyMOL
+* Modelowanie homologiczne
+* Dokowanie
+
+# ADMET
+* osiris
+* ToxTree
 
 # Notatki
 * [notatki](bazy_notatki)
