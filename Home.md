@@ -22,8 +22,8 @@
 * Dokowanie
 
 # ADMET
-* osiris
-* ToxTree
+* [ADMET](admet)
+* Ćwiczenia
 
 # Notatki
 * [notatki](bazy_notatki)
