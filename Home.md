@@ -1,7 +1,7 @@
 # Wstęp: Bazy danych
 
 * [bazy danych](bazydanych)
- * [ćwiczenia](bazydanych/Bazy danych - ćwiczenia)
+ * [Bazy danych - ćwiczenia](Bazy danych - ćwiczenia)
 
 # Chemoinformatyka
 * Rysowanie struktur chemicznych
