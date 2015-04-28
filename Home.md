@@ -6,7 +6,10 @@
 # Chemoinformatyka
 * Rysowanie struktur chemicznych
 * Konwersja struktur chemicznych 
-* Optymalizacja geometrii 
+* Optymalizacja geometrii
+
+## KNIME
+* Podstawy
 * Podobieństwo cząsteczek chemicznych:
  1. fingerprinty 
  1. farmakofory 
