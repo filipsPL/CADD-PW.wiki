@@ -1,4 +1,7 @@
-# Wstęp: Bazy danych
+# Wstęp
+* [Informacje, kontakt](Informacje)
+
+# Bazy danych
 
 * [bazy danych](Bazy-danych)
  * [Bazy danych - ćwiczenia](Bazy danych - ćwiczenia)
