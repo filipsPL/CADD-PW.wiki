@@ -1,6 +1,10 @@
 
-![Not fb](https://static.fsf.org/nosvn/no-facebook-me.png)
+***
 
+![Not fb](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/notFB.png)
 
-[PhD comics](http://www.phdcomics.com/comics/archive/phd042215s.gif)
+***
+
+![PhD comics](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/phd042215s.gif)
+(Source: http://phdcomics.com/)
 
