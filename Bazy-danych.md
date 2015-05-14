@@ -53,6 +53,8 @@
 * http://www.bindingdb.org/bind/index.jsp
 * http://zinc.docking.org/
 
+* http://www.swissbioisostere.ch/ - baza izosterów
+
 ## Leki
 * https://www.ebi.ac.uk/chembl/drugstore
 * http://www.drugbank.ca/
