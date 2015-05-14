@@ -28,7 +28,7 @@
 
 # ADMET
 * [ADMET](admet)
-* Ćwiczenia
+* [Ćwiczenia](admet_cwiczenia)
 
 # Notatki
 * [notatki](bazy_notatki)
