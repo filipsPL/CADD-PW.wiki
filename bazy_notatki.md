@@ -6,7 +6,7 @@
 # Ciekawe narzędzia
 
 ### Dokowania
-* idock: https://github.com/HongjianLi/idock
+* idock: https://github.com/HongjianLi/idock (ale się nie kompiluje) 
 * rdock
 
 ### Inne
