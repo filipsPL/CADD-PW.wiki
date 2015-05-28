@@ -16,3 +16,4 @@
 
 * generowanie konformacji: Multiconf-DOCK - ready to use
 
+* http://dunbrack.fccc.edu/scwrl4/ - SCWRL 4.0, as Stephane suggested. Optimize the mutated residues and all contacting residues, leave the rest untouched
