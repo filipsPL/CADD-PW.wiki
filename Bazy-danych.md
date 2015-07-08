@@ -8,6 +8,7 @@
 * google patents: http://www.google.com/patents
 * espace net: http://worldwide.espacenet.com/
   * depatis net: https://depatisnet.dpma.de
+* WIPO: https://patentscope.wipo.int/search/en/search.jsf
 
 
 # Sekwencja
