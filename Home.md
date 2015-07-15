@@ -22,6 +22,7 @@
 
 # Bioinformatyka
 * Baza PDB
+* Pocket finding
 * PyMOL
 * Modelowanie homologiczne
 * Dokowanie
