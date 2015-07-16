@@ -1,5 +1,3 @@
-![RNA](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/HIV-TAR-500.png)
-
 # Wstęp
 * [Informacje, kontakt](Informacje)
 
@@ -22,7 +20,7 @@
 
 # Bioinformatyka
 * Baza PDB
-* [Pocket finding]
+* [Pocket finding and druggability](pocket finding)
 * PyMOL
 * Modelowanie homologiczne
 * Dokowanie
