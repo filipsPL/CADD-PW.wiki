@@ -9,6 +9,8 @@
 
 ### Dokowania
 
+* a procedure to customize the box size for individual query ligands in order to maximize the accuracy of molecular docking: http://brylinski.cct.lsu.edu/content/docking-box-size
+
 * reduce `reduce.3.23.130521.linuxi386` - http://kinemage.biochem.duke.edu/software/reduce.php :: Reduce is a program for adding hydrogens to a Protein DataBank (PDB) molecular structure file. Hydrogens are added in standardized geometry with optimization of the orientations of OH, SH, NH3+, Met methyls, Asn and Gln sidechain amides, and His rings. Both proteins and nucleic acids can be processed. HET groups can also be processed as long as the atom connectivity is provided.
 
 * idock: https://github.com/HongjianLi/idock (ale się nie kompiluje) 
