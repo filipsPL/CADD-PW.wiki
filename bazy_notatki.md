@@ -5,6 +5,8 @@
 
 # Ciekawe narzędzia
 
+* baza danych związków chemicznych: http://www.ambinter.com/moleditor/web/learn-more (A free software to create, edit and export a simple chemical database online)
+
 ### Dokowania
 
 * reduce `reduce.3.23.130521.linuxi386` - http://kinemage.biochem.duke.edu/software/reduce.php :: Reduce is a program for adding hydrogens to a Protein DataBank (PDB) molecular structure file. Hydrogens are added in standardized geometry with optimization of the orientations of OH, SH, NH3+, Met methyls, Asn and Gln sidechain amides, and His rings. Both proteins and nucleic acids can be processed. HET groups can also be processed as long as the atom connectivity is provided.
