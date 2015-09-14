@@ -30,6 +30,13 @@
 * [ADMET](admet)
 * [Ćwiczenia](admet_cwiczenia)
 
+# Inne
+* praca w firmie farmaceutycznej
+* bezpieczeństwo informacji
+
+
+***
+
 # Notatki
 * [notatki](bazy_notatki)
 * [stary plan zajęć](planzajec)
