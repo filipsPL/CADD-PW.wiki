@@ -23,6 +23,7 @@
 * [Pocket finding and druggability](pocket finding)
 * PyMOL
 * Modelowanie homologiczne
+* [Wybór struktury w PDB](Wybór struktury w PDB)
 * Dokowanie
 
 # ADMET
