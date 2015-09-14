@@ -19,7 +19,7 @@
  1. inne 
 
 # Bioinformatyka
-* [Baza PDB]
+* [Baza PDB](baza_PDB)
 * [Pocket finding and druggability](pocket finding)
 * PyMOL
 * Modelowanie homologiczne
