@@ -21,7 +21,7 @@
 # Bioinformatyka
 * [Baza PDB](baza_PDB)
 * [Pocket finding and druggability](pocket finding)
-* PyMOL
+* [PyMOL](PyMOL)
 * Modelowanie homologiczne
 * [Wybór struktury w PDB](Wybór struktury w PDB)
 * Dokowanie
