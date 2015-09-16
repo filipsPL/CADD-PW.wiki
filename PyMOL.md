@@ -1,5 +1,16 @@
 # PyMol
 
+# Pocket finding
+
+* To display the external surface of interior cavities and pockets, click on Setting →
+Surface → Cavities & Pockets Only. Then type: show surface.
+* By default, the cavity detection radius and cavity detection cutoff are set at 5 solvent radii
+and 3 solvent radii, respectively. Adjust these settings to reveal potentially important
+pockets and cavities of different sizes. 
+* set surface_color, orange
+* set transparency, 0.2
+
+http://www.biochemistry.ucla.edu/biochem/Faculty/Hubbell/protocols/Displaying%20cavities%20with%20PyMOL.pdf
 
 # Getting pymol
 - Świeże wersje windowsowe można ściągnąć ze strony: http://www.lfd.uci.edu/~gohlke/pythonlibs/#pymol
