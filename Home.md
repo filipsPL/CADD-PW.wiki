@@ -12,7 +12,7 @@
 * Optymalizacja geometrii
 
 ## KNIME
-* Instalacja
+* [Instalacja](Instalacja)
 * Podstawy
 * Podobieństwo cząsteczek chemicznych:
  1. fingerprinty 
