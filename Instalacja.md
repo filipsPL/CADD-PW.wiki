@@ -1,0 +1,1 @@
+**Dump z działającego knime!**
