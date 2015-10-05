@@ -6,17 +6,19 @@
 * [bazy danych](Bazy-danych)
  * [Bazy danych - ćwiczenia](Bazy danych - ćwiczenia)
 
-# Chemoinformatyka
+## KNIME
+* [Instalacja](Instalacja)
+* Podstawy
+
 * Rysowanie struktur chemicznych
 * Konwersja struktur chemicznych 
 * Optymalizacja geometrii
 
-## KNIME
-* [Instalacja](Instalacja)
-* Podstawy
+* wizualizacja
+
 * Podobieństwo cząsteczek chemicznych:
  1. fingerprinty 
- 1. farmakofory 
+ 1. farmakofory?
  1. inne 
 
 # Bioinformatyka
