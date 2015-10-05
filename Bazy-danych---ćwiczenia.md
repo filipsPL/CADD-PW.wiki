@@ -19,3 +19,5 @@
     1. Dobrać się w pary/trójki. Wyszukać **podobne** sekwencje **wirusowe** w bazie UniProt. Ile sekwencji recenzowanych udało się znaleźć?
 
 1. Znaleźć zrecenzowane (reviewed) sekwencje metylotransferaz (ang: methyltransferase) należących do Flawiwirusów (taxonomy: Flaviviridae)
+
+1. Wyszukać sekwencji podobnych do ludzkiego białka JAK2 (`Tyrosine-protein kinase JAK2`) - czy różne narzędzia zwracają różne wyniki?
