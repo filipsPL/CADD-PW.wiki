@@ -16,6 +16,8 @@
  * korelacje
  * scatter ploty...
 
+* [KNIME-ćwiczenia](KNIME-ćwiczenia)
+
 * Podobieństwo cząsteczek chemicznych:
  1. fingerprinty 
  1. farmakofory?
