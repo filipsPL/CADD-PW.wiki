@@ -9,12 +9,12 @@
 ## KNIME
 * [Instalacja](Instalacja)
 * Podstawy
-
 * Rysowanie struktur chemicznych
 * Konwersja struktur chemicznych 
 * Optymalizacja geometrii
-
 * wizualizacja
+ * korelacje
+ * scatter ploty...
 
 * Podobieństwo cząsteczek chemicznych:
  1. fingerprinty 
