@@ -1,6 +1,8 @@
 # PyMol
 
-* [on windows](pymol-windows)
+## Getting pymol
+- [on windows](pymol-windows)
+- Linux - pobranie źródeł i kompilacja wg informacji z: http://www.pymolwiki.org/index.php/Linux_Install#Get_latest_source_from_SVN
 
 # Pocket finding
 
