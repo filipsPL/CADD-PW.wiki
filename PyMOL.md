@@ -1,5 +1,7 @@
 # PyMol
 
+* [on windows](pymol-windows)
+
 # Pocket finding
 
 * To display the external surface of interior cavities and pockets, click on Setting →
