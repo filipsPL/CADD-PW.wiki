@@ -14,7 +14,9 @@ VFHLIELLKNNGRLPRPDGCPDEIYMIMTECWNNNVNQRPSFRDLALRVDQIRDQMAG`
 ### Sekwencjonowanie białka
 
 Sekwencjonowanie białka – ustalenie sekwencji aminokwasów w łańcuchu peptydowym białka.
-![A Beckman-Coulter Porton LF3000G protein sequencing machine](https://en.wikipedia.org/wiki/File:Protein_sequencer.jpg)
+
+![A Beckman-Coulter Porton LF3000G protein sequencing machine](https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Protein_sequencer.jpg/220px-Protein_sequencer.jpg)
+[wikipedia](https://en.wikipedia.org/wiki/Protein_sequencing)
 
 ## Struktura drugorzędowa (secondary structure)
 
