@@ -37,4 +37,16 @@ Określa się tu wzajemny układ w przestrzeni elementów struktury drugorzędow
 
 Należy jednak podkreślić, że spora część białek (od 3% do ponad 30% w zależności od organizmu[1]) w całości lub częściowo pozbawiona jest stabilnej struktury trzeciorzędowej. W komórce występują one jako białka w sposób ciągły zmieniające strukturę adaptując się w ten sposób do środowiska. [wikipedia](https://pl.wikipedia.org/wiki/Struktura_trzeciorz%C4%99dowa_bia%C5%82ka)
 
+## Struktura czwartorzędowa (quaternary structure)
 
+![4-rzędowa](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Hemoglobin.jpg/300px-Hemoglobin.jpg)
+hemoglobina. Cztery zasocjowane podjednostki, z których każda zawiera cząsteczkę hemu (zaznaczoną na zielono). 
+
+poziom organizacji na którym można opisać budowę białka. Określa się tu wzajemny układ w przestrzeni oraz sposób połączenia się:
+
+* podjednostek, czyli osobnych łańcuchów polipeptydowych, niepołączonych ze sobą kowalencyjnie lub
+* grup prostetycznych (w przypadku białek złożonych).
+
+Tylko część białek tworzy strukturę czwartorzędową. Jeżeli jednak jest w stanie tworzyć to dopiero komplet podjednostek wykazuje aktywność biologiczną.
+
+[wikipedia](https://pl.wikipedia.org/wiki/Struktura_czwartorz%C4%99dowa_bia%C5%82ka)
