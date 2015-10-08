@@ -11,6 +11,12 @@ GVCYSAGRRNLKLIMEYLPYGSLRDYLQAHAERIDHIKLLQYTSQICKGMEYLGTKRYIHRDLATRNILVENENRVKIGD
 FGLTKVLPQDKEYYKVKEPGESPIFWYAPESLTESKFSVASDVWSFGVVLYELFTYIEKSKSPPAEFMRMIGNDKQGQMI
 VFHLIELLKNNGRLPRPDGCPDEIYMIMTECWNNNVNQRPSFRDLALRVDQIRDQMAG`
 
+### Sekwencjonowanie białka
+
+Sekwencjonowanie białka – ustalenie sekwencji aminokwasów w łańcuchu peptydowym białka.
+![A Beckman-Coulter Porton LF3000G protein sequencing machine](https://en.wikipedia.org/wiki/File:Protein_sequencer.jpg)
+
+
 ## Struktura drugorzędowa (secondary structure)
 
 ![2-rzędowa](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/bialka/2-rzedowa.png)
