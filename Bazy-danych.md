@@ -13,6 +13,8 @@
 
 # Sekwencja
 
+* [Wstęp](sekwencje-wstęp)
+
 * http://www.uniprot.org/ high-quality and freely accessible resource of protein sequence and functional information.
 * http://www.ebi.ac.uk/interpro/ - provides functional analysis of proteins by classifying them into families and predicting domains and important sites
 
