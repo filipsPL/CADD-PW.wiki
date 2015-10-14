@@ -5,6 +5,7 @@
 
 * [bazy danych](Bazy-danych)
  * [Bazy danych - ćwiczenia](Bazy danych - ćwiczenia)
+ * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia)
 
 # Struktury chemiczne
 
