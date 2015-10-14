@@ -49,7 +49,7 @@
 
 ***
 
-# Notatki
 * [notatki](bazy_notatki)
+* [godziny](godziny)
 * [stary plan zajęć](planzajec)
 
