@@ -6,7 +6,12 @@
 * [bazy danych](Bazy-danych)
  * [Bazy danych - ćwiczenia](Bazy danych - ćwiczenia)
 
-## KNIME
+# Struktury chemiczne
+
+* [MarvinSkech](marvin)
+
+
+# KNIME
 * [Instalacja](Instalacja)
 * Podstawy
 * Rysowanie struktur chemicznych
