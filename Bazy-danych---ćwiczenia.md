@@ -20,5 +20,20 @@
 
 1. Znaleźć zrecenzowane (reviewed) sekwencje metylotransferaz (ang: methyltransferase) należących do Flawiwirusów (taxonomy: Flaviviridae)
 
+1. Jaka jest funkcja, jakie są domeny, oc można przewidzieć dla białka o sekwencji:
+
+`>sp|P14902|I23O1_HUMAN Indoleamine 2,3-dioxygenase 1 OS=Homo sapiens GN=IDO1 PE=1 SV=1
+MAHAMENSWTISKEYHIDEEVGFALPNPQENLPDFYNDWMFIAKHLPDLIESGQLRERVE
+KLNMLSIDHLTDHKSQRLARLVLGCITMAYVWGKGHGDVRKVLPRNIAVPYCQLSKKLEL
+PPILVYADCVLANWKKKDPNKPLTYENMDVLFSFRDGDCSKGFFLVSLLVEIAAASAIKV
+IPTVFKAMQMQERDTLLKALLEIASCLEKALQVFHQIHDHVNPKAFFSVLRIYLSGWKGN
+PQLSDGLVYEGFWEDPKEFAGGSAGQSSVFQCFDVLLGIQQTAGGGHAAQFLQDMRRYMP
+PAHRNFLCSLESNPSVREFVLSKGDAGLREAYDACVKALVSLRSYHLQIVTKYILIPASQ
+QPKENKTSEDPSKLEAKGTGGTDLMNFLKTVRSTTEKSLLKEG
+`
+
+Hint: np. InterPro
+
+
 1. Wyszukać sekwencji podobnych do ludzkiego białka JAK2 (`Tyrosine-protein kinase JAK2`) - czy różne narzędzia zwracają różne wyniki?
 1. jakie są różnice między 4 napodobniejszymi sekwencjami?
