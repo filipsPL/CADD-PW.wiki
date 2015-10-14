@@ -11,7 +11,7 @@
 1. Znaleźć reszty kluczowe dla aktnywności 2'-O-metylotransferazowej (2'-O-methyltransferase activity) dla poliproteiny wirusa dengi: Dengue virus type 2 (strain Thailand/16681/1984)
   1. Znaleźć sekwencję domeny metylotransferazowej (słowa kluczowe: mRNA   cap 0-1  NS5-type  MT)
     1. Wyszukać inne sekwencje w UniProcie zawierające tę domenę. Ile sekwencji udało się znaleźć?
-    1. Dobrać się w pary/trójki. Wyszukać **podobne** sekwencje **wirusowe** w bazie UniProt. Ile sekwencji recenzowanych udało się znaleźć?
+    1. Wyszukać **podobne** sekwencje **wirusowe** w bazie UniProt. Ile sekwencji recenzowanych udało się znaleźć?
 
 1. Znaleźć zrecenzowane (reviewed) sekwencje metylotransferaz (ang: methyltransferase) należących do Flawiwirusów (taxonomy: Flaviviridae)
 
