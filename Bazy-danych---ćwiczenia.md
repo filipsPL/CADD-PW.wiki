@@ -20,7 +20,7 @@
 
 1. Znaleźć zrecenzowane (reviewed) sekwencje metylotransferaz (ang: methyltransferase) należących do Flawiwirusów (taxonomy: Flaviviridae)
 
-1. Jaka jest funkcja, jakie są domeny, oc można przewidzieć dla białka o sekwencji:
+1. Jaka jest funkcja, jakie są domeny, co można przewidzieć dla białka o sekwencji:
 
 `>sp|P14902|I23O1_HUMAN Indoleamine 2,3-dioxygenase 1 OS=Homo sapiens GN=IDO1 PE=1 SV=1
 MAHAMENSWTISKEYHIDEEVGFALPNPQENLPDFYNDWMFIAKHLPDLIESGQLRERVE
