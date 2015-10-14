@@ -34,6 +34,7 @@ QPKENKTSEDPSKLEAKGTGGTDLMNFLKTVRSTTEKSLLKEG
 
 Hint: np. InterPro
 
+### Przeszukiwanie baz danych
 
 1. Wyszukać sekwencji podobnych do ludzkiego białka JAK2 (`Tyrosine-protein kinase JAK2`) - czy różne narzędzia zwracają różne wyniki?
 1. jakie są różnice między 4 napodobniejszymi sekwencjami?
