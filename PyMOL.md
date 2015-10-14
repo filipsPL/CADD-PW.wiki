@@ -1,11 +1,25 @@
 # PyMol
 
 ## Getting pymol
-- [on windows](pymol-windows)
-- Linux - pobranie źródeł i kompilacja wg informacji z: http://www.pymolwiki.org/index.php/Linux_Install#Get_latest_source_from_SVN
+### windows
+[on windows](pymol-windows)
 
-`apt-get install subversion python-numpy build-essential python-dev python-pmw libglew-dev`
-`apt-get install freeglut3-dev libpng-dev libfreetype6-dev libxml2-dev`
+### Linux - dla prawdziwych bioinformatyków!
+
+Instalacja niezbędnego oprogramowania:
+
+1. Uruchamiamy konsolę
+
+ - `apt-get install subversion python-numpy build-essential python-dev python-pmw libglew-dev`
+ - `apt-get install freeglut3-dev libpng-dev libfreetype6-dev libxml2-dev`
+
+1. nowy katalog: `mkdir pymol`; `cd pymol`
+1. Pobranie źródeł: `svn co svn://svn.code.sf.net/p/pymol/code/trunk/pymol`
+1. Kompilacja ....
+1. Uruchomienie pymola: `/opt/pymol-svn/pymol`
+
+More info: [tutaj](http://www.pymolwiki.org/index.php/Linux_Install#Get_latest_source_from_SVN)
+
 
 # Pocket finding
 
