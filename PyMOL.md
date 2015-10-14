@@ -4,6 +4,9 @@
 - [on windows](pymol-windows)
 - Linux - pobranie źródeł i kompilacja wg informacji z: http://www.pymolwiki.org/index.php/Linux_Install#Get_latest_source_from_SVN
 
+`apt-get install subversion python-numpy build-essential python-dev python-pmw libglew-dev`
+`apt-get install freeglut3-dev libpng-dev libfreetype6-dev libxml2-dev`
+
 # Pocket finding
 
 * To display the external surface of interior cavities and pockets, click on Setting →
