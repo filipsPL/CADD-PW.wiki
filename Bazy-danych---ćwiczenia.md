@@ -2,11 +2,6 @@
 
 ## Literatura
 
-1. Znaleźć strukturę zarejestrowanych leków których targetem jest RNA.
-1. listę leków stosowanych w cukrzycy (Antidiabetic)
-1. listę toksyn - alkaloidów zawartch w grzybach
-1. znaleźć najlepsze potencjalne bioizostery dla 3-metyloindolu (R w pozycji 5)
-
 1. listę publikacji których autorem jest Michał Fedoryński
 1. listę patentów, których autorem jest Filip Stefaniak
 1. listę światowych patentów dotyczących białka JAK2 opublikowanych w 2015 roku
@@ -38,3 +33,13 @@ Hint: np. InterPro
 
 1. Wyszukać sekwencji podobnych do ludzkiego białka JAK2 (`Tyrosine-protein kinase JAK2`) - czy różne narzędzia zwracają różne wyniki?
 1. jakie są różnice między 4 napodobniejszymi sekwencjami?
+
+
+## Małe molekuły
+
+
+
+1. Znaleźć strukturę zarejestrowanych leków których targetem jest RNA.
+1. listę leków stosowanych w cukrzycy (Antidiabetic)
+1. listę toksyn - alkaloidów zawartch w grzybach
+1. znaleźć najlepsze potencjalne bioizostery dla 3-metyloindolu (R w pozycji 5)
