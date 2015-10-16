@@ -1,10 +1,22 @@
 # Małe molekuły
 
+## Struktury
+* http://zinc.docking.org/
+* https://pubchem.ncbi.nlm.nih.gov/
+* http://www.chemspider.com/
+* http://www.emolecules.com/
+
+## Aktywność...
 * https://www.ebi.ac.uk/chembl/
 * http://www.drugbank.ca/
 * http://www.bindingdb.org/bind/index.jsp
-* http://zinc.docking.org/
+* http://chemoinfo.ipmc.cnrs.fr/MOLDB/index.html - e-Drug3D offers a facility to explore FDA approved drugs and active metabolites.
 
+### Decoys
+* http://dude.docking.org/
+* http://www.dekois.com/
+
+## Inne
 * http://www.swissbioisostere.ch/ - baza izosterów
 
 ## Leki
