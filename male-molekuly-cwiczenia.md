@@ -12,3 +12,15 @@
 * znaleźć najlepsze potencjalne bioizostery dla 3-metyloindolu (R w pozycji 5)
 
 * znaleźć inhibitory kinaz zawierające szkielet 3-metyloindolu
+
+* dla związku o nazwie `(2S)-4-[3-(5-methyl-2-furyl)benzofuran-2-yl]-2-phenyl-butan-2-ol`
+ - ustalić listę dostawców mających ten związek w ofercie
+ - znaleźć obliczone wartości logP i TPSA
+ - wyszukać związki podobne w 80% (Tanimoto similarity)
+
+* Dla związku o strukturze:
+
+![zapytanie](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/bazy_danych/zapytanie_patentowe.png)
+
+ - znaleźć listę patentów w których występuje ten związek
+ - ... lub jego fenylosulfonowa pochodna
