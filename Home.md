@@ -11,6 +11,7 @@
 # Struktury chemiczne
 
 * [MarvinSkech](marvin)
+ * [Marvin - ćwiczenia](marvin-cwiczenia)
 
 
 # KNIME
