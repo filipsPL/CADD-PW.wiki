@@ -8,6 +8,7 @@
 
 ## Aktywność...
 * https://www.ebi.ac.uk/chembl/
+* Także https://pubchem.ncbi.nlm.nih.gov/ - BioAssay
 * http://www.drugbank.ca/
 * http://www.bindingdb.org/bind/index.jsp
 * http://chemoinfo.ipmc.cnrs.fr/MOLDB/index.html - e-Drug3D offers a facility to explore FDA approved drugs and active metabolites.
