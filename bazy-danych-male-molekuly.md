@@ -1,13 +1,13 @@
 # Małe molekuły
 
 ## Struktury
-* http://zinc.docking.org/
+* http://zinc.docking.org/ (aspirin)
 * https://pubchem.ncbi.nlm.nih.gov/
 * http://www.chemspider.com/
 * http://www.emolecules.com/
 
 ## Aktywność...
-* https://www.ebi.ac.uk/chembl/
+* https://www.ebi.ac.uk/chembl/ (1-phenyl-2-aminopropane, similarity > 99%)
 * Także https://pubchem.ncbi.nlm.nih.gov/ - BioAssay
 * http://www.bindingdb.org/bind/index.jsp
 * http://chemoinfo.ipmc.cnrs.fr/MOLDB/index.html - e-Drug3D offers a facility to explore FDA approved drugs and active metabolites.
@@ -17,14 +17,14 @@
 * http://www.dekois.com/
 
 ## Inne
-* http://www.swissbioisostere.ch/ - baza izosterów
+* http://www.swissbioisostere.ch/ - baza izosterów (COOH)
 
 ## Leki
-* http://www.drugbank.ca/
-* http://bidd.nus.edu.sg/group/ttd/ttd.asp
+* http://www.drugbank.ca/ (1-phenyl-2-aminopropane)
+* http://bidd.nus.edu.sg/group/ttd/ttd.asp (ALK)
 * https://www.ebi.ac.uk/chembl/drugstore
 * http://www.genome.jp/kegg/drug/ -  a comprehensive drug information resource for approved drugs in Japan, USA, and Europe unified based on the chemical structures and/or the chemical components, and associated with target, metabolizing enzyme, and other molecular interaction network information.
 
 ## metabolity
 * http://www.ebi.ac.uk/metabolights/index -  a database for Metabolomics experiments and derived information.
-The database is cross-species, cross-technique and covers metabolite structures and their reference spectra as well as their biological roles, locations and concentrations, and experimental data from metabolic experiments.
+The database is cross-species, cross-technique and covers metabolite structures and their reference spectra as well as their biological roles, locations and concentrations, and experimental data from metabolic experiments. (urea)
