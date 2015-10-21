@@ -13,6 +13,7 @@
 * Także https://pubchem.ncbi.nlm.nih.gov/ - BioAssay
 * http://www.bindingdb.org/bind/index.jsp
 * http://chemoinfo.ipmc.cnrs.fr/MOLDB/index.html - e-Drug3D offers a facility to explore FDA approved drugs and active metabolites.
+* http://bitterdb.agri.huji.ac.il/ - currently holds over 680 bitter compounds obtained from the literature and from Merck index and their associated 25 human bitter taste receptors (hT2Rs). 
 
 ### Decoys
 * http://dude.docking.org/
