@@ -1,6 +1,8 @@
 # Małe molekuły
 
 ## Struktury
+* [Wstęp](male-molekuly-wstep)
+
 * http://zinc.docking.org/ (aspirin)
 * https://pubchem.ncbi.nlm.nih.gov/
 * http://www.chemspider.com/
