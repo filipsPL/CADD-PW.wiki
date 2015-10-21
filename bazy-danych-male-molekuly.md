@@ -33,6 +33,8 @@
 ## metabolity
 * http://www.ebi.ac.uk/metabolights/index -  a database for Metabolomics experiments and derived information.
 The database is cross-species, cross-technique and covers metabolite structures and their reference spectra as well as their biological roles, locations and concentrations, and experimental data from metabolic experiments. (urea)
+* http://www.hmdb.ca/ - detailed information about small molecule metabolites found in the human body
+  * Np: L-tyrosine http://www.hmdb.ca/metabolites/HMDB00158
 
 # Inne
 * Bazy danych modeli komputerowych: https://www.ebi.ac.uk/biomodels-main/
