@@ -1,5 +1,7 @@
 ## MW - Molecular Weight
 
+masa molowa
+
 ## Rb - number of rotatable bonds
 
 ![rb](http://www.csb.yale.edu/userguides/datamanip/dock/DOCK_4.0.1/html/Manual-4.gif)
