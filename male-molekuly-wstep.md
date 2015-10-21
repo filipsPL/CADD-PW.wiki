@@ -8,7 +8,7 @@
 
 ## HBA, HBD
 
-**HBA** - Hydrogen bonds accetors; **HBD** - gydrogen bonds donor
+**HBA** - Hydrogen bonds accetors; **HBD** - hydrogen bonds donor
 
 ![HBA/HBD](https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/WikipediaHDonorAcceptor.png/300px-WikipediaHDonorAcceptor.png)
 
@@ -20,9 +20,15 @@ Obrazek: [wikipedia](https://en.wikipedia.org/wiki/Hydrogen_bond)
 
 ![logP](https://upload.wikimedia.org/math/4/7/2/472cd3567a5fcfdf2950f830fd41423c.png)
 
+### logD
+
+![logD](https://upload.wikimedia.org/math/c/d/0/cd04417ce4084b638628a88497e679d8.png)
+
+The **distribution coefficient** is the ratio of the sum of the concentrations of all forms of the compound (ionized plus un-ionized) in each of the two phases. As such, **it depends on pH**.
+
 ## PSA (TPSA)
 
-**Polar surface area**
+**Polar surface area** (Å²)
 
 Paracetamol:
 
