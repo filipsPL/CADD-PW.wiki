@@ -1,6 +1,6 @@
 # Instalacja
 
-* uruchamiamy terminal (Start - terminal)
+* uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
 * Instalujemy javę: `sudo apt-get install openjdk-7-jre`
 * tworzymy katalog: `mkdir marvin`
 * `cd marvin`
