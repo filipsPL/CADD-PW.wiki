@@ -33,3 +33,6 @@
 ## metabolity
 * http://www.ebi.ac.uk/metabolights/index -  a database for Metabolomics experiments and derived information.
 The database is cross-species, cross-technique and covers metabolite structures and their reference spectra as well as their biological roles, locations and concentrations, and experimental data from metabolic experiments. (urea)
+
+# Inne
+* Bazy danych modeli komputerowych: https://www.ebi.ac.uk/biomodels-main/
