@@ -25,4 +25,4 @@
  - znaleźć listę patentów w których występuje ten związek
  - ... lub jego fenylosulfonowa pochodna
 
-* czy kumaryna (Coumarin) ma gorzki smak?
+* czy siarczan amfetaminy (Amphetamine Sulfate) ma gorzki smak?
