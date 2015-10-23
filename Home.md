@@ -10,6 +10,7 @@
 
 # Struktury chemiczne
 
+* [Wstęp](struktury-wstep)
 * [MarvinSkech](marvin)
  * [Marvin - ćwiczenia](marvin-cwiczenia)
 
