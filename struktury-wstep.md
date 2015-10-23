@@ -1,11 +1,14 @@
 # Formaty "plików chemicznych"
 
+Subiektywna lista najpopularniejszych formatów zapisu struktur chemicznych.
+
 ## 1D
 
 format | opis
 ----|----
 .smi, .smiles|**SMILES** - liniowy format zapisu struktur chemicznych. Zawiera informację o sposobie połączenia poszczególnych atomów, ale nie mówi nic o tym, jak atomy są połączone w przestrzeni. Np: `CC1=CC=CC=C1` - toluen
 .inchi|**InChI** - IUPAC International Chemical Identifier. Liniowy sposób zapisu struktury chemicznej. Np: `InChI=1S/C7H8/c1-7-5-3-2-4-6-7/h2-6H,1H3` - toluen
+.sln|SYBYL Line Notation (SLN). Based on SMILES, it incorporates a complete syntax for specifying relative stereochemistry. Np `C[1]H:CH:CH:CH:CH:CH:@1` - benzen.
 
 Inne:
 
@@ -14,3 +17,16 @@ format|opis
 InChIKey|InChIKey - 25 znakowy ~unikalny identyfikator związku; używany w zastosowaniach bazodanowych. Np: `InChIKey=YXFVVABEGXRONW-UHFFFAOYSA-N` (toluen)
 
 ## 2D-3D
+
+Mogą zawierać informacje o przestrzennym (2D, 3D) umiejscowieniu atomów w strukturze. Niektóre formaty mogą także przechowywać metadane (np informacje o właściwościach związku itp).
+
+format|opis
+----|----
+.sdf .sd|Chyba najpopularniejszy format zapisu struktur, zwłaszcza w zastosowaniach bazodanowych (itp). Nie zawiera informacji o ładunkach cząstkowych! [przykład: toluen](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/formaty/toluen.sdf), [przykład: toluen + metadane](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/formaty/toluen%2Bdescs.sdf)
+.mol|Format podobny do sdf, nieco rzadziej używany. Bez informacji o ładunkach cząstkowych i metadanych  [przykład: toluen](https://github.com/filipsPL/CADD-PW/blob/master/elementy/formaty/toluen.mol)
+.mol2|Często używany w "modelowaniu" (np dokowanie molekularne). Używany do zapisu zarówno małocząsteczkowych struktur jak i np białek. Może zawierać informacje o ładunkach cząstkowych. [np: toluen](https://github.com/filipsPL/CADD-PW/blob/master/elementy/formaty/toluen.mol2)
+.pdb|The Protein Data Bank File Format. Służy głównie do przechowywania informacji o strukturach białkowych (to domyślny format dla tych struktur). Stworzony w latach 70-tych, ma szereg wad i niekompatybilności, ale jak na razie niczego lepszego nie wymyślono/nie wprowadzono w życie. [np: toluen](https://github.com/filipsPL/CADD-PW/blob/master/elementy/formaty/toluen.pdb)|
+.xyz|Prosty format zapisu struktur chemicznych, używany głównie w zastosowaniach hardkorowego modelowania (obliczenia kwantowe itp). [przykład: toluen](https://github.com/filipsPL/CADD-PW/blob/master/elementy/formaty/toluen.xyz)
+.cml, .mrv|Chemical Markup Language oparty na XMLu; chyba coraz bardziej popularny|
+
+Opis tych i innych formatów plików chemicznych znaleźć można na [stronie openbabel](http://openbabel.org/docs/dev/FileFormats/Overview.html)
