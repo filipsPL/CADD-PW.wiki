@@ -27,6 +27,8 @@
 
 * czy siarczan amfetaminy (Amphetamine Sulfate) ma gorzki smak?
 
-* Glutation (ang: glutathione):
- * w jakich występuje tkankach?
- * Jakie jest stężenie tego metabolitu w płynie mózgowo rdzeniowym (Cerebrospinal Fluid) u dorosłych chorych cierpiących na stwardnienie rozsiane (Multiple sclerosis)
+
+
+- Glutation (ang: glutathione):
+ - w jakich występuje tkankach?
+ - Jakie jest stężenie tego metabolitu w płynie mózgowo rdzeniowym (Cerebrospinal Fluid) u dorosłych chorych cierpiących na stwardnienie rozsiane (Multiple sclerosis)
