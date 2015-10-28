@@ -10,8 +10,8 @@
 
 # Struktury chemiczne
 
-* [Wstęp](struktury-wstep)
-* [MarvinSkech](marvin)
+* [Wstęp](struktury-wstep) - formaty struktur chemicznych
+* [MarvinSkech](marvin) - rysowanie i przewidywanie
  * [Marvin - ćwiczenia](marvin-cwiczenia)
 
 
