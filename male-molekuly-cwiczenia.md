@@ -16,7 +16,7 @@
 * dla związku o nazwie `(2S)-4-[3-(5-methyl-2-furyl)benzofuran-2-yl]-2-phenyl-butan-2-ol`
  - ustalić listę dostawców mających ten związek w ofercie
  - znaleźć obliczone wartości logP i TPSA
- - wyszukać związki podobne w 80% (Tanimoto similarity)
+ - wyszukać dostępne handlowo związki podobne w 80% (Tanimoto similarity)
 
 * Dla związku o strukturze:
 
