@@ -11,7 +11,7 @@
 * listę toksyn - alkaloidów zawartch w grzybach
 * znaleźć najlepsze potencjalne bioizostery dla 3-metyloindolu (R w pozycji 5)
 
-* znaleźć inhibitory kinaz zawierające szkielet 3-metyloindolu
+* znaleźć inhibitory kinaz zawierające szkielet 3-metyloindolu ([hint](http://www.eidogen-sertanty.com/kinasekb.php))
 
 * dla związku o nazwie `(2S)-4-[3-(5-methyl-2-furyl)benzofuran-2-yl]-2-phenyl-butan-2-ol`
  - ustalić listę dostawców mających ten związek w ofercie
