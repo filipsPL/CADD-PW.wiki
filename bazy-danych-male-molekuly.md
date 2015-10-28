@@ -30,6 +30,10 @@
 * https://www.ebi.ac.uk/chembl/drugstore
 * http://www.genome.jp/kegg/drug/ -  a comprehensive drug information resource for approved drugs in Japan, USA, and Europe unified based on the chemical structures and/or the chemical components, and associated with target, metabolizing enzyme, and other molecular interaction network information.
 
+## Patenty - struktury chemiczne
+
+* https://www.surechembl.org/search/ - Open Patent Data
+
 ## metabolity
 * http://www.hmdb.ca/ - detailed information about small molecule metabolites found in the human body
   * Np: L-tyrosine http://www.hmdb.ca/metabolites/HMDB00158
@@ -37,6 +41,8 @@
 The database is cross-species, cross-technique and covers metabolite structures and their reference spectra as well as their biological roles, locations and concentrations, and experimental data from metabolic experiments. (urea)
 * http://smpdb.ca/ - SMPDB (The Small Molecule Pathway Database) - an interactive, visual database containing more than 618 small molecule pathways found in humans
  * cykl mocznikowy ("Urea Cycle")
+
+
 
 # Inne
 * Bazy danych modeli komputerowych: https://www.ebi.ac.uk/biomodels-main/
