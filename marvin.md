@@ -1,4 +1,13 @@
-# Instalacja
+
+# MarvinSketch
+
+![marvin logo](https://chemaxon.turbobytes.net/app/themes/chemaxon/images/chemaxon-logo.png)
+
+> MarvinSketch allows users to quickly draw molecules through basic functions on the GUI and advanced functionalities such as sprout drawing, customisable shortcuts, abbreviated groups, default and user-defined templates and context-sensitive popup menus.
+
+Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](https://www.chemaxon.com/download/marvin-suite/#mbeans) (Marvin Beans). Dostępne wersje na platformy Linux, Windows, Mac.
+
+# Instalacja na zajęciach
 
 ### Sposób 1 - zalecany
 
@@ -20,7 +29,6 @@
 * rozpakowujemy: `tar zxvf MarvinBeans3.tar.gz`
 * `cd MarvinBeans3`
 * Uruchamiamy program: `./MarvinSketch64`
-
 
 # Pomoc
 
