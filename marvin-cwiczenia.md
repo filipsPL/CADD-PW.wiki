@@ -8,7 +8,7 @@
 
 ## Zadanie 2
 
-* Dla cząsteczki 1-[4-ethoxy-3-(6,7-dihydro-1-methyl-7-oxo-3-propyl-1H-pyrazolo[4,3-d]pyrimidin-5-yl)phenylsulfonyl]-4-methylpiperazine (sildenafil) policzyć:
+* Dla cząsteczki **sildenafilu** policzyć:
  * pKa
  * logP, logD (w punkcie pI), TPSA (polar surface area), punkt izoelektryczny (pI), HLB
  * liczbę HBA i HBD w pH=2 i pH=12. Wkleić odpowiedni wykres.
