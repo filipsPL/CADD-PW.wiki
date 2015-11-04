@@ -7,6 +7,10 @@
 * rozpakowujemy: `tar xzf knime_2.9.4.tar.gz`
 * `cd knime_2.9.4`
 * Uruchamiamy program poleceniem: `./knime`
+* Zapytani o nazwę workplace wpisujemy `/home/wchem/Dokumenty/filip` (zamieniając filip na swój identyfikator) i **odklikujemy** "Use this as the default and do not ask again"
+
+
+* podczas następnego uruchamiania wybieramy nasz workplace z listy
 
 
 # Instalacja np w domu
