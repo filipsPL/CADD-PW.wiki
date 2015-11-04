@@ -2,6 +2,13 @@
 
 # Instalacja na zajęciach
 
+* uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
+* ściągamy knime: `wget http://10.26.16.127/~wchem/knime_2.9.4.tar.gz`
+* rozpakowujemy: `tar xzf knime_2.9.4.tar.gz`
+* `cd knime_2.9.4`
+* Uruchamiamy program poleceniem: `./knime`
+
+
 # Instalacja np w domu
 
 - Program do pobrania za darmo, na różne systemy, ze strony https://www.knime.org/
