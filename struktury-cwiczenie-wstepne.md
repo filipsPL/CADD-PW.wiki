@@ -1,1 +1,2 @@
-http://www.organic-chemistry.org/prog/peo/ - OSIRIS Property Explorer
+* http://www.organic-chemistry.org/prog/peo/ - OSIRIS Property Explorer
+* https://disco.chemaxon.com/apps/demos/ - ChemAxon -  physico-chemical calculations with high accuracy
