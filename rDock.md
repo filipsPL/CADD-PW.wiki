@@ -18,3 +18,10 @@ Adres: http://rdock.sourceforge.net/
 * jeśli nie wydarzyło się nic strasznego, testujemy: `make test`
 * powinien pojawić się komunikat: 
  * _OK (55 tests) The test succeeded! The results agree with the reference ones. Have fun using rDock!!_ oznacza to że udało się skompilować rDocka! :-)
+
+Dokładna instrukcja i opis instalacji: http://rdock.sourceforge.net/installation/
+
+## Użytkowanie
+
+
+Więcej informacji: http://rdock.sourceforge.net/docking-in-3-steps/
