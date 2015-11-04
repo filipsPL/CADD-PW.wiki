@@ -39,7 +39,11 @@
 * [PyMOL](PyMOL)
 * Modelowanie homologiczne
 * [Wybór struktury w PDB](Wybór struktury w PDB)
-* Dokowanie
+
+## Dokowanie
+
+* Dokowanie - wstęp
+* [rDock](rDock)
 
 # ADMET
 * [ADMET](admet)
