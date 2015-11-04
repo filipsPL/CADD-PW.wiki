@@ -12,6 +12,9 @@ Adres: http://rdock.sourceforge.net/
 
 * `sudo apt-get install csh gcc-4.4 g++ make libcppunit-1.13-0 libcppunit-dev libpopt0 libpopt-dev`
 * `mkdir rdock`, `cd rdock`
-* `svn checkout svn://svn.code.sf.net/p/rdock/code-0/trunk rdock-code-0`
+* pobieramy najnowszą wersję: `svn checkout svn://svn.code.sf.net/p/rdock/code-0/trunk rdock-code-0`
 * `cd rdock-code-0/build`
-* `make linux-g++-64`
+* kompilujemy: `make linux-g++-64`
+* jeśli nie wydarzyło się nic strasznego, testujemy: `make test`
+* powinien pojawić się komunikat: 
+ * _OK (55 tests) The test succeeded! The results agree with the reference ones. Have fun using rDock!!_ oznacza to że udało się skompilować rDocka! :-)
