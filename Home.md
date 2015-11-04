@@ -14,7 +14,7 @@
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych
 * [MarvinSkech](marvin) - rysowanie i przewidywanie
  * [Marvin - ćwiczenia](marvin-cwiczenia)
-
+* [Open Babel]
 
 # KNIME
 * [Instalacja](Instalacja)
