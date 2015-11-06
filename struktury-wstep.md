@@ -30,3 +30,40 @@ format|opis
 .cml, .mrv|Chemical Markup Language oparty na XMLu; chyba coraz bardziej popularny|
 
 Opis tych i innych formatów plików chemicznych znaleźć można na [stronie openbabel](http://openbabel.org/docs/dev/FileFormats/Overview.html)
+
+## Wujek dobra rada
+
+* Więcej porad w języku angielskim [tutaj](http://www.slideshare.net/baoilleach/so-i-have-an-sd-file-what-do-i-do-next-51825001).
+
+### Formaty
+
+* Raczej nie używać formatów PDB, XYZ dla małych molekuł bo gubimy część informacji o strukturze
+* InChi - może zawierać niepełną informację o strukturze (konieczne pole AuxInfo)
+* SMILES, mol, sdf - OK, szeroko rozpoznawalny
+
+### Jednoznaczność zapisu
+* format SMILES nie jest jednoznaczny!
+
+
+* format Canonical SMILES powinien być jednoznaczny.
+
+### Rysowanie
+
+* Uwaga na chiralność!
+
+- a - ok
+- b - nie wiadomo
+- c - przeciwnie niż a
+
+### Aromatyczność
+
+![kekule](https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Stamps_of_Germany_%28DDR%29_1979%2C_MiNr_2409.jpg/220px-Stamps_of_Germany_%28DDR%29_1979%2C_MiNr_2409.jpg)
+
+- należy raczej używać formy "Kekulizowanej" gdyż niektóre programy mogą mieć problem przy wczytywaniu struktury "aromatycznej"
+
+
+### Normalizacja
+
+![tautomers](https://upload.wikimedia.org/wikipedia/commons/5/55/Tautomers.gif)
+
+- czasem warto znormalizować struktury (ręcznie lub automatycznie)
