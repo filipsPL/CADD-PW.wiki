@@ -85,3 +85,19 @@ Opis tych i innych formatów plików chemicznych znaleźć można na [stronie op
 
 
 * Więcej porad w języku angielskim [tutaj](http://www.slideshare.net/baoilleach/so-i-have-an-sd-file-what-do-i-do-next-51825001).
+
+
+# Inne
+
+### Scaffolds
+![scaffolds](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/scaffolds.png)
+
+### ADMET
+
+ADMET – akronim odzwierciedlający w skrócie losy leku w ustroju, po jego podaniu. Nazwa pochodzi od pierwszych liter angielskich nazw głównych procesów, które zachodzą od momentu podania leku do jego wydalenia:
+
+*    A – absorption (wchłanianie)
+*    D – distribution (rozmieszczenie)
+*    M – metabolism (metabolizm)
+*    E – excretion (wydalanie)
+*    T - toxicity (toksyczność)
