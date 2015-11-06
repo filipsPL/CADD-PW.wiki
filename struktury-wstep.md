@@ -42,14 +42,18 @@ Opis tych i innych formatów plików chemicznych znaleźć można na [stronie op
 * SMILES, mol, sdf - OK, szeroko rozpoznawalny
 
 ### Jednoznaczność zapisu
-* format SMILES nie jest jednoznaczny!
+* format SMILES nie jest unikalny - tj jedna struktura chemiczna może być zapisana na wiele różnych sposobów
+* mimo to wszystkie te zapisy kodują tą samą strukturę
 
+![smiles](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/formaty/smiles.png)
 
 * format Canonical SMILES powinien być jednoznaczny.
 
 ### Rysowanie
 
 * Uwaga na chiralność!
+
+![chiralność](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/formaty/chiralnosc.png)
 
 - a - ok
 - b - nie wiadomo
@@ -59,6 +63,8 @@ Opis tych i innych formatów plików chemicznych znaleźć można na [stronie op
 
 ![kekule](https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Stamps_of_Germany_%28DDR%29_1979%2C_MiNr_2409.jpg/220px-Stamps_of_Germany_%28DDR%29_1979%2C_MiNr_2409.jpg)
 
+![benzeny](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/formaty/benzeny.png)
+
 - należy raczej używać formy "Kekulizowanej" gdyż niektóre programy mogą mieć problem przy wczytywaniu struktury "aromatycznej"
 
 
@@ -66,4 +72,14 @@ Opis tych i innych formatów plików chemicznych znaleźć można na [stronie op
 
 ![tautomers](https://upload.wikimedia.org/wikipedia/commons/5/55/Tautomers.gif)
 
+![nitro](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/formaty/nitro.png)
+
 - czasem warto znormalizować struktury (ręcznie lub automatycznie)
+
+### Jonizacja
+
+![jony](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/formaty/jony.png)
+
+- należy zadbać o taką samą jonizację struktur w obrębie baz danych
+ - wszystkie neutralne _łatwe_
+ - wszystkie zjonizowane w ustalonym pH (np fizjologicznym 7.4) _trudne_
