@@ -1,5 +1,6 @@
 # Wstęp
 * [Informacje, kontakt](Informacje)
+* [Słowniczek](Słowniczek)
 
 # Bazy danych
 
