@@ -4,7 +4,7 @@
 
 * Narysować reakcję:
 
-![sam-sah](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/bazy_danych/700px-Homocysteinsynthesis.png)
+![schemat](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/marvin-schemat.png)
 
 ## Zadanie 2
 
