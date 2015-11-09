@@ -2,13 +2,13 @@
 
 ## Zadanie 1
 
-* Narysować reakcję:
+Narysować reakcję:
 
 ![schemat](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/marvin-schemat.png)
 
 ## Zadanie 2
 
-* Dla cząsteczki **sildenafilu** policzyć:
+Dla cząsteczki **sildenafilu** policzyć:
  * pKa wszystkich grup których to może dotyczyć; dołączyć odpowiedni rysunek rozkładu cząsteczek w zależności od pH
  * logP, logD (w punkcie pI), TPSA (polar surface area), punkt izoelektryczny (pI), HLB
  * liczbę HBA i HBD w pH=2 i pH=12. dołączyć odpowiedni wykres zależności od pH
