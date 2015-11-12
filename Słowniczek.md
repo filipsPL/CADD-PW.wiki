@@ -26,11 +26,14 @@ Target - cel, w domyśle _biological target_ czyli cel biologiczny. Makromoleku�
 
 ### Aktywność: IC<sub>50</sub>, EC<sub>50</sub>, K<sub>i</sub>...
 
-* IC50 - half maximal inhibitory concentration [wiki](https://en.wikipedia.org/wiki/IC50)
-  *  pIC50 = -log(IC50)
-* EC50 - half maximal effective concentration
-* LD50  - median lethal dose
-* Ki - binding affinity - describes the interaction of most ligands with their binding sites; high-affinity ligand binding results from greater intermolecular force between the ligand and its receptor while low-affinity ligand binding involves less intermolecular force between the ligand and its receptor. In general, high-affinity binding involves a longer residence time for the ligand at its receptor binding site than is the case for low-affinity binding. 
+* **IC50** - half maximal inhibitory concentration [wiki](https://en.wikipedia.org/wiki/IC50)
+  *  **pIC50** = -log(IC50)
+* **EC50** - half maximal effective concentration
+* **LD50**  - median lethal dose
+* **Ki** - binding affinity - describes the interaction of most ligands with their binding sites; high-affinity ligand binding results from greater intermolecular force between the ligand and its receptor while low-affinity ligand binding involves less intermolecular force between the ligand and its receptor. In general, high-affinity binding involves a longer residence time for the ligand at its receptor binding site than is the case for low-affinity binding. 
+
+The median affinity (IC50, EC50, ED50, Ki, Kd) for current small-molecule drugs is around **20 nM** (source: doi:10.1038/nrd2199)
+
 
 ### Scaffolds
 ![scaffolds](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/scaffolds.png)
