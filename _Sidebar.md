@@ -1,5 +1,5 @@
-[Home](https://github.com/filipsPL/CADD-PW/wiki)
+:house_with_garden: [Home](https://github.com/filipsPL/CADD-PW/wiki)
 
-[Informacje](https://github.com/filipsPL/CADD-PW/wiki/Informacje)
+:information_source: [Informacje](https://github.com/filipsPL/CADD-PW/wiki/Informacje)
 
-[Słowniczek](https://github.com/filipsPL/CADD-PW/wiki/S%C5%82owniczek)
+:notebook_with_decorative_cover: [Słowniczek](https://github.com/filipsPL/CADD-PW/wiki/S%C5%82owniczek)
