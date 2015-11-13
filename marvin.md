@@ -14,7 +14,7 @@ Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](ht
 * uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
 * tworzymy katalog: `mkdir marvin`
 * `cd marvin`
-* ściągamy marvina: `wget http://10.26.16.127/~wchem/marvinbeans-15.10.19.0-linux_with_jre64.sh`
+* ściągamy marvina: `wget http://10.26.16.120/~wchem/marvinbeans-15.10.19.0-linux_with_jre64.sh`
 * uruchamiamy instalację: `bash marvinbeans-15.10.19.0-linux_with_jre64.sh`
 * `cd MarvinBeans3`
 * Uruchamiamy program poleceniem: `./MarvinSketch64` lub klikając na ikonkę na pulpicie.
@@ -25,7 +25,7 @@ Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](ht
 * Instalujemy javę: `sudo apt-get install openjdk-7-jre`
 * tworzymy katalog: `mkdir marvin`
 * `cd marvin`
-* ściągamy marvina: `wget http://10.26.16.127/~wchem/MarvinBeans3.tar.gz`
+* ściągamy marvina: `wget http://10.26.16.120/~wchem/MarvinBeans3.tar.gz`
 * rozpakowujemy: `tar zxvf MarvinBeans3.tar.gz`
 * `cd MarvinBeans3`
 * Uruchamiamy program: `./MarvinSketch64`
