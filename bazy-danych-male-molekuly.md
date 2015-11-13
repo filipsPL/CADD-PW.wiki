@@ -1,5 +1,6 @@
 # Małe molekuły
-* [Wstęp](male-molekuly-wstep) - parametry fiz-chem
+* [Wykład 1: bioizostery](https://filipspl.github.io/CADD-PW/bioizostery.html#/)
+* [Wykład 2: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 
 ## Struktury
 
