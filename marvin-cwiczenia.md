@@ -16,4 +16,4 @@ Dla cząsteczki **sildenafilu** policzyć:
  * Wyznaczyć możliwe struktury rezonansowe. Dołączyć odpowiedni rysunek.
 
 ### Hints:
-* pH w różnych częściach przewodu pokarmowego: [link](https://image.slidesharecdn.com/jmsirius2009b-091125074146-phpapp01/95/measuring-pkas-logp-and-solubility-by-automated-titration-9-728.jpg?cb=1259134981)
+:cherries: pH w różnych częściach przewodu pokarmowego: [link](https://image.slidesharecdn.com/jmsirius2009b-091125074146-phpapp01/95/measuring-pkas-logp-and-solubility-by-automated-titration-9-728.jpg?cb=1259134981)
