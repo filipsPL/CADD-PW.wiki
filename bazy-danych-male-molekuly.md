@@ -1,6 +1,5 @@
 # Małe molekuły
-* [Wykład 1: bioizostery](https://filipspl.github.io/CADD-PW/bioizostery.html#/)
-* [Wykład 2: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
+* [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 
 ## Struktury
 
@@ -24,6 +23,7 @@
 * http://www.dekois.com/
 
 ## Inne
+* [Wykład: bioizostery](https://filipspl.github.io/CADD-PW/bioizostery.html#/)
 * http://www.swissbioisostere.ch/ - baza izosterów (COOH)
 
 ## Leki
