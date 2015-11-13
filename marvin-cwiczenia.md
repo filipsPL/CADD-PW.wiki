@@ -10,7 +10,7 @@ Narysować reakcję:
 
 Dla cząsteczki **sildenafilu** policzyć:
  * pKa wszystkich grup których to może dotyczyć; dołączyć odpowiedni rysunek rozkładu cząsteczek w zależności od pH
- * logP, logD (w punkcie pI), TPSA (polar surface area), punkt izoelektryczny (pI), HLB
+ * logP, TPSA (polar surface area), punkt izoelektryczny (pI), HLB
  * liczbę HBA i HBD w pH=2 i pH=12. dołączyć odpowiedni wykres zależności od pH
  * Jakie formy (major microspecies) będą dominować przy pH żołądka a jakie przy pH dwunastnicy?
  * Wyznaczyć możliwe struktury rezonansowe. Dołączyć odpowiedni rysunek.
