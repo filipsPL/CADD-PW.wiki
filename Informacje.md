@@ -1,8 +1,8 @@
-Ankieta 1:
+## Kontakt
 
-https://docs.google.com/forms/d/1S7AAYiseypg9G6JMUAhou1ItxmldnT8p25CDhX22-rg/viewform
+![kontakt](https://img.shields.io/badge/filips-%40ch.pw.edu.pl-orange.svg)
 
-Lista obecności:
+## Lista obecności:
 
 `https://docs.google.com/spreadsheets/d/1rZ6srHUu374yDuAr14Ttjj` oraz 
 `flQOIDMzVci7rW8jkRE7E/edit?usp=sharing`
