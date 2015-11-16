@@ -21,6 +21,14 @@ Adres: http://rdock.sourceforge.net/
 
 Dokładna instrukcja i opis instalacji: http://rdock.sourceforge.net/installation/
 
+### Dodanie do ~/.profile
+
+```
+export RBT_ROOT=/home/fstefaniak/progs/rDock/
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$RBT_ROOT/lib:
+```
+
+
 ## Użytkowanie
 
 
