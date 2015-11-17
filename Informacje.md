@@ -25,7 +25,7 @@ Wyniki, podpisane imieniem i nazwiskiem, należy przesłać mailem do mnie. Z ka
 
 procenty | ocena
 ----|----
- 100 % - 91 % | 5
-90 % - 75 % | 4
-74 % - 50 % | 3
-< 50 %| 2
+ 100% - 91% | 5
+90% - 75% | 4
+74% - 50% | 3
+< 50%| 2
