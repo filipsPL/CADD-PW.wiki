@@ -17,3 +17,15 @@ W trakcie kursu studenci dostaną do wykonania trzy zadania:
 * [ ] ...
 
 Wyniki, podpisane imieniem i nazwiskiem, należy przesłać mailem do mnie. Z każdego zadania można uzyskać max 10 punktów.
+
+### Proponowana klasyfikacja punkty -> ocena
+
+:warning: Uwaga, to jest tylko draft!
+
+
+procenty | ocena
+----|----
+ 100 % - 91 % | 5
+90 % - 75 % | 4
+74 % - 50 % | 3
+< 50 %| 2
