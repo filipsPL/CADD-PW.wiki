@@ -12,8 +12,8 @@
 Punkty całkowite = 0.5(%obecności) + 0.5(% punktów z zadań)
 
 W trakcie kursu studenci dostaną do wykonania trzy zadania:
-* Rysowanie struktur chemicznych i liczenie parametrów fizykochemicznych
-* 
-* 
+* [x] Rysowanie struktur chemicznych i liczenie parametrów fizykochemicznych
+* [ ] ...
+* [ ] ...
 
 Wyniki, podpisane imieniem i nazwiskiem, należy przesłać mailem do mnie. Z każdego zadania można uzyskać max 10 punktów.
