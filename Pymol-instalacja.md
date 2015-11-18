@@ -6,8 +6,10 @@ Instalacja niezbędnego oprogramowania:
 
 1. Uruchamiamy konsolę
 
- - `apt-get install subversion python-numpy build-essential python-dev python-pmw libglew-dev`
- - `apt-get install freeglut3-dev libpng-dev libfreetype6-dev libxml2-dev`
+ - `sudo apt-get install subversion python-numpy build-essential python-dev python-pmw libglew-dev`
+ - `sudo apt-get install freeglut3-dev libpng-dev libfreetype6-dev libxml2-dev`
+
+:information_source: po wykonaniu `sudo` program poprosi o hasło - należy je podać (hasło takie jak do logowania)
 
 1. nowy katalog: `mkdir pymol`; `cd pymol`
 1. Pobranie źródeł: `svn co svn://svn.code.sf.net/p/pymol/code/trunk/pymol`
