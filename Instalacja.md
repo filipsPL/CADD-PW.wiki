@@ -12,6 +12,12 @@
 
 * podczas następnego uruchamiania wybieramy nasz workplace z listy
 
+### Uruchomienie
+- terminal
+- `cd knime_2.9.4`
+- `./knime`
+- gdy knime się uruchomi, klikamy na jego ikonkę prawym przyciskiem myszy -> dodaj do panelu uruchamiania
+
 
 # Instalacja np w domu
 
