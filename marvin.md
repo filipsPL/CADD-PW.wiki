@@ -14,7 +14,7 @@ Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](ht
 * uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
 * tworzymy katalog: `mkdir marvin`
 * `cd marvin`
-* ściągamy marvina: `wget http://10.26.16.120/~wchem/marvinbeans-15.10.19.0-linux_with_jre64.sh`
+* ściągamy marvina: `wget http://10.26.16.76/~wchem/marvinbeans-15.10.19.0-linux_with_jre64.sh`
 * uruchamiamy instalację: `bash marvinbeans-15.10.19.0-linux_with_jre64.sh`
 * `cd MarvinBeans3`
 * Uruchamiamy program poleceniem: `./MarvinSketch64` lub klikając na ikonkę na pulpicie.
