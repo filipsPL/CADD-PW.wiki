@@ -35,9 +35,14 @@
  1. inne 
 
 # Bioinformatyka
+### Wstęp
 * [Baza PDB](baza_PDB)
 * [Pocket finding and druggability](pocket finding)
+### PyMOL
+* [Instalacja](Pymol-instalacja)
 * [PyMOL](PyMOL)
+
+### Modelowanie homologiczne
 * Modelowanie homologiczne
 * [Wybór struktury w PDB](Wybór struktury w PDB)
 
