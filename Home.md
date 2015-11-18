@@ -19,7 +19,7 @@
 
 # KNIME
 * [Instalacja](Instalacja)
-* Podstawy
+* [Podstawy](Knime podstawy)
 * Rysowanie struktur chemicznych
 * Konwersja struktur chemicznych 
 * Optymalizacja geometrii
