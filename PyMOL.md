@@ -11,5 +11,9 @@ pockets and cavities of different sizes.
 
 http://www.biochemistry.ucla.edu/biochem/Faculty/Hubbell/protocols/Displaying%20cavities%20with%20PyMOL.pdf
 
+## Klawisze
+
+* `label n. CA, "%s%s" % (resn, resi)` - dodanie etykiet do aminokwasów
+
 ## Triki i tipsy
 - http://www-cryst.bioc.cam.ac.uk/members/zbyszek/figures_pymol
