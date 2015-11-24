@@ -20,7 +20,7 @@
 # KNIME
 * [Instalacja](Instalacja)
 * [Podstawy](Knime podstawy)
-* [KNIME ćwiczenia](KNIME-ćwiczenia)
+* [KNIME ćwiczenia #1](KNIME-ćwiczenia)
 
 
 # Bioinformatyka
