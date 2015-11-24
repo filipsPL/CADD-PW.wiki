@@ -15,5 +15,9 @@ http://www.biochemistry.ucla.edu/biochem/Faculty/Hubbell/protocols/Displaying%20
 
 * `label n. CA, "%s%s" % (resn, resi)` - dodanie etykiet do aminokwasów
 
+## Skrypty
+
+`run /home/fstefaniak/sources/color_by_mutation_pymol.py`
+
 ## Triki i tipsy
 - http://www-cryst.bioc.cam.ac.uk/members/zbyszek/figures_pymol
