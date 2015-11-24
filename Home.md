@@ -20,19 +20,8 @@
 # KNIME
 * [Instalacja](Instalacja)
 * [Podstawy](Knime podstawy)
-* Rysowanie struktur chemicznych
-* Konwersja struktur chemicznych 
-* Optymalizacja geometrii
-* wizualizacja
- * korelacje
- * scatter ploty...
-
 * [KNIME ćwiczenia](KNIME-ćwiczenia)
 
-* Podobieństwo cząsteczek chemicznych:
- 1. fingerprinty 
- 1. farmakofory?
- 1. inne 
 
 # Bioinformatyka
 ### Wstęp
