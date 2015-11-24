@@ -25,3 +25,7 @@
 ### Publikacje
 
 Stefaniak F (2015). Prediction of compounds activity in nuclear receptor signaling and stress pathway assays using machine learning algorithms and low dimensional molecular descriptors. Front. Environ. Sci. 3:77. doi: 10.3389/fenvs.2015.00077 
+
+## Zupełnie inne
+
+* https://asciinema.org/ - nagrywanie sesji terminalowej.
