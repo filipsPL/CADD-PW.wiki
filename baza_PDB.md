@@ -3,6 +3,7 @@
 ## PDB
 
 * http://pdb.org/pdb/home/home.do - PDB
+* http://www.rcsb.org/pdb/workbench/workbench.do - RCSB PDB Protein Comparison Tool
 * PDBe - np: http://www.ebi.ac.uk/pdbe-srv/view/entry/4n49/summary.html -> Experiment -> EDS - czy jest (OK) czy nie ma (ŹLE).
 
 ## Narzędzia dodatkowe
