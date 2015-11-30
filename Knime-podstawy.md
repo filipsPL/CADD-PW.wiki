@@ -10,6 +10,10 @@ File -> switch workspace; wybrać swój katalog lub stworzyć nowy
 
 ![alt](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/knime-nodes.png)
 
+## Wejścia - wyjścia nodów
+
+![wewy](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/wejscia-wyjscia.png)
+
 ## Opcje węzła
 
 Kliknięcie prawym przyciskiem myszy na węźle.
