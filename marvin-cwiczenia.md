@@ -17,3 +17,18 @@ Dla cząsteczki **sildenafilu** policzyć:
 
 ### Hints:
 :bulb: pH w różnych częściach przewodu pokarmowego: [link](https://image.slidesharecdn.com/jmsirius2009b-091125074146-phpapp01/95/measuring-pkas-logp-and-solubility-by-automated-titration-9-728.jpg?cb=1259134981)
+
+
+## Oceny
+Odejmowałem punkty za:
+- brak rozwiązanego zadania
+- brak podpisanych zadań (która odpowiedź jest na które pytanie)
+- błędne obliczenia
+- niepełen zakres analizy pH (wykres)
+- brak podanych wartości pH dla których zostały wykonane obliczenia lub wartości nieczytelne
+- błędy w reakcji (np brak grupy metylowej itp)
+
+Nie odejmowałem za:
+- niechlujność
+- brak pokolorowania grupy metylowej na zielono w schemacie reakcji
+- błędne rysunki do robrych obliczeń
