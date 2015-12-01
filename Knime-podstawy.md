@@ -26,3 +26,9 @@ Kliknięcie prawym przyciskiem myszy na węźle.
 <kbd>F7</kbd> - uruchom węzeł (i wszystkie poprzedzające)
 
 <kbd>F2</kbd> - edytuj opis węzła
+
+## Opis niektórych węzłów
+
+|Węzeł|Opis|
+---|---
+| | |
