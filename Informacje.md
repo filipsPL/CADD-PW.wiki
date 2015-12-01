@@ -1,3 +1,7 @@
+## Ankieta nr 2
+
+https://docs.google.com/forms/d/1BOuuyw6q7dzwZvhPVbkbk2snn5pWR7LMJux3VCC_Hho/viewform?usp=send_form
+
 ## Kontakt
 
 ![kontakt](https://img.shields.io/badge/filips-%40ch.pw.edu.pl-orange.svg)
