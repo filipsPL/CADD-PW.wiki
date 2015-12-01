@@ -22,10 +22,9 @@ Wyniki, podpisane imieniem i nazwiskiem, należy przesłać mailem do mnie. Z ka
 
 :warning: Uwaga, to jest tylko draft!
 
-
-procenty | ocena
-----|----
- 100% - 91% | 5
-90% - 75% | 4
-74% - 50% | 3
-< 50%| 2
+- 91 – 100% bardzo dobry (5.0), (skrót słowny: bdb);
+- 81 – 90% plus dobry (4.5), (skrót słowny: +db);
+- 71 – 80% dobry (4.0), (skrót słowny: db);
+- 61 – 70% plus dostateczny (3.5), (skrót słowny: +dst);
+- 51 – 60% dostateczny (3.0), (skrót słowny: dst);
+- poniżej 50% niedostateczny (2.0), (skrót słowny: ndst).
