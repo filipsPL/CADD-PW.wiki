@@ -36,6 +36,12 @@ Kliknięcie prawym przyciskiem myszy na węźle.
 
 <kbd>F2</kbd> - edytuj opis węzła
 
+## Typy zmiennych / kolumn
+
+Niektóre możliwe typy zmiennych / kolumn:
+
+![typy kolumn](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/typy_kolumn.png)
+
 ## Opis niektórych węzłów
 
 |Węzeł|Opis|
@@ -55,3 +61,5 @@ Kliknięcie prawym przyciskiem myszy na węźle.
 | | |
 | | |
 | | |
+
+
