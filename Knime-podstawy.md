@@ -1,3 +1,12 @@
+## Spis treści
+  * [Zmiana katalogów roboczych](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#zmiana-katalogów-roboczych)
+  * [Co jest czym w KNIME](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#co-jest-czym-w-knime)
+  * [Węzły - Nodes](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#węzły---nodes)
+  * [Wejścia - wyjścia nodów](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#wejścia---wyjścia-nodów)
+  * [Opcje węzła](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#opcje-węzła)
+  * [Skróty klawiszowe](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#skróty-klawiszowe)
+  * [Opis niektórych węzłów](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#opis-niektórych-węzłów)
+
 ## Zmiana katalogów roboczych
 
 File -> switch workspace; wybrać swój katalog lub stworzyć nowy
@@ -31,4 +40,18 @@ Kliknięcie prawym przyciskiem myszy na węźle.
 
 |Węzeł|Opis|
 ---|---
+|file reader |czyta dowolny plik tekstowy |
+|row filter |filtrowanie wierszy (wg wartości, zakresu... |
+|column filter |Wywalenie niektórych kolumn|
+|csv writer |zapisuje tabelę jako plik tekstowy csv (do odczytania np w excelu)|
+|xls writer |zapisuje tabelę jako arkusz excela |
+|table to PDF |zapisuje tabelę do pdf'a|
+|statistics|liczy różne parametry statystyczne dla wybranych danych |
+|nominal value row filter |filtruje dane wg zadanych wartości (np `kolor = zielony i czerwony`) |
+|row splitter |dzieli wejściową tabelę na dwie wg zadanych kryteriów |
+|numeric binner |dzieli wartości liczbowe na kategorie |
+|GroupBy |grupuje dane wejściowe wg zadanych kryteriów |
+| | |
+| | |
+| | |
 | | |
