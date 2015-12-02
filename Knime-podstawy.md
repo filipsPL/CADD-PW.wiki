@@ -57,6 +57,8 @@ Niektóre możliwe typy zmiennych / kolumn:
 
 ## Opis niektórych węzłów
 
+### Ogólnego przeznaczenia
+
 |Węzeł|Opis|
 ---|---
 |file reader |czyta dowolny plik tekstowy |
@@ -70,8 +72,22 @@ Niektóre możliwe typy zmiennych / kolumn:
 |row splitter |dzieli wejściową tabelę na dwie wg zadanych kryteriów |
 |numeric binner |dzieli wartości liczbowe na kategorie |
 |GroupBy |grupuje dane wejściowe wg zadanych kryteriów |
-| | |
-| | |
+|Linear Correlation|Korelacja liniowa - kolorowa macierz |
+|Row Sampling |Zmniejszenie liczby wierszy poprzez wybór: pierwszych z tabeli / przypadkowej reprezentacji _n_ wierszy|
+|Interactive table |Tabela umożliwiająca wybór wierszy i ich zakreślenie (HiLite) |
+|HiLite Row Splitter |Podział danych wejściowych na te zakreślone (HiLite) i pozostałe |
+
+
+### Struktury chemiczne
+
+|Węzeł|Opis|
+---|---
+|Molecule type cast |Zamienia dane tekstowe (np ciąg SMILES) na dane strukturalne |
+|Structure normalizer |Standardyzacja / normalizacja struktur chemicznych |
+|Descriptor calculation |Liczenie parametrów cząsteczek (np MW, logP, TPSA...) |
+|Murcko Scaffolds |Wyznacza scaffoldy (szkielety, rusztowania) związków |
+|MCS |Wyznacza Maximum Common Substructure - maksymalną wspólną podstrukturę, wspólną dla wszystkich związków |
+|Marvin Sketch |Rysowanie struktur chemicznych |
 | | |
 | | |
 
