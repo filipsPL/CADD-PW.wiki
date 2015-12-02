@@ -18,6 +18,10 @@ File -> switch workspace; wybrać swój katalog lub stworzyć nowy
 
 Gdy w tabeli nie pojawiają się struktury chemiczne: prawy przycisk myszy na nagłówek, zmienić `render` -> `marvin` lub `indigo`
 
+#### Gdy nie działa prawy przycisk myszy
+
+Należy zapisać workflow, zamknąć go i powtórnie otworzyć.
+
 ## Co jest czym w KNIME
 
 ![alt](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/knime_overview.jpg)
