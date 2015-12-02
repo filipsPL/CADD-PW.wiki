@@ -47,6 +47,8 @@ Kliknięcie prawym przyciskiem myszy na węźle.
 
 <kbd>F2</kbd> - edytuj opis węzła
 
+<kbd>Ctrl</kbd> + <kbd>S</kbd> - zapisz workflow
+
 ## Typy zmiennych / kolumn
 
 Niektóre możliwe typy zmiennych / kolumn:
