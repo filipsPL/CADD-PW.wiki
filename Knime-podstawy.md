@@ -76,6 +76,7 @@ Niektóre możliwe typy zmiennych / kolumn:
 |Row Sampling |Zmniejszenie liczby wierszy poprzez wybór: pierwszych z tabeli / przypadkowej reprezentacji _n_ wierszy|
 |Interactive table |Tabela umożliwiająca wybór wierszy i ich zakreślenie (HiLite) |
 |HiLite Row Splitter |Podział danych wejściowych na te zakreślone (HiLite) i pozostałe |
+|Color Manager|Pokolorowanie rekordów wg wybranych wartości liczbowych (np MW, TPSA, aktywności...)|
 
 
 ### Struktury chemiczne
