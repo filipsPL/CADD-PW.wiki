@@ -1,5 +1,5 @@
 ## Spis treści
-  * [Zmiana katalogów roboczych](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#zmiana-katalogów-roboczych)
+  * [Troubleshooting](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#troubleshooting)
   * [Co jest czym w KNIME](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#co-jest-czym-w-knime)
   * [Węzły - Nodes](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#węzły---nodes)
   * [Wejścia - wyjścia nodów](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#wejścia---wyjścia-nodów)
@@ -7,14 +7,16 @@
   * [Skróty klawiszowe](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#skróty-klawiszowe)
   * [Opis niektórych węzłów](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#opis-niektórych-węzłów)
 
-## Często spotykane problemy
+## Troubleshooting
 
+czyli często spotykane problemy
 #### Zmiana workspace
+
 File -> switch workspace; wybrać swój katalog lub stworzyć nowy
 
 #### Renderowanie struktur chemicznych
 
-Gdy w tabeli nie pojawiają się struktury chemiczne 
+Gdy w tabeli nie pojawiają się struktury chemiczne: prawy przycisk myszy na nagłówek, zmienić `render` -> `marvin` lub `indigo`
 
 ## Co jest czym w KNIME
 
