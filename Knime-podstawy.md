@@ -7,9 +7,14 @@
   * [Skróty klawiszowe](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#skróty-klawiszowe)
   * [Opis niektórych węzłów](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#opis-niektórych-węzłów)
 
-## Zmiana katalogów roboczych
+## Często spotykane problemy
 
+#### Zmiana workspace
 File -> switch workspace; wybrać swój katalog lub stworzyć nowy
+
+#### Renderowanie struktur chemicznych
+
+Gdy w tabeli nie pojawiają się struktury chemiczne 
 
 ## Co jest czym w KNIME
 
