@@ -6,10 +6,12 @@ Zadanie: skonstruować schemat wg poleceń:
  - `CMPD_CHEMBLID` (identyfikator związku)
  - `CANONICAL_SMILES` (struktura w smiles)
  - `STANDARD_VALUE` (% inhibicji w 1uM)
-- zmienić nazwy kolumn:
+
+- zmienić nazwy kolumn (:bulb: tip: column rename)
  - `CMPD_CHEMBLID` -> `ID`
  - `CANONICAL_SMILES` -> `smiles`
  - `STANDARD_VALUE` -> `Inhibicja JAK1 @1uM`
+
 - policzyć parametry fizykochemiczne: logP, TPSA, MW (AMW)
 - policzyć przenikalność przez barierę krew-mózg wg wzoru (:bulb: tip: użyć węzła _math formula_)
 
