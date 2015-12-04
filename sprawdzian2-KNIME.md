@@ -2,7 +2,7 @@
 
 Zadanie: skonstruować schemat wg poleceń:
 - przeczytać dane aktywności związków na kinazę JAK1 z pliku [dostępnego tutaj](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/JAK/JAK1.txt).
-- Odfiltrować kolumny tak, żeby zostały jedynie:
+- odfiltrować kolumny tak, żeby zostały jedynie:
  - `CMPD_CHEMBLID` (identyfikator związku)
  - `CANONICAL_SMILES` (struktura w smiles)
  - `STANDARD_VALUE` (% inhibicji w 1uM)
@@ -32,14 +32,15 @@ Zadanie: skonstruować schemat wg poleceń:
 
 ### Workflow
 
-1) Podpisać trzy pierwsze węzły
-2) Dodać adnotację do schematu (`new workflow annotation) ze swoim imieniem i nazwiskiem
-3) zapisać obrazek workflow'u jako svg (file -> export to SVG)
+1. Podpisać trzy pierwsze węzły
+2. Dodać adnotację do schematu (`new workflow annotation) ze swoim imieniem i nazwiskiem
+3. zapisać obrazek workflow'u jako svg (file -> export to SVG)
 
 
 ### Zaliczenie
 
 Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi trzy pliki, z imieniem i nazwiskiem jako nazwą pliku:
-1) wykres 3D w pliku png
-2) PDFa z tabelą
-3) obrazek workflow'u jako plik svg
+
+1. wykres 3D w pliku png
+2. PDFa z tabelą
+3. obrazek workflow'u jako plik svg
