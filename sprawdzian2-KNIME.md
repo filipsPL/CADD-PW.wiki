@@ -19,7 +19,10 @@ Zadanie: skonstruować schemat wg poleceń:
 
 
 ### Dla tych danych:
-1) **zrobić wykres 3D**: TPSA / logP / AMW; pokolorować punkty wg inhibicji JAK1; rozmiar punktów wg logBB
+1) **zrobić wykres 3D**:
+ - na osiach TPSA / logP / AMW
+ - punkty pokolorowane wg inhibicji JAK1
+ - rozmiar punktów wg logBB
  - wykres zapisać jako png
 
 2) wybrać 10 najlepszych związków w rankingu pareto (:bulb: sorter - sort by - pareto rank - ascending; potem partitioning - 10 sztuk, take from top) 
