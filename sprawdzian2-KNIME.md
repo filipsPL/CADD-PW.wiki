@@ -11,8 +11,10 @@ Zadanie: skonstruować schemat wg poleceń:
  - `CANONICAL_SMILES` -> `smiles`
  - `STANDARD_VALUE` -> `Inhibicja JAK1 @1uM`
 - policzyć parametry fizykochemiczne: logP, TPSA, MW (AMW)
-- policzyć przenikalność przez barierę krew-mózg wg wzoru (_wzór wg J. Chem. Inf. Comput. Sci., Vol. 43, No. 6, 2003_): ![logBBB](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/JAK/BBB.png)
- - :bulb: użyć węzła _math formula_
+- policzyć przenikalność przez barierę krew-mózg wg wzoru (:bulb: tip: użyć węzła _math formula_)
+
+![logBBB](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/JAK/BBB.png)
+
 - policzyć pareto rank dla związków maksymalizując inhibicję JAK1 oraz minimalizując masę molową (AMW)
 
 
@@ -20,11 +22,21 @@ Zadanie: skonstruować schemat wg poleceń:
 1) **zrobić wykres 3D**: TPSA / logP / AMW; pokolorować punkty wg inhibicji JAK1; rozmiar punktów wg logBB
  - wykres zapisać jako png
 
-2) wybrać 10 najlepszych związków w rankingu pareto (:bulb: sorter - sort by - pareto rank - ascending; partitioning) 
+2) wybrać 10 najlepszych związków w rankingu pareto (:bulb: sorter - sort by - pareto rank - ascending; potem partitioning - 10 sztuk, take from top) 
  - dla nich wyznaczyć murcko scaffolds
  - zapisać wynik do PDFa
    - :warning: w Report Author wpisać swoje imię i nazwisko!
 
+### Workflow
+
+1) Podpisać trzy pierwsze węzły
+2) Dodać adnotację do schematu (`new workflow annotation) ze swoim imieniem i nazwiskiem
+3) zapisać obrazek workflow'u jako svg (file -> export to SVG)
+
+
 ### Zaliczenie
 
-Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi:
+Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi trzy pliki, z imieniem i nazwiskiem jako nazwą pliku:
+1) wykres 3D w pliku png
+2) PDFa z tabelą
+3) obrazek workflow'u jako plik svg
