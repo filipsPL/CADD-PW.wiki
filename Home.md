@@ -54,4 +54,4 @@
 * [notatki](bazy_notatki)
 * [godziny](godziny)
 * [stary plan zajęć](planzajec)
-
+* [sp2](sprawdzian2 KNIME)
