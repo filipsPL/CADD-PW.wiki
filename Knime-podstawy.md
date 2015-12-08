@@ -77,6 +77,9 @@ Niektóre możliwe typy zmiennych / kolumn:
 |Interactive table |Tabela umożliwiająca wybór wierszy i ich zakreślenie (HiLite) |
 |HiLite Row Splitter |Podział danych wejściowych na te zakreślone (HiLite) i pozostałe |
 |Color Manager|Pokolorowanie rekordów wg wybranych wartości liczbowych (np MW, TPSA, aktywności...)|
+|Numeric binner|Kategoryzacja wartości liczbowych wg zadanych progów (np na aktywne i nieaktywne itp)|
+|Pareto ranking|Próba znalezienia kompromisu między kilkoma zmiennymi. Im wyższe miejsce w rankingu tym lepiej|
+|GroupBy|_Grupowanie po jakiejś kategorii_|
 
 
 ### Struktury chemiczne
