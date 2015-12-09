@@ -92,7 +92,10 @@ Niektóre możliwe typy zmiennych / kolumn:
 |Murcko Scaffolds |Wyznacza scaffoldy (szkielety, rusztowania) związków |
 |MCS |Wyznacza Maximum Common Substructure - maksymalną wspólną podstrukturę, wspólną dla wszystkich związków |
 |Marvin Sketch |Rysowanie struktur chemicznych |
-| | |
-| | |
+|RDKit Molecule Substructure Filter |Wyszukuje podstruktur w tabeli wejściowej|
+|RDKit fingerprint|Liczy fingerprint ("_00010100010110001..._")dla struktur w tabeli wejściowej|
+|Fingerprint Similarity|Podobieństwo fingerprintów = podobieństwo struktur chemicznych|
+|RDKit Diversity Picker|Wybiera różnorodny (zdywersyfikowany) zbiór struktur|
+|Similarity viewer|Wyświetla heatmap (mapę ciepła) obrazującą zróżnicowanie struktur w tabeli wejściowej. Musi być poprzedzony węzłami: liczenia fingerprintów i Distance Matrix Calculate|
 
 
