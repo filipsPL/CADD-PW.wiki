@@ -7,12 +7,10 @@
 1. ćwiczenia cd + instalacja KNIME | brak zajęć (10 i 12) :ok:
 1. podstawy KNIME | cd ćwiczeń zal. (10 i 12), KNIME wstęp :ok:
 1. KNIME cd. :ok:
+1. KNIME cd. :ok:
 
-
-1. KNIME cd., ćwiczenia KNIME start
-1. ćwiczenia KNIME cd
+1. ćwiczenia KNIME
 1. pdb
 1. pymol
 1. pymol 2
 1. dokowanie
-1. _ogólne_
