@@ -30,3 +30,7 @@
 ## Alignment
 
 * http://www.ebi.ac.uk/Tools/msa/clustalo/ - Multiple Sequence Alignment
+
+## Inne
+
+* https://www.targetvalidation.org/
