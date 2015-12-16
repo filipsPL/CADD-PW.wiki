@@ -26,7 +26,7 @@
 ### Wstęp
 * [Baza PDB](baza_PDB)
 * [Pocket finding and druggability](pocket finding)
-* Modelowanie homologiczne
+* [Modelowanie homologiczne](modelowanie homologiczne)
 * [Wybór struktury w PDB](Wybór struktury w PDB)
 
 
