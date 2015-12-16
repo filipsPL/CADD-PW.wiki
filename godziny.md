@@ -8,9 +8,10 @@
 1. podstawy KNIME | cd ćwiczeń zal. (10 i 12), KNIME wstęp :ok:
 1. KNIME cd. :ok:
 1. KNIME cd. :ok:
+1. ćwiczenia KNIME - sprawdzian :ok:
 
-1. ćwiczenia KNIME
-1. pdb
+
+1. pdb, pocket finding, druggability
 1. pymol
 1. pymol 2
-1. dokowanie
+1. dokowanie, zakończenie
