@@ -17,6 +17,8 @@ Zadanie: skonstruować schemat wg poleceń:
 
 ![logBBB](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/JAK/BBB.png)
 
+(ClogP to po prostu logP)
+
 - policzyć pareto rank dla związków maksymalizując inhibicję JAK1 oraz minimalizując masę molową (AMW)
 
 
