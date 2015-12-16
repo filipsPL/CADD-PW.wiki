@@ -20,7 +20,7 @@
 * [Instalacja](Instalacja)
 * [Podstawy](Knime podstawy)
 * [KNIME ćwiczenia #1](KNIME-ćwiczenia)
-
+* [Sprawdzian #2 - KNIME](sprawdzian2 KNIME) :eyes: 
 
 # Bioinformatyka
 ### Wstęp
@@ -54,4 +54,3 @@
 * [notatki](bazy_notatki)
 * [godziny](godziny)
 * [stary plan zajęć](planzajec)
-* [sp2](sprawdzian2 KNIME)
