@@ -20,11 +20,11 @@
 * [Instalacja](Instalacja)
 * [Podstawy](Knime podstawy)
 * [KNIME ćwiczenia #1](KNIME-ćwiczenia)
-* [Sprawdzian #2 - KNIME](sprawdzian2 KNIME) :pushpin:
+* [Sprawdzian #2 - KNIME](sprawdzian2 KNIME)
 
 # Bioinformatyka
-### Wstęp
-* [Baza PDB](baza_PDB)
+### Wstęp :santa: 
+* [Baza PDB](baza_PDB) :pushpin:
 * [Pocket finding and druggability](pocket finding)
 * [Modelowanie homologiczne](modelowanie homologiczne)
 * [Wybór struktury w PDB](Wybór struktury w PDB)
