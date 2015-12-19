@@ -48,3 +48,18 @@ Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi trzy pliki, z imieniem i nazw
 1. wykres 3D w pliku png
 2. PDFa z tabelą
 3. obrazek workflow'u jako plik svg
+
+
+# Wyniki
+
+**Punkty odejmowałem za:**
+- brak imienia lub nazwiska w PDFie
+- Nie umieszczenie wszystkiego co trzeba na wykresie
+- Brak rozszerzenia przesłanego pliku
+- nie przesłanie tego co trzeba
+
+
+**Nie odejmowałem za:**
+- chaos w schemacie
+- źle podpisane pliki
+- pomniejsze błędy
