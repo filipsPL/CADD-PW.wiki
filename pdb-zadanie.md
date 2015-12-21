@@ -1,6 +1,6 @@
-## PDB: Ćwiczenie:
+## PDB: Ćwiczenia
 
-### 1
+### Ćwiczenie 1
 
 Znaleźć w bazie PDB wszystkie struktury z sekwencją podobną do kinazy TNIK:
 ```fasta
@@ -31,7 +31,7 @@ AQRLKFLCERNDKVFFASVRSGGSSQVFFMTLNRNSMMNW
 ```
 Jaka struktura (kod PDB) jest najbardziej podobna?
 
-### 2
+### Ćwiczenie 2
 
 Ile jest struktur RNA z ligandami? 
 
