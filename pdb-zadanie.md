@@ -36,3 +36,9 @@ Jaka struktura (kod PDB) jest najbardziej podobna?
 Ile jest struktur RNA z ligandami? 
 
 :bulb: Tip: Has ligand: yes, Macromolecule type: contains RNA: yes
+
+### Ćwiczenie 3
+
+Ile struktur białkowych wykrystalizowanych jest z ligandami zawierającymi układ antracenu:
+
+![antracen](http://www.rcsb.org/pdb/images/AN3_270.gif)
