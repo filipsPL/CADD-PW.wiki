@@ -9,9 +9,9 @@
 1. KNIME cd. :ok:
 1. KNIME cd. :ok:
 1. ćwiczenia KNIME - sprawdzian :ok:
+1. struktury 3D - wykład, baza pdb, molprobity, hotspotwizard :ok:
 
 
-1. pdb, pocket finding, druggability
-1. pymol
+1. pocket finding, druggability, pymol
 1. pymol 2
 1. dokowanie, zakończenie
