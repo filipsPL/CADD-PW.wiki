@@ -1,4 +1,8 @@
 * http://dogsite.zbh.uni-hamburg.de/ - on line pocket finder
+* https://www.ebi.ac.uk/pdbsum -> Cleft analysis
+* http://mole.upol.cz/ -  rapid and fully automated location and characterization of channels, tunnels and pores
+
+
   * Stand alone: np: http://fpocket.sourceforge.net/
   * Other tools - list: http://www.vls3d.com/links/bioinformatics/binding-pockets
 
