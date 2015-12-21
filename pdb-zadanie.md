@@ -1,4 +1,7 @@
 ## PDB: Ćwiczenie:
+
+### 1
+
 Znaleźć w bazie PDB wszystkie struktury z sekwencją podobną do kinazy TNIK:
 ```fasta
 >sp|Q9UKE5|TNIK_HUMAN TRAF2 and NCK-interacting protein kinase OS=Homo sapiens GN=TNIK PE=1 SV=1
@@ -27,3 +30,9 @@ EGVYVNTYGRITKDVVLQWGEMPTSVAYIHSNQIMGWGEKAIEIRSVETGHLDGVFMHKR
 AQRLKFLCERNDKVFFASVRSGGSSQVFFMTLNRNSMMNW
 ```
 Jaka struktura (kod PDB) jest najbardziej podobna?
+
+### 2
+
+Ile jest struktur RNA z ligandami? 
+
+:bulb: Tip: Has ligand: yes, Macromolecule type: contains RNA: yes
