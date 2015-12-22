@@ -21,3 +21,14 @@ http://www.biochemistry.ucla.edu/biochem/Faculty/Hubbell/protocols/Displaying%20
 
 ## Triki i tipsy
 - http://www-cryst.bioc.cam.ac.uk/members/zbyszek/figures_pymol
+
+
+## APBS
+
+- ustawić ścieżki do programów, np:
+ - psize.py: `/usr/share/pdb2pqr/src/psize.py`
+ - pdb2pqr.py: `/usr/share/pdb2pqr/pdb2pqr.py`
+- Selection to use: nazwa makromolekuły
+- `set grid`
+- `run APBS`
+
