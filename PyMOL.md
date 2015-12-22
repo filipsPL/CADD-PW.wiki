@@ -32,3 +32,8 @@ http://www.biochemistry.ucla.edu/biochem/Faculty/Hubbell/protocols/Displaying%20
 - `set grid`
 - `run APBS`
 
+## Przydatne komendy
+
+| co napisać | co to robi |
+|-----|------|
+|`cartoon loop`|Pocienia cartoon|
