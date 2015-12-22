@@ -36,4 +36,4 @@ http://www.biochemistry.ucla.edu/biochem/Faculty/Hubbell/protocols/Displaying%20
 
 | co napisać | co to robi |
 |-----|------|
-|`cartoon loop`|Pocienia cartoon|
+|`cartoon loop`|Pocienia cartoon ([więcej przykładów](http://pymol.sourceforge.net/newman/user/S0260cartoons.html))|
