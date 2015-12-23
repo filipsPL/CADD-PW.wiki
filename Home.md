@@ -23,12 +23,11 @@
 * [Sprawdzian #2 - KNIME](sprawdzian2 KNIME)
 
 # Bioinformatyka
-### Wstęp :santa: 
-* [Baza PDB](baza_PDB) :pushpin:
-* [Pocket finding and druggability](pocket finding)
+### Wstęp
+* [Baza PDB](baza_PDB)
+ * [Wybór struktury w PDB](Wybór struktury w PDB)
+* [Pocket finding and druggability](pocket finding) :pushpin:
 * [Modelowanie homologiczne](modelowanie homologiczne)
-* [Wybór struktury w PDB](Wybór struktury w PDB)
-
 
 ### PyMOL
 * [Instalacja](Pymol-instalacja)
