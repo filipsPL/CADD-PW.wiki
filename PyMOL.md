@@ -1,4 +1,16 @@
-# Pocket finding
+# Przydatne komendy
+
+| co napisać | co to robi |
+|-----|------|
+|`cartoon loop`|Pocienia cartoon ([więcej przykładów](http://pymol.sourceforge.net/newman/user/S0260cartoons.html))|
+|`label n. CA, "%s%s" % (resn, resi)` | dodanie etykiet do aminokwasów|
+|`set stereo_mode, 10`<br />`stereo`|obraz 3D do oglądania w okularach niebiesko-różnowych ([inne przykłady](http://www.pymolwiki.org/index.php/Stereo_Mode))|
+
+
+
+# Inne, nie mniej ciekawe.
+
+## Pocket finding
 
 * To display the external surface of interior cavities and pockets, click on Setting →
 Surface → Cavities & Pockets Only. 
@@ -10,10 +22,6 @@ pockets and cavities of different sizes.
 * `set transparency, 0.2`
 
 http://www.biochemistry.ucla.edu/biochem/Faculty/Hubbell/protocols/Displaying%20cavities%20with%20PyMOL.pdf
-
-## Klawisze
-
-* `label n. CA, "%s%s" % (resn, resi)` - dodanie etykiet do aminokwasów
 
 ## Skrypty
 
@@ -31,9 +39,3 @@ http://www.biochemistry.ucla.edu/biochem/Faculty/Hubbell/protocols/Displaying%20
 - Selection to use: nazwa makromolekuły
 - `set grid`
 - `run APBS`
-
-## Przydatne komendy
-
-| co napisać | co to robi |
-|-----|------|
-|`cartoon loop`|Pocienia cartoon ([więcej przykładów](http://pymol.sourceforge.net/newman/user/S0260cartoons.html))|
