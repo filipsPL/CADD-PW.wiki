@@ -30,8 +30,9 @@
 * [Modelowanie homologiczne](modelowanie homologiczne)
 
 ### PyMOL
-* [Instalacja](Pymol-instalacja)
+* [Instalacja](Pymol-instalacja) :pushpin:
 * [PyMOL](PyMOL)
+* [Pymol zaawansowany](PyMOL advanced)
 
 
 ## Dokowanie
