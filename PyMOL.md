@@ -27,7 +27,7 @@
 - **preset** - predefiniowane widoki, np _pretty, publication, ligand sites_
 - **align** - alignowanie = wyrównywanie dwóch obiektów, np dwóch białek.
 - **rename object** - zmiana nazwy obiektu
-- ** duplicate object** - zduplikowanie obiektu
+- **duplicate object** - zduplikowanie obiektu
 - **delete object** - usunięcie obiektu
 - **hydrogens** - manipulacja wodorami - dodanie, usunięcie itp
 - **remove waters** - usunięcie wód (H<sub>2</sub>O)
@@ -36,7 +36,9 @@
 
 ![pymol viewer](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/pymol/menu-dol.png)
 
-
+- **Selecting** - co będzie zaznaczane podczas kliknięcia: reszty (residues), atoms (atomy), chains (łańcuchy)...
+- **S** - pokaż sekwencję (interaktywne!)
+- **F** Full screen
 
 # Przydatne komendy
 
