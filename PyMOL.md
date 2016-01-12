@@ -81,6 +81,3 @@
 |`resn`|nazwy reszt aminokwasowych, np: `select aminokwasy, resn GLY+ALA`<br/>lub innych nazw, np woda: `select woda, resn HOH`|
 |`resi`|Identyfikator (numer) aminokwasu, np: `select reszty, resi 210+222+311`<br /> albo zakres: `select reszty, resi 210-311`|
 |`chain`|Łańcuch, np `select lancuchB, chain B`|
-
-Sposoby wybierania:
-
