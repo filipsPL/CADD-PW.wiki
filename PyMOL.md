@@ -69,7 +69,7 @@
 |-----|------|
 |`cartoon loop`|Pocienia cartoon ([więcej przykładów](http://pymol.sourceforge.net/newman/user/S0260cartoons.html))|
 |`label n. CA, "%s%s" % (resn, resi)` | dodanie etykiet do aminokwasów|
-|`set stereo_mode, 10`<br />`stereo`|obraz 3D do oglądania w okularach niebiesko-różnowych ([inne przykłady](http://www.pymolwiki.org/index.php/Stereo_Mode))|
+|`set stereo_mode, 10`<br />`stereo`|obraz 3D do oglądania w okularach niebiesko-różnowych ([inne przykłady](http://www.pymolwiki.org/index.php/Stereo_Mode))<br />Aby wyjść ze stereo mode, wpisz: `stereo off`|
 
 ## Selekcja
 
