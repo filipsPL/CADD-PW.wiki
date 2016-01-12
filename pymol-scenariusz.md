@@ -7,6 +7,8 @@
 - kolory, labele, show, hide
 - `reinitialize`
 
+- dolne menu: sekwencja
+
 ----
 
 - Dolne menu - select chains
