@@ -60,6 +60,8 @@
 | co napisać | co to robi |
 |-----|------|
 |`png`|Zapisuje to co widać jako plik graficzny png|
+|`h_add`|Dodaje wodory do struktur|
+|`distance wodorowe, receptor, ligand, mode=2`| Pokazuje wiązania wodorowe między receptorem a ligandem|
 
 
 ## Zaawansowane
@@ -68,4 +70,17 @@
 |`cartoon loop`|Pocienia cartoon ([więcej przykładów](http://pymol.sourceforge.net/newman/user/S0260cartoons.html))|
 |`label n. CA, "%s%s" % (resn, resi)` | dodanie etykiet do aminokwasów|
 |`set stereo_mode, 10`<br />`stereo`|obraz 3D do oglądania w okularach niebiesko-różnowych ([inne przykłady](http://www.pymolwiki.org/index.php/Stereo_Mode))|
+
+## Selekcja
+
+`select nowa nazwa, SELEKTOR`
+
+| SELEKTOR | co znaczy |
+|-----|------|
+|`symbol`|atomy o symbolu, np `select polar, symbol n+o`|
+|`resn`|nazwy reszt aminokwasowych, np: `select aminokwasy, resn GLY+ALA`<br/>lub innych nazw, np woda: `select woda, resn HOH`|
+|`resi`|Identyfikator (numer) aminokwasu, np: `select reszty, resi 210+222+311`<br /> albo zakres: `select reszty, resi 210-311`|
+|`chain`|Łańcuch, np `select lancuchB, chain B`|
+
+Sposoby wybierania:
 
