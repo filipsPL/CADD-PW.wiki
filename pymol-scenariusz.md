@@ -1,9 +1,14 @@
 - co jest co
-- fetch 5CF8
+- `fetch 5CF8`
 - Actions:
  - preset
  - zoom
  - remove waters
+- kolory, labele, show, hide
+- `reinitialize`
+
+----
+
 - Dolne menu - select chains
 - remove chain B
 - extract ligand
