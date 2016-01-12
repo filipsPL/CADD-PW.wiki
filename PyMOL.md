@@ -22,6 +22,16 @@
 #### Actions
 
 ![pymol viewer](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/pymol/menu-actions.png)
+
+- **zoom, orient, center** - przybliża, centruje widok na wybranym obiekcie
+- **preset** - predefiniowane widoki, np _pretty, publication, ligand sites_
+- **align** - alignowanie = wyrównywanie dwóch obiektów, np dwóch białek.
+- **rename object** - zmiana nazwy obiektu
+- ** duplicate object** - zduplikowanie obiektu
+- **delete object** - usunięcie obiektu
+- **hydrogens** - manipulacja wodorami - dodanie, usunięcie itp
+- **remove waters** - usunięcie wód (H<sub>2</sub>O)
+
 ### Menu dolne
 
 ![pymol viewer](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/pymol/menu-dol.png)
