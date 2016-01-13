@@ -1,10 +1,14 @@
 # PyMol
 
+## Uruchamianie
+- uruchamiamy terminal (Start -> terminal) lub klawiszami <kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>t</kbd>
+- wpisujemy `/opt/pymol-svn/pymol`
+
 ## Instalacja na zajęciach
 
 Instalacja niezbędnego oprogramowania:
 
-1. Uruchamiamy terminal:  (Start - terminal) lub skrót klawiszowy ctrl+alt+t
+1. Uruchamiamy terminal:  (Start - terminal) lub skrót klawiszowy <kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>t</kbd>
  - `sudo apt-get update`
  - `sudo apt-get install subversion python-numpy build-essential python-dev python-pmw libglew-dev`
  - `sudo apt-get install freeglut3-dev libpng-dev libfreetype6-dev libxml2-dev`
