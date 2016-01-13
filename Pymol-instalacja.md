@@ -5,7 +5,7 @@
 Instalacja niezbędnego oprogramowania:
 
 1. Uruchamiamy terminal:  (Start - terminal) lub skrót klawiszowy ctrl+alt+t
-
+ - `sudo apt-get update`
  - `sudo apt-get install subversion python-numpy build-essential python-dev python-pmw libglew-dev`
  - `sudo apt-get install freeglut3-dev libpng-dev libfreetype6-dev libxml2-dev`
 
