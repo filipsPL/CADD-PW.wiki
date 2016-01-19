@@ -33,6 +33,7 @@
 * [Instalacja](Pymol-instalacja)
 * [PyMOL](PyMOL) :pushpin:
  * [scenariusz zajęć - notatki](pymol-scenariusz)
+ * [SimRNAWeb](simrnaweb) - do przetestowania
  * [pymol - zaliczenie](pymol-zaliczenie)
 
 * [Pymol zaawansowany](PyMOL advanced)
