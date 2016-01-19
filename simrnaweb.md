@@ -1,0 +1,4 @@
+- udac się pod adres http://genesilico.pl/SimRNAweb/
+- submit job
+- wypełnić pierwsze trzy pola (title, email, sequence)
+ - sequence: do dyspozycji zasady G, C, A, U; długość: kilka zasad.
