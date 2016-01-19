@@ -26,14 +26,15 @@
 ### Wstęp
 * [Baza PDB](baza_PDB)
  * [Wybór struktury w PDB](Wybór struktury w PDB)
-* [Pocket finding and druggability](pocket finding) :pushpin:
+* [Pocket finding and druggability](pocket finding)
 * [Modelowanie homologiczne](modelowanie homologiczne)
 
 ### PyMOL
-* [Instalacja](Pymol-instalacja) :pushpin:
-* [PyMOL](PyMOL)
+* [Instalacja](Pymol-instalacja)
+* [PyMOL](PyMOL) :pushpin:
  * [scenariusz zajęć - notatki](pymol-scenariusz)
  * [pymol - zaliczenie](pymol-zaliczenie)
+
 * [Pymol zaawansowany](PyMOL advanced)
 
 
