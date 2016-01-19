@@ -33,6 +33,7 @@
 * [Instalacja](Pymol-instalacja) :pushpin:
 * [PyMOL](PyMOL)
  * [scenariusz zajęć - notatki](pymol-scenariusz)
+ * [pymol - zaliczenie](pymol-zaliczenie)
 * [Pymol zaawansowany](PyMOL advanced)
 
 
