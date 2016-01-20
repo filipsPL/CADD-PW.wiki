@@ -3,7 +3,7 @@ Przygotować strukturę o kodzie wskazanym w arkuszu obecności:
 - zostawić tylko jeden łańcuch
 - ustawić białe tło
 - usunąć wodę
-- wyekstrahować ligand
+- wyekstrahować ligand (jeśli mamy więcej niż jeden ligand to wybrać ten największy)
 - ustawić reprezentację ligandu: sticks
 - reprezentacja białka: cartoon (kolor: rainbow) oraz półprzezroczysta powłoka (kolor: szary)
 - znaleźć wiązania wodorowe między ligandem a białkiem; zmienić ich kolor na widoczny (np niebieski)
