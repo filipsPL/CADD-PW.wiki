@@ -29,4 +29,16 @@
 - png plik1.png
 
 - h_add
+
+---
+
+- `cartoon`: `loop` `rect` `oval` `tube` | `automatic`
+- `set stereo mode, 10`, `stereo`
+
+
 - distance - wiązania wodorowe `distance wodorowe, receptor, ligand, mode=2`
+- dokąd idą wiązania? select residue, show as sticks
+
+**wizards**
+- measurement
+- label
