@@ -2,3 +2,4 @@
 - submit job
 - wypełnić pierwsze trzy pola (title, email, sequence)
  - sequence: do dyspozycji zasady G, C, A, U; długość: kilka zasad.
+ - **zmienić** Number of steps simulation: na 100 lub 10.
