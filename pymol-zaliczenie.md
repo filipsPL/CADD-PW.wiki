@@ -1,6 +1,6 @@
 Przygotować strukturę o kodzie wskazanym w arkuszu obecności:
 - pobrać do pymola
-- wyciąć wszystkie łańcuchy poza łańcuchem A
+- zostawić tylko jeden łańcuch
 - ustawić białe tło
 - usunąć wodę
 - wyekstrahować ligand
