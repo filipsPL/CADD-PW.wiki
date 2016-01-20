@@ -1,5 +1,11 @@
 # Inne, nie mniej ciekawe.
 
+## Galeria do przećwiczenia (z przykładami) :pushpin: 
+
+- http://pymolwiki.org/index.php/Gallery  :pushpin: 
+- http://www-cryst.bioc.cam.ac.uk/members/zbyszek/figures_pymol
+
+
 ## Pocket finding
 
 * To display the external surface of interior cavities and pockets, click on Setting →
@@ -16,10 +22,6 @@ http://www.biochemistry.ucla.edu/biochem/Faculty/Hubbell/protocols/Displaying%20
 ## Skrypty
 
 `run /home/fstefaniak/sources/color_by_mutation_pymol.py`
-
-## Triki i tipsy
-- http://www-cryst.bioc.cam.ac.uk/members/zbyszek/figures_pymol
-
 
 ## APBS
 
