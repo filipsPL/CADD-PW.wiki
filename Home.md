@@ -31,12 +31,12 @@
 
 ### PyMOL
 * [Instalacja](Pymol-instalacja)
-* [PyMOL](PyMOL) :pushpin:
+* [PyMOL](PyMOL) :information_source: 
  * [scenariusz zajęć - notatki](pymol-scenariusz)
  * [SimRNAWeb](simrnaweb) - do przetestowania
- * [pymol - zaliczenie](pymol-zaliczenie)
+ * [pymol - zaliczenie](pymol-zaliczenie) :pushpin:
 
-* [Pymol zaawansowany](PyMOL advanced)
+* [Pymol zaawansowany](PyMOL advanced) :pushpin:
 
 
 ## Dokowanie
@@ -47,10 +47,6 @@
 # ADMET
 * [ADMET](admet)
 * [Ćwiczenia](admet_cwiczenia)
-
-# Inne
-* praca w firmie farmaceutycznej
-* bezpieczeństwo informacji
 
 
 ***
