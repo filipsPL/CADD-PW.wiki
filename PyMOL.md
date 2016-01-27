@@ -90,3 +90,19 @@
 
 - Zaznaczenie aminokwasów hydrofobowych: `select hydrophobes, resn ALA+GLY+VAL+ILE+LEU+PHE+MET+TYR+TRP`
 - Zaznaczenie atomów w okolicy ligandu oprócz innych ligandów (heteroatomów): `select okolice, (ligand around 8) and not het`
+
+## Szybkie pokazanie miejsca wiązania
+
+```
+extract lig, organic
+extract prot, polymer
+
+show surface, prot within 8 of lig
+set two_sided_lighting
+set transparency, 0.5
+show sticks, lig
+orient lig
+
+set surface_color, white
+```
+
