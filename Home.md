@@ -38,13 +38,19 @@
 
 * [Pymol zaawansowany](PyMOL advanced) :pushpin:
 
+## Koniec
+* [Wykład końcowy](https://filipspl.github.io/CADD-PW/koniec.html)
+
+
+# Materiały dodatkowe
+
 
 ## Dokowanie
 
 * Dokowanie - wstęp
 * [rDock](rDock)
 
-# ADMET
+## ADMET
 * [ADMET](admet)
 * [Ćwiczenia](admet_cwiczenia)
 
