@@ -13,6 +13,10 @@
 * http://molprobity.biochem.duke.edu/ - Evaluate X-ray structure: Typical steps for a published X-ray crystal structure or one still undergoing refinement.
 * [PDBsum is a pictorial database](https://www.ebi.ac.uk/thornton-srv/databases/cgi-bin/pdbsum/GetPage.pl?pdbcode=index.html) that provides an at-a-glance overview of the contents of each 3D structure deposited in the Protein Data Bank (PDB). It shows the molecule(s) that make up the structure (ie protein chains, DNA, ligands and metal ions) and schematic diagrams of the interactions between them.
 
+### Sprawdzanie interakcji ligand-białko:
+* https://github.com/ssalentin/plip - standalone
+* https://projects.biotec.tu-dresden.de/plip-web/plip/index - webserver
+
 
 # Konserwacja
 
