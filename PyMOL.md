@@ -49,6 +49,7 @@
 | co napisać | co to robi |
 |-----|------|
 |`fetch 5CF8` | Pobiera z bazy PDB strukturę o podanym kodzie|
+|`set_name old_name, new_name` | Zmiana nazwy obiektu |
 
 
 ## Look and feel
