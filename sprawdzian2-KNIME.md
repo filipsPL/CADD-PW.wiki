@@ -37,7 +37,7 @@ Zadanie: skonstruować schemat wg poleceń:
 ### Workflow
 
 1. Podpisać trzy pierwsze węzły (<kbd>F2</kbd>...)
-2. Dodać adnotację do schematu (`new workflow annotation) ze swoim imieniem i nazwiskiem
+2. Dodać adnotację do schematu (`new workflow annotation`) ze swoim imieniem i nazwiskiem
 3. zapisać obrazek workflow'u jako svg (file -> export to SVG)
 
 
