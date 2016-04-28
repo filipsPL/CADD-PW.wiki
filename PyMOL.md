@@ -107,3 +107,9 @@ orient lig
 set surface_color, white
 ```
 
+## Movies
+
+- `mplay`
+- `mstop`
+- `mpng`
+- bash: `mencoder "mf://*.png" -mf type=png:fps=15 -ovc lavc -o output.avi`
