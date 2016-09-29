@@ -8,8 +8,7 @@ https://docs.google.com/forms/d/e/1FAIpQLSczpu_PiV_Tp3CyhwxKBzIYCLgZUyuE8Yy9nln3
 
 ## Lista obecności:
 
-`https://docs.google.com/spreadsheets/d/1rZ6srHUu374yDuAr14Ttjj` oraz 
-`flQOIDMzVci7rW8jkRE7E/edit?usp=sharing`
+`https://docs.google.com/spreadsheets/d/` oraz `1I0BvOB37wTnvG2SOSWQdmEedolFZxyGx8AfQJpk-R9k/edit?usp=sharing`
 
 ## Punktacja
 
