@@ -16,15 +16,13 @@ https://docs.google.com/forms/d/e/1FAIpQLSczpu_PiV_Tp3CyhwxKBzIYCLgZUyuE8Yy9nln3
 Punkty całkowite = 0.5(%obecności) + 0.5(% punktów z zadań)
 
 W trakcie kursu studenci dostaną do wykonania trzy zadania:
-* [x] Rysowanie struktur chemicznych i liczenie parametrów fizykochemicznych
+* [ ] Rysowanie struktur chemicznych i liczenie parametrów fizykochemicznych
 * [ ] KNIME
-* [ ] ...
+* [ ] PyMOL
 
 Wyniki, podpisane imieniem i nazwiskiem, należy przesłać mailem do mnie. Z każdego zadania można uzyskać max 10 punktów.
 
 ### Proponowana klasyfikacja punkty -> ocena
-
-:warning: Uwaga, to jest tylko draft!
 
 - 91 – 100% bardzo dobry (5.0), (skrót słowny: bdb);
 - 81 – 90% plus dobry (4.5), (skrót słowny: +db);
