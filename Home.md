@@ -1,10 +1,10 @@
 # Wstęp
-* [Informacje, kontakt](Informacje)
+* [Informacje, kontakt](Informacje) :pushpin:
 * [Słowniczek](Słowniczek)
 
 # Bazy danych
 
-* [Bazy danych](Bazy-danych)
+* [Bazy danych](Bazy-danych) :pushpin:
  * [Bazy danych - ćwiczenia](Bazy danych - ćwiczenia)
 * [Małe molekuły](bazy-danych-male-molekuly)
  * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia)
@@ -23,6 +23,7 @@
 * [Instalacja](Instalacja)
 * [Podstawy](Knime podstawy)
 * [KNIME ćwiczenia #1](KNIME-ćwiczenia)
+
 <!---
 * [Sprawdzian #2 - KNIME](sprawdzian2 KNIME)
 --->
