@@ -14,13 +14,18 @@
 * [Ćwiczenia wstępne](struktury cwiczenie wstepne)
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych
 * [MarvinSkech](marvin) - rysowanie i przewidywanie
- * [Sprawdzian #1](marvin-cwiczenia)
+
+<!---
+* [Sprawdzian #1](marvin-cwiczenia)
+--->
 
 # KNIME
 * [Instalacja](Instalacja)
 * [Podstawy](Knime podstawy)
 * [KNIME ćwiczenia #1](KNIME-ćwiczenia)
+<!---
 * [Sprawdzian #2 - KNIME](sprawdzian2 KNIME)
+--->
 
 # Bioinformatyka
 ### Wstęp
@@ -33,10 +38,9 @@
 * [Instalacja](Pymol-instalacja)
 * [PyMOL](PyMOL) :information_source: 
  * [scenariusz zajęć - notatki](pymol-scenariusz)
- * [SimRNAWeb](simrnaweb) - do przetestowania
- * [pymol - zaliczenie](pymol-zaliczenie) :pushpin:
+ * [pymol - zaliczenie](pymol-zaliczenie)
 
-* [Pymol zaawansowany](PyMOL advanced) :pushpin:
+* [Pymol zaawansowany](PyMOL advanced)
 
 ## Koniec
 * [Wykład końcowy](https://filipspl.github.io/CADD-PW/koniec.html)
