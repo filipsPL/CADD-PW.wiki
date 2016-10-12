@@ -4,6 +4,10 @@
 * Pubmed: http://www.ncbi.nlm.nih.gov/pubmed/
 * Google scholar: https://scholar.google.pl/
 
+## Powiązanie target-choroba
+
+* https://www.targetvalidation.org/ -  brings together information on the relationships between potential drug targets and diseases
+
 ## Patenty
 * google patents: http://www.google.com/patents
 * espace net: http://worldwide.espacenet.com/
@@ -30,7 +34,3 @@
 ## Alignment
 
 * http://www.ebi.ac.uk/Tools/msa/clustalo/ - Multiple Sequence Alignment
-
-## Inne
-
-* https://www.targetvalidation.org/
