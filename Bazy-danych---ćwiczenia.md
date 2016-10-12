@@ -1,5 +1,11 @@
 # Bazy danych - ćwiczenia
 
+## Cele terapeutyczne, choroby
+
+1. Znaleźć:
+ - cele cele terapeutyczne związane z chorobą Alzheimera (Alzheimers disease)
+ - z jakimi chorobami związane jest białko PDE5A
+
 ## Sekwencje
 
 1. Znaleźć reszty kluczowe dla aktnywności 2'-O-metylotransferazowej (2'-O-methyltransferase activity) dla poliproteiny wirusa dengi: Dengue virus type 2 (strain Thailand/16681/1984) :point_left: 
