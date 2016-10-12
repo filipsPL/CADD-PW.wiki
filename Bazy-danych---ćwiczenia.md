@@ -8,19 +8,8 @@
 
 ## Sekwencje
 
-1. Znaleźć reszty kluczowe dla aktnywności 2'-O-metylotransferazowej (2'-O-methyltransferase activity) dla poliproteiny wirusa dengi: Dengue virus type 2 (strain Thailand/16681/1984) :point_left: 
-  1. Znaleźć sekwencję domeny metylotransferazowej (słowa kluczowe: mRNA   cap 0-1  NS5-type  MT)
-    1. Wyszukać inne sekwencje w UniProcie zawierające tę domenę. Ile sekwencji udało się znaleźć?
-    1. Wyszukać **podobne** sekwencje **wirusowe** w bazie UniProt. Ile sekwencji recenzowanych udało się znaleźć?
-
-1. Znaleźć zrecenzowane (reviewed) sekwencje metylotransferaz (ang: methyltransferase) należących do Flawiwirusów (taxonomy: Flaviviridae)
-
-1. Jaka jest funkcja, jakie są domeny, co można przewidzieć dla białka o sekwencji: z uniprot o ID: `P14902`
-
-
-Hint: np. InterPro
-
-### Przeszukiwanie baz danych
-
-1. Wyszukać sekwencji podobnych do ludzkiego białka IDO1 - czy różne narzędzia zwracają różne wyniki?
-1. jakie są różnice między 4 napodobniejszymi sekwencjami?
+1. Znaleźć sekwencję poliproteiny wirusa Dengi (Genome polyprotein, Dengue virus type 2) (np: strain Thailand/16681/1984 lub jakikolwiek inny)
+1. Znaleźć zakres aminokwasów odpowiadający domenie "RdRp catalytic domain"
+1. Znaleźć w bazie białka posiadające domenę "RdRp catalytic domain"
+1. Wyszukać sekwencje białek podobne do sekwencji "RdRp catalytic domain" (ok 150 aminokwasów) ( :bulb: BLAST)
+1. Porównać sekwencję poliproteiny wirusa Dengi (znalezioną w pkt. 1) oraz poliproteiny wirusa Zika. Jak bardzo różnią się te sekwencje? (:bulb: np Clustal Omega itp)
