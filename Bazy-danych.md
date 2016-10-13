@@ -24,9 +24,12 @@
 
 ## Szukanie podobnych sekwencji
 
-* http://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE=Proteins&PROGRAM=blastp&RUN_PSIBLAST=on - search protein databases using a protein query. 
-* http://www.ebi.ac.uk/Tools/sss/ncbiblast/ - to find regions of sequence similarity, which will yield functional and evolutionary clues about the structure and function of your novel sequence. 
-* http://toolkit.tuebingen.mpg.de/cs_blast CS-BLAST is an extension to standard NCBI BLAST that allows to increase its sensitivity by a factor of more than two on remote homologs at the same speed.
+* BLAST:
+ * Psi BLAST [NIH](http://blast.ncbi.nlm.nih.gov/Blast.cgi?CMD=Web&PAGE=Proteins&PROGRAM=blastp&RUN_PSIBLAST=on) - search protein databases using a protein query.
+ * Psi BLAST [EBI](https://www.ebi.ac.uk/Tools/sss/psiblast/)
+ * NCBI BLAST [EBI](http://www.ebi.ac.uk/Tools/sss/ncbiblast/) - to find regions of sequence similarity, which will yield functional and evolutionary clues about the structure and function of your novel sequence. 
+ * CS BLAST [MPG](http://toolkit.tuebingen.mpg.de/cs_blast) CS-BLAST is an extension to standard NCBI BLAST that allows to increase its sensitivity by a factor of more than two on remote homologs at the same speed.
+ * BLAST [genome.jp](http://www.genome.jp/tools/blast/)
 * http://toolkit.tuebingen.mpg.de/hhpred - Homology detection & structure prediction by HMM-HMM comparison :warning: WOLNE
 * Inne: http://toolkit.tuebingen.mpg.de/sections/search
 
