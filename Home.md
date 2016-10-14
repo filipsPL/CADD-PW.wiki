@@ -1,11 +1,11 @@
 # Wstęp
-* [Informacje, kontakt](Informacje) :pushpin:
+* [Informacje, kontakt](Informacje)
 * [Słowniczek](Słowniczek)
 
 # Bazy danych
 
-* [Bazy danych](Bazy-danych) :pushpin:
- * [Bazy danych - ćwiczenia](Bazy danych - ćwiczenia)
+* [Bazy danych](Bazy-danych)
+ * [Bazy danych - ćwiczenia](Bazy danych - ćwiczenia) :pushpin:
 * [Małe molekuły](bazy-danych-male-molekuly)
  * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia)
 
