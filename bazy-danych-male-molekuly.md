@@ -1,5 +1,4 @@
-# Małe molekuły
-* [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
+# Małe molekuły (small molecules)
 
 ## Struktury
 
