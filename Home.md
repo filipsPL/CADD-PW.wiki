@@ -6,7 +6,7 @@
 
 * [Bazy danych](Bazy-danych)
  * [Bazy danych - ćwiczenia](Bazy danych - ćwiczenia) :pushpin:
-* [Małe molekuły](bazy-danych-male-molekuly)
+* [Małe molekuły](bazy-danych-male-molekuly) :pushpin:
  * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia)
 
 # Struktury chemiczne
