@@ -3,6 +3,7 @@
 ## Struktury
 
 * http://zinc.docking.org/ (aspirin)
+ * Alternatywnie nowsza wersja: http://zinc15.docking.org/
 * https://pubchem.ncbi.nlm.nih.gov/
 * http://www.chemspider.com/
 * http://www.emolecules.com/
