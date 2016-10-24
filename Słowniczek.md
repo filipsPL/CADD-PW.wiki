@@ -2,6 +2,22 @@
 
 czyli przydatne i często używane terminy.
 
+### Małe molekuły, small molecules
+
+In molecular biology and pharmacology, a small molecule is a **low molecular weight (< 900 daltons) organic compound** that may help regulate a biological process, with a size on the order of 1 nm. Most drugs are small molecules.
+
+The upper molecular-weight limit for a small molecule is approximately **900 daltons**, which **allows for the possibility to rapidly diffuse across cell membranes so that they can reach intracellular sites of action**. In addition, this molecular weight cutoff is a necessary but insufficient condition for oral bioavailability. Finally, a lower molecular weight cutoff of 500 daltons (as part of the "rule of five") has been recommended for small molecule drug development candidates based on the observation that clinical attrition rates are significantly reduced if the molecular weight is kept below this 500 dalton limit.
+
+Most pharmaceuticals are small molecules.
+
+From: https://en.wikipedia.org/wiki/Small_molecule
+
+![chart](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/drug_classes.png)
+
+For the period 2009–2011. Chart from: August 2012 ,Vol. 4, No. 12, Pages 1527-1531 , DOI 10.4155/fmc.12.94 (doi:10.4155/fmc.12.94) 
+
+
+
 ### Target
 
 ![target](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/target.png)
