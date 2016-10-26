@@ -17,20 +17,17 @@
 * http://www.eidogen-sertanty.com/kinasekb.php - Kinase Knowledgebase (KKB)
 * https://www.ebi.ac.uk/chembl/malaria/ - resource for publicly available compounds, targets, assays and data for malaria research
  * Youyou Tu - The Nobel Prize in Physiology or Medicine 2015 "for her discoveries concerning a novel therapy against Malaria" [link](http://www.nobelprize.org/nobel_prizes/medicine/laureates/2015/tu-facts.html)
-
-### Decoys
-* http://dude.docking.org/
-* http://www.dekois.com/
-
-## Inne
-* [Wykład: bioizostery](https://filipspl.github.io/CADD-PW/bioizostery.html#/)
-* http://www.swissbioisostere.ch/ - baza izosterów (COOH)
-
 ## Leki
 * http://www.drugbank.ca/ (1-phenyl-2-aminopropane)
 * http://bidd.nus.edu.sg/group/ttd/ttd.asp (ALK)
 * https://www.ebi.ac.uk/chembl/drugstore
 * http://www.genome.jp/kegg/drug/ -  a comprehensive drug information resource for approved drugs in Japan, USA, and Europe unified based on the chemical structures and/or the chemical components, and associated with target, metabolizing enzyme, and other molecular interaction network information.
+
+
+## Inne
+* [Wykład: bioizostery](https://filipspl.github.io/CADD-PW/bioizostery.html#/)
+* http://www.swissbioisostere.ch/ - baza izosterów (COOH)
+
 
 ## Patenty - struktury chemiczne
 
