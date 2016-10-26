@@ -20,6 +20,8 @@ Properties Using Graph-Based Signatures Douglas E. V. Pires,*,†,‡,§ Tom L. 
 
 * http://bioinformatics.charite.de/supertoxic/index.php?site=home - collected toxic compounds from literature and web sources in the database SuperToxic.
 
+* http://www.swissadme.ch/ - compute physicochemical descriptors as well as predict pharmacokinetics properties and druglike nature of one or multiple small molecules
+
 ### CYP
 
 * http://www.farma.ku.dk/smartcyp/index.php - SMARTCyp predicts the sites in molecules that are most liable to cytochrome P450 mediated metabolism
