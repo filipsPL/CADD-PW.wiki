@@ -12,7 +12,6 @@
 * https://www.ebi.ac.uk/chembl/ (1-phenyl-2-aminopropane, similarity > 99%)
 * Także https://pubchem.ncbi.nlm.nih.gov/ - BioAssay
 * http://www.bindingdb.org/bind/index.jsp
-* http://chemoinfo.ipmc.cnrs.fr/MOLDB/index.html - e-Drug3D offers a facility to explore FDA approved drugs and active metabolites.
 * http://bitterdb.agri.huji.ac.il/ - currently holds over 680 bitter compounds obtained from the literature and from Merck index and their associated 25 human bitter taste receptors (hT2Rs). 
 * http://www.eidogen-sertanty.com/kinasekb.php - Kinase Knowledgebase (KKB)
 * https://www.ebi.ac.uk/chembl/malaria/ - resource for publicly available compounds, targets, assays and data for malaria research
@@ -22,6 +21,8 @@
 * http://bidd.nus.edu.sg/group/ttd/ttd.asp (ALK)
 * https://www.ebi.ac.uk/chembl/drugstore
 * http://www.genome.jp/kegg/drug/ -  a comprehensive drug information resource for approved drugs in Japan, USA, and Europe unified based on the chemical structures and/or the chemical components, and associated with target, metabolizing enzyme, and other molecular interaction network information.
+* http://chemoinfo.ipmc.cnrs.fr/MOLDB/index.html - e-Drug3D offers a facility to explore FDA approved drugs and active metabolites.
+
 
 
 ## Inne
