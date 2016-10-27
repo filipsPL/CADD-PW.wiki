@@ -21,7 +21,13 @@
 
 # Instalacja np w domu
 
-- Program do pobrania za darmo, na różne systemy, ze strony https://www.knime.org/
+- Dostępny na wszystkie platformy na stronie: https://www.knime.org/downloads/overview
+- Nie trzeba wypełniać formularza.
+- Klikamy na zakładkę "(2) Download KNIME"
+- pobieramy: **KNIME Analytics Platform + all free extensions** na wybraną platformę (uwaga, to ponad 1.4GB)
+- Po rozpakowaniu próbujemy uruchomić.
+
+_Opcjonalnie_:
 - Aby cieszyć się wszystkimi nodami, należy dodać dodatkowe repozytoria, jak na obrazku:
 
 ![KNIME repos](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/repos.png)
