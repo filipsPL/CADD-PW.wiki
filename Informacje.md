@@ -1,7 +1,3 @@
-## Ankieta nr 1
-
-https://docs.google.com/forms/d/e/1FAIpQLSczpu_PiV_Tp3CyhwxKBzIYCLgZUyuE8Yy9nln3lRCjpPyvEg/viewform
-
 ## Kontakt
 
 ![kontakt](https://img.shields.io/badge/filips-%40ch.pw.edu.pl-orange.svg)
