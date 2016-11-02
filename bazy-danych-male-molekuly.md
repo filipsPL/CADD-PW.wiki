@@ -44,6 +44,3 @@
 The database is cross-species, cross-technique and covers metabolite structures and their reference spectra as well as their biological roles, locations and concentrations, and experimental data from metabolic experiments. (urea)
 * http://smpdb.ca/ - SMPDB (The Small Molecule Pathway Database) - an interactive, visual database containing more than 618 small molecule pathways found in humans
  * cykl mocznikowy ("Urea Cycle")
-
-# Szacowanie właściwości fiz-chem-admet
-* http://www.organic-chemistry.org/prog/peo/ - OSIRIS Property Explorer
