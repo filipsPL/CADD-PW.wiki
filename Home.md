@@ -1,7 +1,7 @@
 # Wstęp
 * [Informacje, kontakt](Informacje)
 * [Słowniczek](Słowniczek)
-* [Patenty - przykłady](Patenty-przyklady)
+* [Patenty - przykłady](Patenty-przyklady) :star2: 
 
 # Bazy danych
 
