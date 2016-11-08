@@ -31,6 +31,10 @@ Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](ht
 * `cd MarvinBeans3`
 * Uruchamiamy program: `./MarvinSketch64`
 
+## Chemaxon na widnowsach
+
+* skopiować klucz licencyjny do `chemaxon\license.cxl`
+
 # Pomoc
 
 [MarvinSketch User's Guide](https://docs.chemaxon.com/display/marvinsketch/MarvinSketch+User's+Guide)
