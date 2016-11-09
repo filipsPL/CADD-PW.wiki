@@ -7,7 +7,7 @@
 
 Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](https://www.chemaxon.com/download/marvin-suite/#mbeans) (Marvin Beans). Dostępne wersje na platformy Linux, Windows, Mac.
 
-# Instalacja na zajęciach
+# Instalacja/aktualizacja na zajęciach
 
 ### Sposób 1 - zalecany
 
@@ -19,20 +19,10 @@ Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](ht
 * instalujemy klucz licencyjny `cp license.cxl ~/.chemaxon/`
 * Uruchamiamy program klikając na ikonkę "MarvinSketch (64bit)" na pulpicie.
 
-### sposób 2 - awaryjny
-
-* uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
-* Instalujemy javę: `sudo apt-get install openjdk-7-jre`
-* tworzymy katalog: `mkdir marvin`
-* `cd marvin`
-* ściągamy marvina: `wget http://10.26.16.120/~wchem/MarvinBeans3.tar.gz`
-* rozpakowujemy: `tar zxvf MarvinBeans3.tar.gz`
-* `cd MarvinBeans3`
-* Uruchamiamy program: `./MarvinSketch64`
 
 ## Chemaxon na widnowsach
 
-* skopiować klucz licencyjny do `chemaxon\license.cxl`
+* skopiować klucz licencyjny `license.cxl` do `chemaxon\license.cxl`
 
 # Pomoc
 
