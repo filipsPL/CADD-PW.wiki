@@ -8,12 +8,12 @@
 * [Bazy danych](Bazy-danych)
  * [Bazy danych - ćwiczenia](Bazy danych - ćwiczenia)
 * [Małe molekuły](bazy-danych-male-molekuly)
- * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia) :pushpin:
+ * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia)
 
 # Struktury chemiczne
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 * [Ćwiczenia wstępne](struktury cwiczenie wstepne)
-* [Wstęp](struktury-wstep) - formaty struktur chemicznych
+* [Wstęp](struktury-wstep) - formaty struktur chemicznych :pushpin:
 * [MarvinSkech](marvin) - rysowanie i przewidywanie :ballot_box_with_check:
 
 <!---
