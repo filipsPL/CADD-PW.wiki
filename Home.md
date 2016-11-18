@@ -43,6 +43,7 @@
  * [pymol - zaliczenie](pymol-zaliczenie)
 
 * [Pymol zaawansowany](PyMOL advanced)
+* [Pymol zaawansowany: filmy](PyMOL advanced movies)
 
 ## Koniec
 * [Wykład końcowy](https://filipspl.github.io/CADD-PW/koniec.html)
