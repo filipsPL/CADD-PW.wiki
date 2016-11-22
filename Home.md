@@ -40,7 +40,10 @@
 * [Instalacja](Pymol-instalacja)
 * [PyMOL](PyMOL) :information_source: 
  * [scenariusz zajęć - notatki](pymol-scenariusz)
+
+<!---
  * [pymol - zaliczenie](pymol-zaliczenie)
+--->
 
 * [Pymol zaawansowany](PyMOL advanced)
 * [Pymol zaawansowany: filmy](PyMOL advanced movies)
