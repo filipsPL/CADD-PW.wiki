@@ -5,7 +5,7 @@ Dla cząsteczki [diclofenacu](https://pl.wikipedia.org/wiki/Diklofenak) (SMILES:
 * rozpuszczalność w wodzie:
   - do jakiej kategorii należy dany związek? (Solubility category)
   - pokazać wykres zależności rozpuszczalności (w **mg/ml**!) od pH
-  - ile wynosi rozpuszczalność (**mg/ml**!) w pH śliny, żołądka, jelita?
+  - ile wynosi rozpuszczalność (**mg/ml**!) w pH żołądka?
 * Czy istnieją tautomery tej cząsteczki?
 * Policzyć moment dipolowy oraz ładunki cząstkowe
-* Narysować kilka pochodnych tego związku (różne podstawniki, lekkie zmiany w pierścieniu) i spóbować nałożyć te cząsteczki na siebie (3D alignment)
+* Narysować kilka pochodnych tego związku (różne podstawniki, lekkie zmiany w pierścieniu) i spróbować nałożyć te cząsteczki na siebie (3D alignment)
