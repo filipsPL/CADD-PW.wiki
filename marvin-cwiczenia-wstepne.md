@@ -1,4 +1,4 @@
-Dla cząsteczki [diclofenacu](https://pl.wikipedia.org/wiki/Diklofenak) (`O=C(O)Cc1ccccc1Nc2c(Cl)cccc2Cl`):
+Dla cząsteczki [diclofenacu](https://pl.wikipedia.org/wiki/Diklofenak) (SMILES: `O=C(O)Cc1ccccc1Nc2c(Cl)cccc2Cl`) proszę policzyć/wyznaczyć:
 * pKa wszystkich grup których to może dotyczyć; wyświetlić wykres udziału poszczególnych cząsteczek w zależności od pH
 * Jaka forma związku będzie dominować w żołądku? Czy przy tym pH związek będzie dobrze wchłaniany?
 * logP, logD (w pH żołądka) , PSA (polar surface area 2D)
