@@ -27,3 +27,7 @@ Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](ht
 # Pomoc
 
 [MarvinSketch User's Guide](https://docs.chemaxon.com/display/marvinsketch/MarvinSketch+User's+Guide)
+
+# Kłopoty
+
+- _Mam czarne tło, nie wiem co zrobić!_ ODP: zmiana koloru tła na biały (lub inny): view -> colors -> white background
