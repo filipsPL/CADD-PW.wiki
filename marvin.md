@@ -30,4 +30,5 @@ Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](ht
 
 # Kłopoty
 
-- _Mam czarne tło, nie wiem co zrobić!_ ODP: zmiana koloru tła na biały (lub inny): view -> colors -> white background
+- PYTANIE: _Mam czarne tło, nie wiem co zrobić!_
+- ODP: zmiana koloru tła na biały (lub inny): view -> colors -> white background
