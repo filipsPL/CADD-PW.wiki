@@ -35,6 +35,6 @@ Amatorzy doustnego zażywania 1-fenylopropano-2-aminy (potocznie zwanej amfetami
 
 ----
 
-![pH](http://pubs.rsc.org/services/images/RSCpubs.ePlatform.Service.FreeContent.ImageService.svc/ImageService/Articleimage/2010/FO/c0fo00111b/c0fo00111b-f1.gif)
+![pH](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/marvin/digestive.gif)
 
 (Za: Review of in vitro digestion models for rapid screening of emulsion-based systems, David Julian McClements*a and   Yan Lia, Food Funct., 2010,1, 32-59)
