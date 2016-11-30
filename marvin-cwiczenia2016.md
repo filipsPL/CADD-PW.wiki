@@ -14,12 +14,12 @@ Dla cząsteczki, której SMILES są podane na liście obecności, proszę policz
 
 * pKa wszystkich grup których to może dotyczyć (załączyć rysunek); dołączyć odpowiedni wykres udziału poszczególnych form w zależności od pH
 * Dla wartości pH typowych dla śliny, żołądka, jelita (patrz niżej; przyjąć dolne wartości):
-* Jakie formy (major microspecies) będą dominować przy pH w tych miejscach?
-* Policzyć logP, logD (w pH śliny, żołądka, jelita) , PSA (polar surface area 2D). Podać wartości oraz załączyć odpowiednie wizualizacje (dla logP i logD)
-* Policzyć rozpuszczalność w wodzie:
-  - do jakiej kategorii należy dany związek? (Solubility category)
-  - pokazać wykres zależności rozpuszczalności (w **mg/ml**!) od pH
-  - ile wynosi rozpuszczalność (**mg/ml**!) w pH śliny, żołądka, jelita?
+ * Jakie formy (major microspecies) będą dominować przy pH w tych miejscach?
+ * Policzyć logP, logD (w pH śliny, żołądka, jelita) , PSA (polar surface area 2D). Podać wartości oraz załączyć odpowiednie wizualizacje (dla logP i logD)
+ * Policzyć rozpuszczalność w wodzie:
+   - do jakiej kategorii należy dany związek? (Solubility category)
+   - pokazać wykres zależności rozpuszczalności (w **mg/ml**!) od pH
+   - ile wynosi rozpuszczalność (**mg/ml**!) w pH śliny, żołądka, jelita?
 
 * liczbę donorów i akceptorów wiązań wodorowych (podać parametry: Donor count, Donor sites, acceptor count, acceptor sites). Dołączyć odpowiedni wykres zależności liczby HBA i HBD od pH.
 
