@@ -15,7 +15,8 @@
 * [Ćwiczenia wstępne](struktury cwiczenie wstepne)
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [MarvinSkech](marvin) - rysowanie i przewidywanie
-* [MarvinSkech - ćwiczenia wstępne](marvin-cwiczenia-wstepne) :pushpin:
+* [MarvinSkech - ćwiczenia wstępne](marvin-cwiczenia-wstepne)
+* [Zaliczenie 1](marvin-cwiczenia2016) :pushpin:
 
 <!---
 * [Sprawdzian #1](marvin-cwiczenia)
