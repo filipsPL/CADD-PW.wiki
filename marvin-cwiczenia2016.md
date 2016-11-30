@@ -18,9 +18,8 @@ Dla cząsteczki, której SMILES są podane na liście obecności, proszę policz
  * Policzyć logP, logD (w pH śliny, żołądka, jelita) , PSA (polar surface area 2D). Podać wartości oraz załączyć odpowiednie wizualizacje (dla logP i logD)
  * Policzyć rozpuszczalność w wodzie:
    - do jakiej kategorii należy dany związek? (Solubility category)
-   - pokazać wykres zależności rozpuszczalności (w **mg/ml**!) od pH
-   - ile wynosi rozpuszczalność (**mg/ml**!) w pH śliny, żołądka, jelita?
-
+    - pokazać wykres zależności rozpuszczalności (w **mg/ml**!) od pH
+    - ile wynosi rozpuszczalność (**mg/ml**!) w pH śliny, żołądka, jelita?
 * liczbę donorów i akceptorów wiązań wodorowych (podać parametry: Donor count, Donor sites, acceptor count, acceptor sites). Dołączyć odpowiedni wykres zależności liczby HBA i HBD od pH.
 
 # Zadanie dodatkowe (dwa punkty ekstra)
