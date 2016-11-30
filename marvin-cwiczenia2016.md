@@ -10,12 +10,6 @@ Odpowiedzi proszę wklejać do dokumentu Office, który po zakończonej pracy na
 
 # Zadanie 1
 
-Narysować cząsteczkę taką jak na rysunku. Zwrócić uwagę na atomy "na nóżkach" (rodniki? izotopy?)
-
-![rysunek](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/marvin/marvin2016a.png)
-
-# Zadanie 2
-
 Dla cząsteczki, której SMILES są podane na liście obecności, proszę policzyć:
 
 * pKa wszystkich grup których to może dotyczyć (załączyć rysunek); dołączyć odpowiedni wykres udziału poszczególnych form w zależności od pH
