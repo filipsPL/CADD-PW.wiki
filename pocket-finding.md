@@ -3,6 +3,7 @@
 * http://mole.upol.cz/ -  rapid and fully automated location and characterization of channels, tunnels and pores
 
 * Druggability: https://www.ebi.ac.uk/chembl/drugebility/structure (np 1UV5)
+* The computational prediction of allosteric sites in proteins: http://mdl.shsmu.edu.cn/AST/
 
 ---
 
