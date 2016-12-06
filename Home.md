@@ -1,11 +1,13 @@
 ----
-:santa: https://docs.google.com/forms/d/e/1FAIpQLSd5ollWa8w_BWoNM1cgHZUEVhplZXpzleLxn1B5rQ235k14Pw/viewform
+
+https://docs.google.com/forms/d/e/1FAIpQLSd5ollWa8w_BWoNM1cgHZUEVhplZXpzleLxn1B5rQ235k14Pw/viewform
+
 ----
 
 # Wstęp
 * [Informacje, kontakt](Informacje)
 * [Słowniczek](Słowniczek)
-* [Patenty - przykłady](Patenty-przyklady) :star2: 
+* [Patenty - przykłady](Patenty-przyklady)
 
 # Bazy danych
 
@@ -26,7 +28,7 @@
 --->
 
 # KNIME
-* [Instalacja](Instalacja) :pushpin:
+* [Instalacja](Instalacja) :santa: 
 * [Podstawy](Knime podstawy)
 * [KNIME ćwiczenia #1](KNIME-ćwiczenia)
 
