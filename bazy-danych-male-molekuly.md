@@ -20,6 +20,7 @@
 
 ## Leki
 * http://www.drugbank.ca/ (1-phenyl-2-aminopropane)
+* http://drugcentral.org/
 * http://bidd.nus.edu.sg/group/ttd/ttd.asp (ALK)
 * https://www.ebi.ac.uk/chembl/drugstore
 * http://www.genome.jp/kegg/drug/ -  a comprehensive drug information resource for approved drugs in Japan, USA, and Europe unified based on the chemical structures and/or the chemical components, and associated with target, metabolizing enzyme, and other molecular interaction network information.
