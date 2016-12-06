@@ -1,3 +1,7 @@
+----
+:santa: https://docs.google.com/forms/d/e/1FAIpQLSd5ollWa8w_BWoNM1cgHZUEVhplZXpzleLxn1B5rQ235k14Pw/viewform
+----
+
 # Wstęp
 * [Informacje, kontakt](Informacje)
 * [Słowniczek](Słowniczek)
@@ -22,7 +26,7 @@
 --->
 
 # KNIME
-* [Instalacja](Instalacja)
+* [Instalacja](Instalacja) :pushpin:
 * [Podstawy](Knime podstawy)
 * [KNIME ćwiczenia #1](KNIME-ćwiczenia)
 
