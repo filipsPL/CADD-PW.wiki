@@ -19,9 +19,15 @@ Dla cząsteczki, której SMILES są podane na liście obecności, proszę policz
    - do jakiej kategorii należy dany związek? (Solubility category)
     - pokazać wykres zależności rozpuszczalności (w **mg/ml**!) od pH
     - ile wynosi rozpuszczalność (**mg/ml**!) w pH śliny, żołądka, jelita oraz pH=14?
-* liczbę donorów i akceptorów wiązań wodorowych (podać parametry: Donor count, Donor sites, acceptor count, acceptor sites). Dołączyć odpowiedni wykres zależności liczby HBA i HBD od pH.
 * Wkleić zasymulowane widmo 1H NMR i 13C NMR
+* Podać wartość momentu dipolowego. Załączyć odpowiedni rysunek pokazujący ten wektor.
 
+# Zadanie dodatkowe (dwa punkty ekstra)
+
+Cząsteczka 1-fenylopropano-2-aminy (`CC(CC1=CC=CC=C1)N`) wykazuje się znaczną aktywnością biologiczną (można sprawdzić w bazie ChEBL). Jednak przyjmowana doustnie dość słabo się wchłania z przewodu pokarmowego.
+
+1. Co ma wpływ na jej słabe wchłanianie? Proszę przedstawić odpowiednie obliczenia.
+2. Proszę zaproponować strukturę, dla której wchłanianie powinno być lepsze. Proszę przedstawić odpowiednie obliczenia. UWAGA: wydaje się, że grupa aminowa jest kluczowa dla aktywności, więc może lepiej jej nie ruszać.
 
 ----
 
