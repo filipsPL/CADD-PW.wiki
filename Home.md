@@ -1,6 +1,6 @@
-----
-
+<!---
 https://docs.google.com/forms/d/e/1FAIpQLSd5ollWa8w_BWoNM1cgHZUEVhplZXpzleLxn1B5rQ235k14Pw/viewform
+--->
 
 ----
 
@@ -24,13 +24,13 @@ https://docs.google.com/forms/d/e/1FAIpQLSd5ollWa8w_BWoNM1cgHZUEVhplZXpzleLxn1B5
 * [MarvinSkech - ćwiczenia wstępne](marvin-cwiczenia-wstepne)
 
 <!---
-* [Zaliczenie 1](marvin-cwiczenia2016) :pushpin:
+* [Zaliczenie 1](marvin-cwiczenia2016) :santa: 
 --->
 
 # KNIME
 * [Instalacja](Instalacja) 
-* [Podstawy](Knime podstawy) :santa: 
-* [KNIME ćwiczenia #1](KNIME-ćwiczenia) :santa: 
+* [Podstawy](Knime podstawy) 
+* [KNIME ćwiczenia #1](KNIME-ćwiczenia)
 
 <!---
 * [Sprawdzian #2 - KNIME](sprawdzian2 KNIME)
