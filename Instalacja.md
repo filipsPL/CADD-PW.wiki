@@ -7,7 +7,7 @@
 ----
 
 * uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
-* ściągamy knime: `wget http://10.26.16.181/cadd/knime-full_3.2.1.linux.gtk.x86_64.tar.gz`
+* ściągamy knime: `wget http://10.26.16.61/cadd/knime-full_3.2.1.linux.gtk.x86_64.tar.gz`
 * rozpakowujemy: `tar xzf knime-full_3.2.1.linux.gtk.x86_64.tar.gz`
 * `cd knime-full_3.2.1`
 * Uruchamiamy program poleceniem: `./knime`
