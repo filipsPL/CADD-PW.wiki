@@ -28,9 +28,9 @@ https://docs.google.com/forms/d/e/1FAIpQLSd5ollWa8w_BWoNM1cgHZUEVhplZXpzleLxn1B5
 --->
 
 # KNIME
-* [Instalacja](Instalacja) :santa: 
-* [Podstawy](Knime podstawy)
-* [KNIME ćwiczenia #1](KNIME-ćwiczenia)
+* [Instalacja](Instalacja) 
+* [Podstawy](Knime podstawy) :santa: 
+* [KNIME ćwiczenia #1](KNIME-ćwiczenia) :santa: 
 
 <!---
 * [Sprawdzian #2 - KNIME](sprawdzian2 KNIME)
