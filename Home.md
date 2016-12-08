@@ -23,9 +23,9 @@ https://docs.google.com/forms/d/e/1FAIpQLSd5ollWa8w_BWoNM1cgHZUEVhplZXpzleLxn1B5
 * [MarvinSkech](marvin) - rysowanie i przewidywanie
 * [MarvinSkech - ćwiczenia wstępne](marvin-cwiczenia-wstepne)
 
-<!---
+
 * [Zaliczenie 1](marvin-cwiczenia2016) :santa: 
---->
+
 
 # KNIME
 * [Instalacja](Instalacja) 
