@@ -24,12 +24,12 @@
 * [MarvinSkech - ćwiczenia wstępne](marvin-cwiczenia-wstepne)
 
 
-* [Zaliczenie 1](marvin-cwiczenia2016) :santa: 
+* [Zaliczenie 1](marvin-cwiczenia2016)
 
 
 # KNIME
 * [Instalacja](Instalacja) 
-* [Podstawy](Knime podstawy) 
+* [Podstawy](Knime podstawy) :santa: 
 * [KNIME ćwiczenia #1](KNIME-ćwiczenia)
 
 <!---
