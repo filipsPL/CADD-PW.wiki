@@ -23,10 +23,6 @@
 
 # KNIME
 
-```
-http://10.26.16.133/cadd/program1.knwf
-```
-
 * [Instalacja](Instalacja) 
 * [Podstawy](Knime podstawy) :santa: 
 * [KNIME ćwiczenia #1](KNIME-ćwiczenia)
