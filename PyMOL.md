@@ -106,6 +106,11 @@ show sticks, lig
 orient lig
 
 set surface_color, white
+
+
+# set cartoon_fancy_helices, 0
+# set cartoon_transparency, 0.5
+# set ray_trace_mode, 3
 ```
 
 ## Movies
