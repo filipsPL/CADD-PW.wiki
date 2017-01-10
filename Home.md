@@ -28,7 +28,7 @@
 * [KNIME ćwiczenia #1](KNIME-ćwiczenia)
 
 <!---
-* [Sprawdzian #2 - KNIME](sprawdzian2 KNIME)
+* [Sprawdzian #2 - KNIME](sprawdzian2 KNIME_2016A)
 --->
 
 # Bioinformatyka
