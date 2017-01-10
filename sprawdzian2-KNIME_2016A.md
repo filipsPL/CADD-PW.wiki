@@ -19,8 +19,6 @@ Zadanie: skonstruować schemat wg poleceń:
 
 (ClogP to po prostu logP)
 
-- policzyć pareto rank dla związków maksymalizując inhibicję JAK1 oraz minimalizując masę molową (AMW)
-
 
 ### Dla tych danych:
 1) **zrobić wykres 3D**:
@@ -29,7 +27,7 @@ Zadanie: skonstruować schemat wg poleceń:
  - rozmiar punktów wg logBB
  - wykres zapisać jako png
 
-2) wybrać 10 najlepszych związków w rankingu pareto (:bulb: sorter - sort by - pareto rank - ascending; potem partitioning - 10 sztuk, take from top) 
+2) wybrać 10 związków z najlepszą inhibicją (tj największą wartością)  (:bulb: sorter - sort by - inhibicja - descending; potem partitioning - 10 sztuk, take from top) 
  - zapisać wynik do PDFa
    - :warning: w Report Author wpisać swoje imię i nazwisko!
 
