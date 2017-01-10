@@ -17,7 +17,7 @@ Zadanie: skonstruować schemat wg poleceń:
 - policzyć pareto rank dla związków maksymalizując inhibicję JAK1 oraz minimalizując masę molową (AMW)
 
 ### Dla tych danych:
-1) **policzyć macierz korelacji liniowej** (Linear Correlation) a wykres zapisać jako png
+1) **policzyć macierz korelacji liniowej** (Linear Correlation) i zapisać jako png
 
 2) wybrać 10 najlepszych związków w rankingu pareto (:bulb: sorter - sort by - pareto rank - ascending; potem partitioning - 10 sztuk, take from top) 
  - zapisać wynik do PDFa
