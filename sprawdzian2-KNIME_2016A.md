@@ -12,7 +12,7 @@ Zadanie: skonstruować schemat wg poleceń:
  - `CANONICAL_SMILES` -> `smiles`
  - `STANDARD_VALUE` -> `Inhibicja JAK1 @1uM`
 
-- policzyć parametry fizykochemiczne: logP, TPSA, MW (AMW)
+- policzyć parametry fizykochemiczne: logP, TPSA, MW (AMW), HBA i HBD
 - policzyć przenikalność przez barierę krew-mózg wg wzoru (:bulb: tip: użyć węzła _math formula_)
 
 ![logBBB](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/JAK/BBB.png)
@@ -42,7 +42,7 @@ Zadanie: skonstruować schemat wg poleceń:
 
 ### Zaliczenie
 
-Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi trzy pliki, z imieniem i nazwiskiem jako nazwą pliku:
+Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi trzy pliki, z *imieniem i nazwiskiem jako nazwą pliku*:
 
 1. wykres 3D w pliku png
 2. PDFa z tabelą
