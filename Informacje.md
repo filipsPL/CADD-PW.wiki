@@ -1,6 +1,6 @@
 ## Kontakt
 
-![kontakt](https://img.shields.io/badge/filips-%40ch.pw.edu.pl-orange.svg)
+![email address](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png)
 
 ## Lista obecności:
 
