@@ -39,3 +39,5 @@ Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi trzy pliki, z *imieniem i naz
 1. wykres w pliku png
 2. PDFa z tabelą
 3. obrazek workflow'u jako plik svg
+
+Mój adres: ![email address](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png)
