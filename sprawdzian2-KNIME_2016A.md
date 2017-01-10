@@ -42,8 +42,8 @@ Zadanie: skonstruować schemat wg poleceń:
 
 Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi trzy pliki, z *imieniem i nazwiskiem jako nazwą pliku*:
 
-![email address](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png)
-
 1. wykres 3D w pliku png
 2. PDFa z tabelą
 3. obrazek workflow'u jako plik svg
+
+Mój adres: ![email address](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png)
