@@ -26,7 +26,7 @@
 * [Instalacja](Instalacja) 
 * [Podstawy](Knime podstawy)
 * [KNIME ćwiczenia #1](KNIME-ćwiczenia)
-* [Sprawdzian #2 - KNIME](sprawdzian2 KNIME_2016B) :snowflake: 
+* [Sprawdzian #2 - KNIME](sprawdzian2 KNIME_2016C) :snowflake: 
 
 
 # Bioinformatyka
