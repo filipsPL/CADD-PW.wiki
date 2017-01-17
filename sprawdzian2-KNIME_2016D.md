@@ -16,8 +16,8 @@ Zadanie: skonstruować schemat wg poleceń:
 - pokolorować dane wg Masy Molowej (MW) (niskie wartości - fioletowy, wysokie - zielony)
 - przefiltrować dane tak, aby zostały jedynie związki o wartościach logP między 0 a 3
 
-### Dla tych danych:
-1) **policzyć macierz korelacji liniowej** (Linear Correlation) i zapisać jako png
+### Dla tych danych proszę:
+1) wygenerować wykres parallel coordinates; na osiach umieścić inhibicję, logP, TPSA i MW;  wykres zapisać jako png
 
 2) wybrać 10 związków o najwyższej wartości inhibicji (:bulb: sorter - sort by: inhibicja - descending; potem partitioning - 10 sztuk, take from top) 
  - zapisać wynik do PDFa
