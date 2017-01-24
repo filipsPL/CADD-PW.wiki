@@ -1,3 +1,5 @@
+https://docs.google.com/forms/d/18kbmBiXyUHwedQ3qeuw2f2-v2xk6r8KYxpI--9fb7bk/edit?usp=sharing
+
 # Wstęp
 * [Informacje, kontakt](Informacje)
 * [Słowniczek](Słowniczek)
