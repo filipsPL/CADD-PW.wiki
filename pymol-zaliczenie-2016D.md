@@ -6,7 +6,7 @@ Proszę przygotować strukturę o kodzie wskazanym w arkuszu obecności:
 - ustawić tło koloru **piaskowego (sand)**
 - usunąć wodę ze struktury
 - wyekstrahować ligand (jeśli mamy więcej niż jeden ligand to wybrać ten największy)
-- ustawić reprezentację ligandu: sticks
+- ustawić reprezentację ligandu: sticks oraz kolor: **hotpink** oraz **kolorowanie wg pierwiastków** (color by element)
 - reprezentacja białka: cartoon (kolor: **rainbow**) oraz półprzezroczysta powłoka (kolor: szary)
 - znaleźć wiązania wodorowe między ligandem a białkiem; zmienić ich kolor na widoczny (np niebieski)
 - podpisać aminokwasy w białku, które tworzą wiązania wodorowe (labels)
