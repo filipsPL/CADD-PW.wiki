@@ -42,7 +42,7 @@
 * [Instalacja](Pymol-instalacja)
 * [PyMOL](PyMOL) :information_source: 
  * [scenariusz zajęć - notatki](pymol-scenariusz)
- * :hot_pepper: [pymol - zaliczenie](pymol zaliczenie 2016A)
+ * :hot_pepper: [pymol - zaliczenie](pymol zaliczenie 2016B)
 
 
 * [Pymol zaawansowany](PyMOL advanced)
