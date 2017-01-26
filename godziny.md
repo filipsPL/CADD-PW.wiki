@@ -1,3 +1,5 @@
+Tego się trzymamy. Mniej baz danych!
+
 1. Wstęp i wstęp do baz danych :ok:
 2. sekwencje - wstęp, baza uniprot - szczegóły, inne bazy sekwencji; ćwiczenia - początek :ok:
 3. ćwiczenia koniec (15-20'); bazy danych małych cząsteczek: struktury (zinc...), chembldb - wstęp/całość ew inne bazy aktywności :ok:
@@ -10,8 +12,6 @@
 1. KNIME cd. :ok:
 1. ćwiczenia KNIME - sprawdzian :ok:
 1. struktury 3D - wykład, baza pdb, molprobity, hotspotwizard :ok:
-
-
 1. pocket finding, druggability, pymol
 1. pymol 2
 1. dokowanie, zakończenie
