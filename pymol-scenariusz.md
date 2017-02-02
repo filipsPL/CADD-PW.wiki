@@ -35,9 +35,15 @@
 - `cartoon`: `loop` `rect` `oval` `tube` | `automatic`
 - `set stereo mode, 10`, `stereo`
 
-
 - distance - wiązania wodorowe `distance wodorowe, receptor, ligand, mode=2`
 - dokąd idą wiązania? select residue, show as sticks
+
+---
+
+- `fetch 5TQ3`
+- align 
+- `set grid_mode, 1`
+- `set grid_mode, 0`
 
 **wizards**
 - measurement
