@@ -113,6 +113,13 @@ set surface_color, white
 # set ray_trace_mode, 3
 ```
 
+## Inne przydatne
+```python
+# wywala wszystko co jest dalej niż 10 A od objektu
+remove * beyond 10 of objekt
+
+```
+
 ## Movies
 
 - `mplay`
