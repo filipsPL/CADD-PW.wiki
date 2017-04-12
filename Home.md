@@ -43,8 +43,8 @@
  * :hot_pepper: [pymol - zaliczenie](pymol zaliczenie 2016D)
 
 
-* [Pymol zaawansowany](PyMOL advanced)
-* [Pymol zaawansowany: filmy](PyMOL advanced movies)
+* [Pymol zaawansowany](PyMOL-advanced)
+* [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
 
 ## Koniec
 * [Wykład końcowy](https://filipspl.github.io/CADD-PW/koniec.html)
