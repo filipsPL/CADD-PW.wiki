@@ -59,6 +59,7 @@
 |`bg_color white`|kolor tła - biały|
 |`set transparency, 0.5`| przezroczystość|
 |`ray`|raytracing|
+|`set grid_mode,1` `set grid_mode,0` | włącza/wyłącza podział ekranu na części |
 
 ## Inne
 
@@ -67,6 +68,7 @@
 |`png`|Zapisuje to co widać jako plik graficzny png|
 |`h_add`|Dodaje wodory do struktur|
 |`distance wodorowe, receptor, ligand, mode=2`| Pokazuje wiązania wodorowe między receptorem a ligandem|
+|`show_bumps`| Pokazuje nałożenia steryczne reszt (clashes) [wiki](https://pymolwiki.org/index.php/Show_bumps)|
 
 
 ## Zaawansowane
