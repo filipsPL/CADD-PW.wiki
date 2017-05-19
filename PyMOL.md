@@ -109,6 +109,10 @@ orient lig
 
 set surface_color, white
 
+select near_ten, lig around 5
+select complete_res, br. near_ten
+# show as sticks
+
 
 # set cartoon_fancy_helices, 0
 # set cartoon_transparency, 0.5
