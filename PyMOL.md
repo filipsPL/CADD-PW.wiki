@@ -89,6 +89,13 @@
 |`resi`|Identyfikator (numer) aminokwasu, np: `select reszty, resi 210+222+311`<br /> albo zakres: `select reszty, resi 210-311`|
 |`chain`|Łańcuch, np `select lancuchB, chain B`|
 
+Inne
+
+```
+import findseq
+findseq FATEW, protein   # szuka sekwencji FATEW w protein
+```
+
 #### Przykłady
 
 - Zaznaczenie aminokwasów hydrofobowych: `select hydrophobes, resn ALA+GLY+VAL+ILE+LEU+PHE+MET+TYR+TRP`
