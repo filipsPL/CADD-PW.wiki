@@ -10,6 +10,8 @@
 * [Małe molekuły](bazy-danych-male-molekuly)
   * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia)
 
+<!---
+
 # Struktury chemiczne
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
   * [Ćwiczenia wstępne](struktury_cwiczenie_wstepne)
@@ -58,6 +60,8 @@
 ## ADMET
 * [ADMET](admet)
 * [Ćwiczenia](admet_cwiczenia)
+
+--->
 
 ## Inne
 
