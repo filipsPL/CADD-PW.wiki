@@ -63,7 +63,9 @@
 
 --->
 
-## Inne
+***
+
+# Inne
 
 * [English Communication for Scientists](http://www.nature.com/scitable/ebooks/english-communication-for-scientists-14053993/contents)
 
