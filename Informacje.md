@@ -4,9 +4,9 @@
 
 ## Lista obecności:
 
-`https://docs.google.com/spreadsheets/d/` oraz
+`https://docs.google.com/spreadsheets/` oraz
 
-`1I0BvOB37wTnvG2SOSWQdmEedolFZxyGx8AfQJpk-R9k/edit?usp=sharing`
+`d/1GvxQm8RII54nNnXR8XH9LW6A5Dr-YzrAeGVO20gw0MU/edit?usp=sharing`
 
 ## Punktacja
 
