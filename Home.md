@@ -12,7 +12,7 @@
 
 # Struktury chemiczne
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
-* [Ćwiczenia wstępne](struktury cwiczenie wstepne)
+ * [Ćwiczenia wstępne](struktury_cwiczenie_wstepne)
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [MarvinSkech](marvin) - rysowanie i przewidywanie
 * [MarvinSkech - ćwiczenia wstępne](marvin-cwiczenia-wstepne)
