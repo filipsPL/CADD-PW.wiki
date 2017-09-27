@@ -1,5 +1,6 @@
 # Wstęp
 * [Informacje, kontakt](Informacje)
+  * [Przygotowanie komputera](przygotowanie_komputera)
 * [Słowniczek](Słowniczek)
 * [Patenty - przykłady](Patenty-przyklady)
 
