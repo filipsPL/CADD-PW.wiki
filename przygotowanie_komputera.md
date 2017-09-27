@@ -1,0 +1,3 @@
+- uruchamiamy terminal (Start -> terminal) lub klawiszami <kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>t</kbd>
+- dodajemy nowego użytkownika: `sudo adduser cadd2017`; ustawiamy hasło `cadd2017`
+- ustawiamy parametry konta: `sudo adduser cadd2017 sudo`
