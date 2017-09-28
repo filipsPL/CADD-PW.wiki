@@ -8,6 +8,10 @@
 
 `d/1GvxQm8RII54nNnXR8XH9LW6A5Dr-YzrAeGVO20gw0MU/edit?usp=sharing`
 
+## Ankieta
+
+`https://goo.gl/` i `forms/Ic3FDCoMsCWnQ6uX2`
+
 ## Punktacja
 
 Punkty całkowite = 0.5(%obecności) + 0.5(% punktów z zadań)
