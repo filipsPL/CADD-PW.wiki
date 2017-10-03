@@ -12,6 +12,10 @@
 
 `https://goo.gl/` i `forms/Ic3FDCoMsCWnQ6uX2`
 
+## Będziemy potrzebować
+
+![okulary](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Anaglyph_glasses.png/220px-Anaglyph_glasses.png)
+
 ## Punktacja
 
 Punkty całkowite = 0.5(%obecności) + 0.5(% punktów z zadań)
