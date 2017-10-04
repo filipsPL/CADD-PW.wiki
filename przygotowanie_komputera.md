@@ -1,8 +1,7 @@
 - uruchamiamy terminal (Start -> terminal) lub klawiszami <kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>t</kbd>
 - dodajemy nowego użytkownika:
-  - `sudo adduser cadd2017`
+  - `sudo adduser --gecos GECOS cadd2017`
   - Na pierwsze pytanie o hasło (password for...), wpisujemy: **eduuser**
   - ustawiamy hasło dla użytkownika (Enter new UNIX password): **cadd2017**
   - i jeszcze raz to samo (Retype new UNIX password):  **cadd2017**
-  - pozostałe pola zostawiamy puste (enter)
 - ustawiamy parametry konta: `sudo adduser cadd2017 sudo`
