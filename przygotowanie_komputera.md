@@ -2,7 +2,7 @@
 - dodajemy nowego użytkownika:
   - ~~`sudo adduser --gecos GECOS cadd2017`~~
   - `sudo adduser --gecos CADD2017 cadd2017`
-  - Na pierwsze pytanie o hasło (password for...), wpisujemy: **eduuser**
+  - Na pierwsze pytanie o hasło (password for...), wpisujemy: bieżące hasło
   - ustawiamy hasło dla użytkownika (Enter new UNIX password): **cadd2017**
   - i jeszcze raz to samo (Retype new UNIX password):  **cadd2017**
 - ustawiamy parametry konta: `sudo adduser cadd2017 sudo`
