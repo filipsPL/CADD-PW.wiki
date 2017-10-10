@@ -1,3 +1,24 @@
+# 2017/18
+1. Wstęp
+2. Bazy danych?
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+1. 
+
+
+
+# 2016/17
+
 Tego się trzymamy. Mniej baz danych!
 
 1. Wstęp i wstęp do baz danych :ok:
