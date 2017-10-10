@@ -8,10 +8,6 @@
 
 `d/1GvxQm8RII54nNnXR8XH9LW6A5Dr-YzrAeGVO20gw0MU/edit?usp=sharing`
 
-## Ankieta
-
-`https://goo.gl/` i `forms/Ic3FDCoMsCWnQ6uX2`
-
 ## Będziemy potrzebować
 
 ![okulary](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Anaglyph_glasses.png/220px-Anaglyph_glasses.png)
