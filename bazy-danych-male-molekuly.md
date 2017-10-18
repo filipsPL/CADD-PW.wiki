@@ -3,7 +3,7 @@
 ## Struktury - dostawcy (vendors)
 
 * http://zinc15.docking.org/ (:mag_right: aspirin)
- * Alternatywnie starsza wersja: http://zinc.docking.org/
+  * Alternatywnie starsza wersja: http://zinc.docking.org/
 * https://pubchem.ncbi.nlm.nih.gov/
 * http://www.chemspider.com/
 * http://www.emolecules.com/
