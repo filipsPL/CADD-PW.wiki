@@ -1,7 +1,7 @@
 # 2017/18
 1. Wstęp
 2. Bazy danych - sekwencje
-1. Bazy danych - sekwencje - cd (5 min) + ćwiczenia (20 min); małe cząsteczki
+1. Bazy danych - sekwencje - cd (5 min) + ćwiczenia (20 min); małe cząsteczki - wstęp: zinc, pubchem, emolecules;
 1. 
 1. 
 1. 
