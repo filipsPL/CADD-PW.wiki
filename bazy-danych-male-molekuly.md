@@ -1,6 +1,6 @@
 # Małe molekuły (small molecules)
 
-## Struktury
+## Struktury - dostawcy (vendors)
 
 * http://zinc.docking.org/ (aspirin)
  * Alternatywnie nowsza wersja: http://zinc15.docking.org/
@@ -8,7 +8,8 @@
 * http://www.chemspider.com/
 * http://www.emolecules.com/
 
-## Aktywność...
+## Aktywność małych cząsteczek
+
 * https://www.ebi.ac.uk/chembl/ (1-phenyl-2-aminopropane, similarity > 99%)
 * Także https://pubchem.ncbi.nlm.nih.gov/ - BioAssay
 * http://www.bindingdb.org/bind/index.jsp
@@ -19,6 +20,7 @@
 
 
 ## Leki
+
 * http://www.drugbank.ca/ (1-phenyl-2-aminopropane)
 * http://drugcentral.org/
 * http://bidd.nus.edu.sg/group/ttd/ttd.asp (ALK)
@@ -30,6 +32,7 @@
 
 
 ## Inne
+
 * [Wykład: bioizostery](https://filipspl.github.io/CADD-PW/bioizostery.html#/)
 * http://www.swissbioisostere.ch/ - baza izosterów (COOH)
 
