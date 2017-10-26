@@ -1,27 +1,16 @@
 # Małe molekuły - ćwiczenia
 
-* Znaleźć aktywność/aktywności biologiczne związku o strukturze (dowolnie podstawionego lub o podobnej strukturze):
+## 1
 
-![structure](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/bazy_danych/dopalacz.png)
+Dla związku o wzorze:
 
-* Który ze znalezionych związków ma największe Ki (inhibition constant) do receptora kanabinoidowego CB2 (ang: Cannabinoid CB2 receptor)?
+![JWH-081](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/bazy_danych/dopalacz2.png)
 
-* Znaleźć strukturę zarejestrowanych leków których targetem jest RNA.
-* listę leków stosowanych w cukrzycy (Antidiabetic)
-* znaleźć najlepsze potencjalne bioizostery dla 3-metyloindolu (R w pozycji 5)
+SMILES: `CCCCCn3c1ccccc1c(c3)C(=O)c4c2ccccc2c(OC)cc4`
 
-* znaleźć inhibitory kinaz zawierające szkielet 3-metyloindolu ([hint](http://www.eidogen-sertanty.com/kinasekb.php))
+- Znaleźć informację o aktywności i selektywności
+- jakiego działania możemy się spodziewać?
+- Czy związek jest handlowo dostępny?
 
-* dla związku o nazwie `(2S)-4-[3-(5-methyl-2-furyl)benzofuran-2-yl]-2-phenyl-butan-2-ol`
- - ustalić listę dostawców mających ten związek w ofercie
- - znaleźć obliczone wartości logP i TPSA
- - wyszukać dostępne handlowo związki podobne w 80% (Tanimoto similarity)
+## 2
 
-* Dla związku o strukturze:
-
-![zapytanie](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/bazy_danych/zapytanie_patentowe.png)
-
- - znaleźć listę patentów w których występuje ten związek
- - ... lub jego fenylosulfonowa pochodna
-
-* czy siarczan amfetaminy (Amphetamine Sulfate) ma gorzki smak?
