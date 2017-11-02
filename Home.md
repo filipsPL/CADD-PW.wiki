@@ -11,13 +11,15 @@
 * [Małe molekuły](bazy-danych-male-molekuly)
   * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia)
 
-<!---
 
 # Struktury chemiczne
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
-  * [Ćwiczenia wstępne](struktury_cwiczenie_wstepne)
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [MarvinSkech](marvin) - rysowanie i przewidywanie
+
+
+<!---
+  * [Ćwiczenia wstępne](struktury_cwiczenie_wstepne)
 * [MarvinSkech - ćwiczenia wstępne](marvin-cwiczenia-wstepne)
 * [Zaliczenie 1](marvin-cwiczenia2016)
 
