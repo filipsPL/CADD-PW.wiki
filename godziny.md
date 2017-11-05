@@ -4,7 +4,7 @@
 1. Bazy danych - sekwencje - cd (5 min) + ćwiczenia (20 min); małe cząsteczki - wstęp: zinc, pubchem, emolecules;
 1. aktywności cząsteczek - chembldb, bioizostery - wstęp
 1. swiss bioisosters, metabolity; ćwiczenia małe molekuły. ([x] czwartek)
-1. 
+1. :snail: wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy i ćwiczenia
 1. 
 1. 
 1. 
