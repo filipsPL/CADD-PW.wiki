@@ -1,3 +1,7 @@
+- środa 1: ćwiczenia z małych molekuł; :running_man: wykład o parametrach
+- środa 2: wykład o parametrach; :running_man: formaty pliku, marvin
+- czwartek: ćwiczenia z małych molekuł; :running_man: wykład o parametrach
+
 # 2017/18
 1. Wstęp
 2. Bazy danych - sekwencje
