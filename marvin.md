@@ -12,10 +12,10 @@ Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](ht
 ### Sposób 1 - zalecany
 
 * uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
-* ściągamy MarvinBeans: `wget http://10.26.16.182/cadd/marvinbeans-16.10.31.0-linux_with_jre64.sh`
+* ściągamy MarvinBeans: `wget http://10.26.16.147/cadd/marvinbeans-16.10.31.0-linux_with_jre64.sh`
 * uruchamiamy aktualizację: `bash marvinbeans-16.10.31.0-linux_with_jre64.sh`
 * "Yes, update", "I accept the agreement", reszta bez zmian.
-* pobieramy klucz licencyjny: `wget http://10.26.16.182/cadd/license.cxl`
+* pobieramy klucz licencyjny: `wget http://10.26.16.147/cadd/license.cxl`
 * instalujemy klucz licencyjny `cp license.cxl ~/.chemaxon/`
 * Uruchamiamy program klikając na ikonkę "MarvinSketch (64bit)" na pulpicie.
 
