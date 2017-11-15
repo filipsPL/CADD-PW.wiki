@@ -1,6 +1,6 @@
 - środa 1: wykład o parametrach, marvin - do Calculation, protonation; :running_man: 
-- środa 2: wykład o parametrach; :running_man: formaty pliku, marvin
-- czwartek: ćwiczenia z małych molekuł; :running_man: wykład o parametrach
+- środa 2: marvin - do Calculation, protonation; :running_man: 
+- czwartek: ćwiczenia z małych molekuł; :running_man: wykład o parametrach ?
 
 # 2017/18
 1. Wstęp
