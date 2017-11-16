@@ -1,10 +1,10 @@
 # Zadania
 
-Odpowiedzi proszę wklejać do dokumentu Office, który po zakończonej pracy należy wysłać na mój adres mailowy:
+Odpowiedzi proszę wklejać do dokumentu Office, który po zakończonej pracy należy zapisać i wysłać na mój adres mailowy:
 
-![kontakt](https://img.shields.io/badge/filips-%40ch.pw.edu.pl-orange.svg)
+![kontakt](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png)
 
-:warning: Na pierwszej stronie proszę podać: imię, nazwisko, grupę, kod SMILES dla których przeprowadzają państwo obliczenia oraz wartości pH które przyjęliście podczas obliczeń.
+:warning: **Na pierwszej stronie proszę podać**: imię, nazwisko, grupę, kod SMILES dla których przeprowadzają państwo obliczenia oraz wartości pH które przyjęliście podczas obliczeń.
 
 Życzę powodzenia :+1: 
 
