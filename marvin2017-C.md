@@ -16,8 +16,8 @@ Dla cząsteczki, której SMILES są podane na liście obecności, proszę policz
 1. pKa wszystkich grup których to może dotyczyć (załączyć rysunek); dołączyć odpowiedni wykres udziału poszczególnych form w zależności od pH
 2. Czy związek ma szansę wchłaniać się w jamie ustnej, żołądku, jelitach? Odpowiedź uzasadnić.
 3. Dla wartości pH typowych dla śliny, żołądka, jelita proszę:
-  - Policzyć logP, logD (w tych pH); podać wartości oraz załączyć odpowiednie wizualizacje (dla logP i logD)
-  - Policzyć PSA (polar surface area 2D)
+   1. Policzyć logP, logD (w tych pH); podać wartości oraz załączyć odpowiednie wizualizacje (dla logP i logD)
+   2. Policzyć PSA (polar surface area 2D)
 3. Policzyć rozpuszczalność w wodzie:
    1. pokazać wykres zależności rozpuszczalności (w **mg/ml**!) od pH
    2. ile wynosi rozpuszczalność (**mg/ml**!) w pH śliny, żołądka, jelita?
