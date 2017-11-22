@@ -2,10 +2,6 @@
 
 # Instalacja na zajęciach
 
-* Usuwamy starą ikonkę KNIME z panelu po lewej stronie: klikamy prawym przyciskiem myszy -> "usuń z panelu uruchamiania"
-
-----
-
 * uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
 * ściągamy knime: `wget http://10.26.16.137/cadd/knime-full_3.4.2.linux.gtk.x86_64.tar.gz`
 * rozpakowujemy: `tar xzfv knime-full_3.4.2.linux.gtk.x86_64.tar.gz`
