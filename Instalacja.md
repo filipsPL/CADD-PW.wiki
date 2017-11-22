@@ -11,7 +11,7 @@
 * rozpakowujemy: `tar xzfv knime-full_3.4.2.linux.gtk.x86_64.tar.gz`
 * `cd knime-full_3.4.2`
 * Uruchamiamy program poleceniem: `./knime`
-* Zapytani o nazwę workplace wpisujemy `/home/wchem/Dokumenty/filip` (zamieniając filip na swój identyfikator) i **odklikujemy** (jeśli trzeba) "Use this as the default and do not ask again" :warning: 
+* Zapytani o nazwę workplace wpisujemy `/home/cadd2017/Dokumenty/filip` (zamieniając filip na swój identyfikator) i **odklikujemy** (jeśli trzeba) "Use this as the default and do not ask again" :warning: 
 
 * gdy knime się uruchomi, klikamy na jego ikonkę prawym przyciskiem myszy -> dodaj do panelu uruchamiania
 
