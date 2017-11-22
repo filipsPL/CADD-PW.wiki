@@ -1,5 +1,5 @@
 - środa 1: koniec marvina, instalacja KNIME :running_man: zaliczenie marvin, ew KNIME
-- środa 2: koniec marvina, + ? :running_man: zaliczenie marvin, ew KNIME
+- środa 2: koniec marvina, + konfiguracja KNIME :running_man: zaliczenie marvin, ew KNIME
 - czwartek: koniec marvina :running_man: zaliczenie marvin, ew KNIME
 
 # 2017/18
@@ -9,11 +9,8 @@
 1. aktywności cząsteczek - chembldb, bioizostery - wstęp
 1. swiss bioisosters, metabolity; ćwiczenia małe molekuły. ([x] czwartek, środa x2)
 1. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy i ćwiczenia
- - [ ] środa 1
- - [x] środa 2 : wstęp, parametry fiz-chem - wykład
- - [ ] czwartek
-1. 
-1. 
+1. cd ćwiczeń marvina, instalacja/konfiguracja KNIME
+1. ... test Marvin, wstęp KNIME
 1. 
 1. 
 1. 
