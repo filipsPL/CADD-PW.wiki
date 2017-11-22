@@ -1,6 +1,6 @@
-- środa 1: wykład o parametrach, marvin - do Calculation, protonation; :running_man: 
-- środa 2: marvin - do Calculation, protonation; :running_man: 
-- czwartek: ćwiczenia z małych molekuł; :running_man: wykład o parametrach ?
+- środa 1: koniec marvina, instalacja KNIME :running_man: zaliczenie marvin, ew KNIME
+- środa 2: koniec marvina, + ? :running_man: zaliczenie marvin, ew KNIME
+- czwartek: koniec marvina :running_man: zaliczenie marvin, ew KNIME
 
 # 2017/18
 1. Wstęp
