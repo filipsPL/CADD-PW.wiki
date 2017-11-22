@@ -22,12 +22,18 @@
   * [Ćwiczenia wstępne](struktury_cwiczenie_wstepne)
 * [MarvinSkech - ćwiczenia wstępne](marvin-cwiczenia-wstepne)
 * [Zaliczenie 1](marvin-cwiczenia2016)
+--->
+
 
 
 # KNIME
 
 * [Instalacja](Instalacja) 
-* [Podstawy](Knime podstawy)
+* [Podstawy](Knime_podstawy)
+
+
+
+<!---
 * [KNIME ćwiczenia #1](KNIME-ćwiczenia)
 * [Sprawdzian #2 - KNIME](sprawdzian2 KNIME_2016C) :snowflake: 
 
