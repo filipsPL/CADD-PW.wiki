@@ -1,4 +1,4 @@
-# Wstęp :: **GRUPA C**
+# Wstęp :: **GRUPA D**
 
 - Odpowiedzi proszę wklejać do dokumentu Office, który po zakończonej pracy należy zapisać i wysłać na mój adres mailowy: ![kontakt](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png)
 - **Na pierwszej stronie proszę podać**: imię, nazwisko, grupę oraz strukturę w formacie SMILES, dla której przeprowadzają państwo obliczenia.
