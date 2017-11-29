@@ -1,6 +1,6 @@
-- środa 1: koniec marvina, instalacja KNIME :running_man: zaliczenie marvin, ew KNIME
-- środa 2: koniec marvina, + konfiguracja KNIME :running_man: zaliczenie marvin, ew KNIME
-- czwartek: koniec marvina :running_man: zaliczenie marvin, ew KNIME
+- środa 1: zaliczenie marvin, ew KNIME :running_man: KNIME
+- środa 2: zaliczenie marvin, ew KNIME :running_man: KNIME
+- czwartek: zaliczenie marvin, ew KNIME :running_man: KNIME
 
 # 2017/18
 1. Wstęp
@@ -10,8 +10,8 @@
 1. swiss bioisosters, metabolity; ćwiczenia małe molekuły. ([x] czwartek, środa x2)
 1. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy i ćwiczenia
 1. cd ćwiczeń marvina, instalacja/konfiguracja KNIME
-1. ... test Marvin, wstęp KNIME
-1. 
+1. ... test Marvin
+1.  wstęp KNIME
 1. 
 1. 
 1. 
