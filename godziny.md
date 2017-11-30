@@ -1,6 +1,6 @@
 - środa 1: zaliczenie marvin, ew KNIME :running_man: KNIME
 - środa 2: zaliczenie marvin, ew KNIME :running_man: KNIME
-- czwartek: zaliczenie marvin, ew KNIME :running_man: KNIME
+- czwartek: KNIME wstęp i przykłady :running_man: cd KNIME
 
 # 2017/18
 1. Wstęp
@@ -11,7 +11,7 @@
 1. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy i ćwiczenia
 1. cd ćwiczeń marvina, instalacja/konfiguracja KNIME
 1. ... test Marvin
-1.  wstęp KNIME
+1.  wstęp KNIME, KNIME 1
 1. 
 1. 
 1. 
