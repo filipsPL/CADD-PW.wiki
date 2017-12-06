@@ -1,5 +1,5 @@
-- środa 1: zaliczenie marvin, ew KNIME :running_man: KNIME
-- środa 2: zaliczenie marvin, ew KNIME :running_man: KNIME
+- środa 1: KNIME1 :running_man: KNIME2
+- środa 2: KNIME1 :running_man: KNIME2
 - czwartek: KNIME wstęp i przykłady :running_man: cd KNIME
 
 # 2017/18
