@@ -1,23 +1,23 @@
 - środa 1: KNIME1 :running_man: KNIME2
 - środa 2: KNIME1 :running_man: KNIME2
-- czwartek: KNIME wstęp i przykłady :running_man: cd KNIME
+- czwartek: KNIME2 :running_man: KNIME3?
 
 # 2017/18
 1. Wstęp
 2. Bazy danych - sekwencje
-1. Bazy danych - sekwencje - cd (5 min) + ćwiczenia (20 min); małe cząsteczki - wstęp: zinc, pubchem, emolecules;
-1. aktywności cząsteczek - chembldb, bioizostery - wstęp
-1. swiss bioisosters, metabolity; ćwiczenia małe molekuły. ([x] czwartek, środa x2)
-1. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy i ćwiczenia
-1. cd ćwiczeń marvina, instalacja/konfiguracja KNIME
-1. ... test Marvin
-1.  wstęp KNIME, KNIME 1
-1. 
-1. 
-1. 
-1. 
-1. 
-1. 
+3. Bazy danych - sekwencje - cd (5 min) + ćwiczenia (20 min); małe cząsteczki - wstęp: zinc, pubchem, emolecules;
+4. aktywności cząsteczek - chembldb, bioizostery - wstęp
+5. swiss bioisosters, metabolity; ćwiczenia małe molekuły. ([x] czwartek, środa x2)
+6. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy i ćwiczenia
+7. cd ćwiczeń marvina, instalacja/konfiguracja KNIME
+8. ... test Marvin
+9.  wstęp KNIME, KNIME 1
+10. KNIME2
+11. 
+12. :question: pdb, pymol
+13. :question: pymol
+14. :question: test pymol
+15. koniec
 
 p 0645, w 0753, z 0830, s 130A
 
