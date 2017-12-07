@@ -14,10 +14,11 @@
 9.  wstęp KNIME, KNIME 1
 10. KNIME2
 11. 
-12. :question: pdb, pymol
-13. :question: pymol
-14. :question: test pymol
-15. koniec
+12.
+13. :question: pdb, pymol
+14. :question: pymol
+15. :question: test pymol
+
 
 p 0645, w 0753, z 0830, s 130A
 
