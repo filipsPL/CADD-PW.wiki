@@ -18,14 +18,8 @@
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem
-* [Sprawdzian!](marvin2017_E)
+* [Sprawdzian - komentarz](marvin2017_komentarz)
 
-
-<!---
-  * [Ćwiczenia wstępne](struktury_cwiczenie_wstepne)
-* [MarvinSkech - ćwiczenia wstępne](marvin-cwiczenia-wstepne)
-* [Zaliczenie 1](marvin-cwiczenia2016)
---->
 
 
 
