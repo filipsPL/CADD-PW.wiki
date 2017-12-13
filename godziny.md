@@ -1,5 +1,5 @@
-- środa 1: KNIME1 :running_man: KNIME2
-- środa 2: KNIME1 :running_man: KNIME2
+- środa 1: KNIME2 :running_man: KNIME3 - fingerprinty, wyszukiwanie podobnych
+- środa 2: KNIME2 :running_man: KNIME3 - fingerprinty, wyszukiwanie podobnych
 - czwartek: KNIME2 :running_man: KNIME3?
 
 # 2017/18
