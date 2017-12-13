@@ -1,5 +1,3 @@
-:raised_hand_with_fingers_splayed: [ankieta](https://docs.google.com/forms/d/e/1FAIpQLSefLfTRCgDf2WIfwOusquC8VFCsp-USKnRjgEbDw7tPbKHlLw/viewform)
-
 # Wstęp
 * [Informacje, kontakt](Informacje)
   * [Przygotowanie komputera](przygotowanie_komputera)
