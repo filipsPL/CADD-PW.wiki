@@ -4,10 +4,10 @@ Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych
 
 # Pytania
 
+1. jak wygląda statystyka aktywności (IC50) dla tych związków? Jaka jest wartość średnia, minimalna, maksymalna? (:bulb: _tabela?_)
+1. Czy aktywność tych związków jest skorelowana z logP, TPSA, masą molową (MW)? (:bulb: _wykres 3D? inny wykres? inny rysunek?_)
+1. Jak wygląda struktura 10 najaktywniejszych związków? (:bulb: _tabela-screenshot?_)
 1. jak bardzo zróżnicowana strukturalnie jest to pula związków? (:bulb: _wykres/rysunek?_)
-2. jak wygląda statystyka aktywności (IC50) dla tych związków? Jaka jest wartość średnia, minimalna, maksymalna? (:bulb: _tabela?_)
-3. Czy aktywność tych związków jest skorelowana z logP, TPSA, masą molową (MW)? (:bulb: _wykres 3D? inny wykres? inny rysunek?_)
-4. Jak wygląda struktura 10 najaktywniejszych związków? (:bulb: _tabela-screenshot?_)
 
 
 # Odpowiedzi
