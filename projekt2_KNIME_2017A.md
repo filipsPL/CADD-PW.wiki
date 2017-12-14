@@ -1,6 +1,6 @@
 # PROJEKT
 
-Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych inhibitorów białek. Dla wskazanego na liście obecności targetu należy pobrać dane z bazy danych ChemBlDb i za pomocą platformy KNIME dokonać odpowiednich analiz. Analizy te mają pomóc odpowiedzieć na postawione niżej pytania:
+Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych inhibitorów białek. Dla wskazanego na liście obecności targetu należy pobrać dane z bazy danych ChemBlDb (najlepiej IC50) i za pomocą platformy KNIME dokonać odpowiednich analiz. Analizy te mają pomóc odpowiedzieć na postawione niżej pytania:
 
 # Pytania
 
