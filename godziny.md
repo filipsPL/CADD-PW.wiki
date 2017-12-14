@@ -13,9 +13,9 @@
 8. ... test Marvin
 9.  wstęp KNIME, KNIME 1
 10. KNIME2
-11. :question: KNIME3 (przeszukiwania, Machine learning), początek projektu?
-12. :question: KNIME4 - koniec projektu? | krystalizacja, pdb
-13. :question: pymol
+11. KNIME3 (przeszukiwania, Machine learning), początek projektu
+12. :question: KNIME4 - koniec projektu? | krystalizacja, pdb [przed świętami]
+13. :question: pymol [po świętach]
 14. --
 15. :question: test pymol
 
