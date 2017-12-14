@@ -25,7 +25,7 @@
 
 * [Instalacja](Instalacja) 
 * [Podstawy](Knime_podstawy)
-* [Projekt](projekt2_KNIME_2017A)
+* [Projekt](projekt2_KNIME_2017A) :hot_pepper: 
 
 
 <!---
