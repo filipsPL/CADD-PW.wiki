@@ -25,31 +25,30 @@
 
 * [Instalacja](Instalacja) 
 * [Podstawy](Knime_podstawy)
-* [Projekt](projekt2_KNIME_2017A) :hot_pepper: 
+* [Projekt](projekt2_KNIME_2017A) :snowman_with_snow: :snowflake: :santa:   
 
 
-<!---
-* [KNIME ćwiczenia #1](KNIME-ćwiczenia)
-* [Sprawdzian #2 - KNIME](sprawdzian2 KNIME_2016C) :snowflake: 
+
 
 
 # Bioinformatyka
 ### Wstęp
 * [Baza PDB](baza_PDB)
- * [Wybór struktury w PDB](Wybór struktury w PDB)
-* [Pocket finding and druggability](pocket finding)
-* [Modelowanie homologiczne](modelowanie homologiczne)
+ * [Wybór struktury w PDB](Wybór_struktury_w_PDB)
+* [Pocket finding and druggability](pocket_finding)
+* [Modelowanie homologiczne](modelowanie_homologiczne)
 
 ### PyMOL
 * [Instalacja](Pymol-instalacja)
-* [PyMOL](PyMOL) :information_source: 
+* [PyMOL](PyMOL)
  * [scenariusz zajęć - notatki](pymol-scenariusz)
- * :hot_pepper: [pymol - zaliczenie](pymol zaliczenie 2016D)
+
 
 
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
 
+<!---
 ## Koniec
 * [Wykład końcowy](https://filipspl.github.io/CADD-PW/koniec.html)
 
