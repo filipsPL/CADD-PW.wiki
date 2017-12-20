@@ -4,7 +4,18 @@
 - uruchamiamy terminal (Start -> terminal) lub klawiszami <kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>t</kbd>
 - wpisujemy `/opt/pymol-svn/pymol`
 
-## Instalacja na zajęciach
+------
+
+
+## Instalacja linuxie (debian like)
+
+1. Uruchamiamy terminal:  (Start - terminal) lub skrót klawiszowy <kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>t</kbd>
+2. Wpisujemy polecenie `sudo apt-get install pymol`
+
+:information_source: po wykonaniu `sudo` program poprosi o hasło - należy je podać (hasło takie jak do logowania)
+
+
+## (opcjonalnie) Kompilacja ze źródeł
 
 Instalacja niezbędnego oprogramowania:
 
@@ -29,3 +40,8 @@ More info: [tutaj](http://www.pymolwiki.org/index.php/Linux_Install#Get_latest_s
 
 ## (Instalacja na windows)
 [windows](pymol-windows)
+
+
+## Uruchamianie
+- uruchamiamy terminal (Start -> terminal) lub klawiszami <kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>t</kbd>
+- wpisujemy `/opt/pymol-svn/pymol`
