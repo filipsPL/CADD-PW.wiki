@@ -10,6 +10,9 @@ Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych
 1. jak bardzo zróżnicowana strukturalnie jest to pula związków? (:bulb: _wykres/rysunek?_)
 
 
+:bulb: UWAGA: W tabeli pobranej z bazy ChemblDb aktywność związku (czyli w tym przypadku wartość IC50) znajduje się w kolumnie *STANDARD_VALUE*
+
+
 # Odpowiedzi
 
 Odpowiedzi należy przysłać na adres:
