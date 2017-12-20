@@ -10,7 +10,10 @@ Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych
 1. jak bardzo zróżnicowana strukturalnie jest to pula związków? (:bulb: _wykres/rysunek?_)
 
 
-:bulb: UWAGA: W tabeli pobranej z bazy ChemblDb aktywność związku (czyli w tym przypadku wartość IC50) znajduje się w kolumnie *STANDARD_VALUE*
+:bulb: **UWAGI:**
+
+- W tabeli pobranej z bazy ChemblDb aktywność związku (czyli w tym przypadku wartość IC50) znajduje się w kolumnie *STANDARD_VALUE*
+- Dla wartości IC50 - im niższa wartość, tym związek jest bardziej aktywny. Proszę pamiętać przy sortowaniu wyników, wyłanianiu związków najbardziej aktywnych itp. Patrz [wpis na wiki](https://github.com/filipsPL/CADD-PW/wiki/S%C5%82owniczek#aktywno%C5%9B%C4%87-ic50-ec50-ki).
 
 
 # Odpowiedzi
