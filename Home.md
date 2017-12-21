@@ -29,7 +29,7 @@
 # Bioinformatyka
 ### Wstęp
 * [Baza PDB](baza_PDB)
- * [Wybór struktury w PDB](Wybór_struktury_w_PDB)
+* [Wybór struktury w PDB](Wybór_struktury_w_PDB)
 * [Pocket finding and druggability](pocket_finding)
 * [Modelowanie homologiczne](modelowanie_homologiczne)
 
