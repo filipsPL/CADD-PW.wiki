@@ -26,11 +26,6 @@
 * [Instalacja](Instalacja) 
 * [Podstawy](Knime_podstawy)
 * [Projekt](projekt2_KNIME_2017A) :snowman_with_snow: :snowflake: :santa:   
-
-
-
-
-
 # Bioinformatyka
 ### Wstęp
 * [Baza PDB](baza_PDB)
@@ -42,9 +37,6 @@
 * [Instalacja](Pymol-instalacja)
 * [PyMOL](PyMOL)
  * [scenariusz zajęć - notatki](pymol-scenariusz)
-
-
-
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
 
