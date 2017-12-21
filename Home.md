@@ -17,7 +17,7 @@
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem
 * [Sprawdzian - komentarz](marvin2017_komentarz)
-
+* [Marvin dla spóźnialskich](marvin2017_E)
 
 
 
