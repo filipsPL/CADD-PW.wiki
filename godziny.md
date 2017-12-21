@@ -1,6 +1,6 @@
-- środa 1: KNIME2 :running_man: KNIME3 - fingerprinty, wyszukiwanie podobnych
-- środa 2: KNIME2 :running_man: KNIME3 - fingerprinty, wyszukiwanie podobnych
-- czwartek: KNIME2 :running_man: KNIME3?
+- środa 1: początek projektu :running_man: koniec projektu; struktury 3D
+- środa 2: początek projektu :running_man: koniec projektu; struktury 3D
+- czwartek: koniec projektu; struktury 3D :running_man: pymol?
 
 # 2017/18
 1. Wstęp
@@ -14,7 +14,7 @@
 9.  wstęp KNIME, KNIME 1
 10. KNIME2
 11. KNIME3 (przeszukiwania, Machine learning), początek projektu
-12. :question: KNIME4 - koniec projektu? | krystalizacja, pdb [przed świętami]
+12. KNIME4 - koniec projektu? | krystalizacja, pdb [przed świętami]
 13. :question: pymol [po świętach]
 14. --
 15. :question: test pymol
