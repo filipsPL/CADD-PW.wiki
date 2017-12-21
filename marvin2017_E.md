@@ -26,6 +26,9 @@ Dla cząsteczki, której SMILES są podane na liście obecności, proszę policz
 
 * Podać liczbę HBA i HBD w pH=2 i pH=12. Dołączyć odpowiedni wykres zależności od pH
 * Wyznaczyć możliwe struktury rezonansowe. Dołączyć odpowiedni rysunek.
+* Wkleić zasymulowane widmo 1H NMR i 13C NMR
+* Podać wartość momentu dipolowego. Załączyć odpowiedni rysunek pokazujący ten wektor.
+
 
 ----
 
