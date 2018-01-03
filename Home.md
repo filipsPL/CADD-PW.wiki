@@ -1,3 +1,7 @@
+:warning: **UWAGA** W dniach 17 i 18 stycznia 2018 brak zajęć.
+
+----
+
 # Wstęp
 * [Informacje, kontakt](Informacje)
   * [Przygotowanie komputera](przygotowanie_komputera)
