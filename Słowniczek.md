@@ -63,3 +63,7 @@ ADMET – akronim odzwierciedlający w skrócie losy leku w ustroju, po jego pod
 *    M – metabolism (metabolizm)
 *    E – excretion (wydalanie)
 *    T - toxicity (toksyczność)
+
+
+### Przydatne informacje
+- [How do Drugs Work?](https://cdn.rcsb.org/pdb101/learn/resources/how-do-drugs-work-flyer.pdf)
