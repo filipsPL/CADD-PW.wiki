@@ -1,42 +1,44 @@
-- co jest co
-- `fetch 5CF8`
-- Actions:
+# Piaskownica
+- `fetch 5CF8` - pobranie kompleksu z bazy PDB
+- co jest czym w pymolu, myszologia
+- [A]ctions:
  - preset
  - zoom
  - remove waters
-- kolory, labele, show, hide
-- `reinitialize`
+ - ...
+- [s]how, [h]ide, [C]olors
+- menu myszy: Selection: chain, atoms, ....
+- dolne menu: [F]ullscreen, obroty, sekwencja
+- :bulb: UWAGA: brak możliwości UNDO
+- :bulb: Zapisywanie sesji pymola
 
-- dolne menu: sekwencja
-
-----
-
+# "Na czysto"
+- `reinitialize` - :warning: Wyczyszczenie wszystkiego
+- `fetch 5CF8`  (poprzez strzałkę w górę w command line prompt)
+- remove waters
+- Actions - preset - preety
 - Dolne menu - select chains
 - remove chain B
 - extract ligand
 - rename ligand
 - duplicate białko
 
-
 **komendy**
 
-- bg_color
-- ray ?
+- `bg_color`
+- `ray` - raytracing
 - set transparency, 0.5
 - jedno białko: hide everything, show surface
 - kolor surface gray
-- ray?
-- png plik1.png
-
-- h_add
+- `ray`
+- `png plik1.png` - zapis do pliku graficznego
 
 ---
 
-- `cartoon`: `loop` `rect` `oval` `tube` | `automatic`
-- `set stereo mode, 10`, `stereo`
-
-- distance - wiązania wodorowe `distance wodorowe, receptor, ligand, mode=2`
-- dokąd idą wiązania? select residue, show as sticks
+- `cartoon`: `loop` `rect` `oval` `tube` | `automatic` -- zmiana reprezentacji makaronowej. Pokazać <kbd>TAB</kbd> do dokończenia komendy (po przyciśnięciu <kbd>ESC</kbd>
+- `set stereo mode, 10`, `stereo` - lub z menu głównego
+- wiązania wodorowe `distance wodorowe, receptor, ligand, mode=2`
+- dokąd idą wiązania? select residue, show as sticks/lines
 
 ---
 
@@ -46,5 +48,5 @@
 - `set grid_mode, 0`
 
 **wizards**
-- measurement
+- measurement - distance, angle
 - label
