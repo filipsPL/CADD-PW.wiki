@@ -2,13 +2,13 @@
 - `fetch 5CF8` - pobranie kompleksu z bazy PDB
 - co jest czym w pymolu, myszologia
 - [A]ctions:
- - preset
- - zoom
- - remove waters
- - ...
-- [s]how, [h]ide, [C]olors
-- menu myszy: Selection: chain, atoms, ....
-- dolne menu: [F]ullscreen, obroty, sekwencja
+  - preset
+  - zoom
+  - remove waters
+  - ...
+- [S]how, [H]ide, [C]olors
+- menu myszy: Selection: chain, atoms, residues ....
+- dolne menu: [F]ullscreen, obroty, [S]ekwencja
 - :bulb: UWAGA: brak możliwości UNDO
 - :bulb: Zapisywanie sesji pymola
 
