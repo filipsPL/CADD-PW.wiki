@@ -1,4 +1,4 @@
-:warning: **UWAGA** W dniach 17 i 18 stycznia 2018 zajęcia nie odbędą się.
+:warning: **UWAGA** Na liście obecności wstawiłem punkty za ostatni sprawdzian.
 
 ----
 
