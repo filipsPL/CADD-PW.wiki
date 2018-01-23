@@ -32,18 +32,18 @@
 * [Projekt](projekt2_KNIME_2017A)
 # Bioinformatyka
 ### Wstęp
-* [Baza PDB](baza_PDB) :hot_pepper: 
+* [Baza PDB](baza_PDB)
 * [Wybór struktury w PDB](Wybór_struktury_w_PDB)
 * [Pocket finding and druggability](pocket_finding)
 * [Modelowanie homologiczne](modelowanie_homologiczne)
 
 ### PyMOL
 * [Instalacja](Pymol-instalacja)
-* [PyMOL](PyMOL) :hot_pepper: 
- * [co robimy podczas zajęć](pymol-scenariusz) :hot_pepper: 
+* [PyMOL](PyMOL)
+ * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
-
+* [Pymol - zaliczenie](pymol-zaliczenie-2017A) :hot_pepper: 
 <!---
 ## Koniec
 * [Wykład końcowy](https://filipspl.github.io/CADD-PW/koniec.html)
