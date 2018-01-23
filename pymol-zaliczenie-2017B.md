@@ -7,7 +7,7 @@ Proszę przygotować strukturę o kodzie wskazanym w arkuszu obecności:
 - usunąć wodę ze struktury
 - wyekstrahować ligand (jeśli mamy więcej niż jeden ligand to wybrać ten największy)
 - ustawić reprezentację ligandu: sticks
-- reprezentacja białka: cartoon (kolor: **rainbow**) oraz półprzezroczysta powłoka (kolor: **wheat** (tints->wheat) )
+- reprezentacja białka: cartoon (dowolny **jednolity** kolor)
 - znaleźć wiązania wodorowe między ligandem a białkiem; zmienić ich kolor na widoczny (np niebieski)
 - podpisać aminokwasy w białku, które tworzą wiązania wodorowe (labels)
 - zmierzyć długość ligandu (wybrać arbitralnie najbardziej oddalone od siebie atomy w ligandzie)
