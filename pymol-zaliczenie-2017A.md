@@ -2,12 +2,12 @@
 
 Proszę przygotować strukturę o kodzie wskazanym w arkuszu obecności:
 - pobrać strukturę do pymola
-- zostawić tylko jeden łańcuch
+- zostawić tylko jeden łańcuch (jeśli jest kilka)
 - ustawić tło koloru **białego (white)**
 - usunąć wodę ze struktury
 - wyekstrahować ligand (jeśli mamy więcej niż jeden ligand to wybrać ten największy)
 - ustawić reprezentację ligandu: sticks
-- reprezentacja białka: cartoon (kolor: **rainbow**) oraz półprzezroczysta powłoka (kolor: **szary**)
+- reprezentacja białka: cartoon (kolor: **rainbow**)
 - znaleźć wiązania wodorowe między ligandem a białkiem; zmienić ich kolor na widoczny (np niebieski)
 - podpisać aminokwasy w białku, które tworzą wiązania wodorowe (labels)
 - zmierzyć długość ligandu (wybrać arbitralnie najbardziej oddalone od siebie atomy w ligandzie)
