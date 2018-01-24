@@ -18,6 +18,13 @@
 
 p 0645, w 0753, z 0830, s 130A
 
+:hammer_and_wrench: poprawić:
+- mniej baz danych! więcej pymola i knime!
+- może: bazy danych, marvin, PYMOL, knime?
+- na pierwszej prezentacji - może film youtube o lekach - jak działają, target, ligand, efekty uboczne, co innego jest ważne w lekach?
+- :warning: [przeczytać!!! ](https://www.nature.com/scitable/ebooks/english-communication-for-scientists-14053993/126085274#bookContentViewAreaDivID)
+
+
 # 2016/17
 
 Tego się trzymamy. Mniej baz danych!
