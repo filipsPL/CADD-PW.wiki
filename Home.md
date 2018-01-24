@@ -1,4 +1,4 @@
-:warning: **UWAGA** Na liście obecności wstawiłem punkty za ostatni sprawdzian.
+:warning: :hot_pepper: https://goo.gl/forms/SUNLVMb4Ml09QE3v2
 
 ----
 
