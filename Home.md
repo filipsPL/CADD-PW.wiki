@@ -43,7 +43,7 @@
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
-* [Pymol - zaliczenie](pymol-zaliczenie-2017B) :hot_pepper: 
+* [Pymol - zaliczenie](pymol-zaliczenie-2017D) :hot_pepper: 
 <!---
 ## Koniec
 * [Wykład końcowy](https://filipspl.github.io/CADD-PW/koniec.html)
