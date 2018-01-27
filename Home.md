@@ -1,7 +1,3 @@
-:warning: :hot_pepper: https://goo.gl/forms/SUNLVMb4Ml09QE3v2
-
-----
-
 # Wstęp
 * [Informacje, kontakt](Informacje)
   * [Przygotowanie komputera](przygotowanie_komputera)
@@ -23,8 +19,6 @@
 * [Sprawdzian - komentarz](marvin2017_komentarz)
 * [Marvin dla spóźnialskich](marvin2017_E)
 
-
-
 # KNIME
 
 * [Instalacja](Instalacja) 
@@ -44,7 +38,7 @@
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
 * [Pymol - zaliczenie](pymol-zaliczenie-2017D) :hot_pepper: 
-<!---
+
 ## Koniec
 * [Wykład końcowy](https://filipspl.github.io/CADD-PW/koniec.html)
 
@@ -59,8 +53,6 @@
 ## ADMET
 * [ADMET](admet)
 * [Ćwiczenia](admet_cwiczenia)
-
---->
 
 ***
 
