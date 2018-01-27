@@ -1,3 +1,9 @@
+# UWAGA
+
+⚠️ 🌶 Uwaga! W arkuszu obecności pojawiły się oceny (lub "0" za brak przesłanej pracy). Proszę sprawdzić, czy wszystko się zgadza. W razie wątpliwości proszę o kontakt mailowy do PIĄTKU 3 II 2018.
+
+---
+
 # Wstęp
 * [Informacje, kontakt](Informacje)
   * [Przygotowanie komputera](przygotowanie_komputera)
