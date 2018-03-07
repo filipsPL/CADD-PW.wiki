@@ -1,5 +1,7 @@
 # Wprowadzenie
 
+- krótki wykład nt. drogi od pomysłu do leku
+
 # Skąd brać informacje o związkach aktywnych?
 
 - google patents: http://www.google.com/patents
@@ -8,7 +10,11 @@
 
 # Jak analizować dane?
 
-- knime
+KNIME - https://www.knime.com/
+
+Instalacja dodatków: `File -> Install knime extensions`
+- [x] KNIME community contributions - cheminformatics
+- [x] Marvin chemistry extensions
 
 # Jak przewidzieć oddziaływania?
 
