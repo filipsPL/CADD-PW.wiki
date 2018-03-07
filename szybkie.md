@@ -12,8 +12,9 @@
 
 # Jak przewidzieć oddziaływania?
 
-- docking
+- docking: http://www.swissdock.ch/docking
 
 # projektowanie "własnych" ligandów
 
+- wstęp: https://filipspl.github.io/CADD-PW/fiz-chem.html#/
 
