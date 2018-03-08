@@ -19,6 +19,7 @@ Instalacja dodatków: `File -> Install knime extensions`
 
 # Jak przewidzieć oddziaływania?
 
+- baza danych PDB (Protein Data Bank): https://www.rcsb.org/
 - docking: http://www.swissdock.ch/docking
 
 # projektowanie "własnych" ligandów
