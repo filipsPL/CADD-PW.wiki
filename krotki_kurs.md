@@ -10,7 +10,8 @@
 
 # Jak analizować dane?
 
-KNIME - https://www.knime.com/
+- KNIME - https://www.knime.com/
+- instalacja: ftp://ftp.genesilico.pl/fstefaniak/knime_3.5.2.app.macosx.cocoa.x86_64.dmg
 
 Instalacja dodatków: `File -> Install knime extensions`
 - [x] KNIME community contributions - cheminformatics
