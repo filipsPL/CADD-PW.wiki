@@ -10,7 +10,8 @@ Adres: http://rdock.sourceforge.net/
 
 ## Kompilacja i instalacja w domu
 
-* `sudo apt-get install csh gcc-4.4 g++ make libcppunit-1.13-0 libcppunit-dev libpopt0 libpopt-dev`
+* ~~`sudo apt-get install csh gcc-4.4 g++ make libcppunit-1.13-0 libcppunit-dev libpopt0 libpopt-dev`~~
+* `sudo apt install csh gcc g++ make libcppunit-1.13-0v5 libcppunit-dev libpopt0 libpopt-dev`
 * `mkdir rdock`, `cd rdock`
 * pobieramy najnowszą wersję: `svn checkout svn://svn.code.sf.net/p/rdock/code-0/trunk rdock-code-0`
 * `cd rdock-code-0/build`
