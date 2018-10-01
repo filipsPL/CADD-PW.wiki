@@ -4,9 +4,9 @@
 
 ## Lista obecności:
 
-`https://docs.google.com/spreadsheets/` oraz
+`https://docs.google.com/spreadsheets/d/` oraz
 
-`d/1GvxQm8RII54nNnXR8XH9LW6A5Dr-YzrAeGVO20gw0MU/edit?usp=sharing`
+`1plTMXUkLYAx95O9yKBdroCh7IDtlYKskP8PUN38CMTA/edit?usp=sharing`
 
 ## Będziemy potrzebować
 
