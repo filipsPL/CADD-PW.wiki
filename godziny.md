@@ -1,3 +1,23 @@
+# 2018/19
+1. Wstęp
+2. Bazy danych - sekwencje
+3. Bazy danych - sekwencje - cd (5 min) + ćwiczenia (20 min); małe cząsteczki - wstęp: zinc, pubchem, emolecules;
+4. aktywności cząsteczek - chembldb, bioizostery - wstęp
+5. swiss bioisosters, metabolity; ćwiczenia małe molekuły
+6. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy i ćwiczenia
+7. cd ćwiczeń marvina, instalacja/konfiguracja KNIME
+8. ... test Marvin
+9.  wstęp KNIME, KNIME 1
+10. KNIME2
+11. KNIME3 (przeszukiwania, Machine learning), początek projektu
+12. KNIME4 - koniec projektu? | krystalizacja, pdb [przed świętami]
+13. baza danych PDB, pymol
+14. --
+15. test pymol
+
+
+p 0645, w 0753, z 0830, s 130A
+
 # 2017/18
 1. Wstęp
 2. Bazy danych - sekwencje
