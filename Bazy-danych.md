@@ -29,7 +29,6 @@
  * Smart BLAST: [Serwer NCBI](https://blast.ncbi.nlm.nih.gov/smartblast/?LINK_LOC=BlastHomeLink)
  * NCBI BLAST [Serwer EBI](http://www.ebi.ac.uk/Tools/sss/ncbiblast/) - to find regions of sequence similarity, which will yield functional and evolutionary clues about the structure and function of your novel sequence. 
 * [HHPRED](https://toolkit.tuebingen.mpg.de/#/tools/hhpred) - Homology detection & structure prediction by HMM-HMM comparison :warning: WOLNE
-* Inne: http://toolkit.tuebingen.mpg.de/sections/search
 
 
 ## Alignment
