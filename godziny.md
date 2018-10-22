@@ -1,9 +1,9 @@
 # 2018/19
-1. Wstęp
-2. Bazy danych - sekwencje
-3. Bazy danych - sekwencje - cd (5 min) + ćwiczenia (20 min); małe cząsteczki - wstęp: zinc, pubchem, emolecules;
-4. aktywności cząsteczek - chembldb, bioizostery - wstęp
-5. swiss bioisosters, metabolity; ćwiczenia małe molekuły
+1. Wstęp :ok:
+2. Bazy danych - sekwencje itp. :ok:
+3. Bazy danych - małe cząsteczki - wstęp: zinc, pubchem, emolecules; chembldb, bioizostery - wstęp; :ok:
+4.  bioizostery - ćwiczenia - itp. | ćwiczenia małe molekuły | instalacja marvina
+5. 
 6. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy i ćwiczenia
 7. cd ćwiczeń marvina, instalacja/konfiguracja KNIME
 8. ... test Marvin
