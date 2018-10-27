@@ -101,6 +101,7 @@ findseq FATEW, protein   # szuka sekwencji FATEW w protein
 - Zaznaczenie aminokwasów hydrofobowych: `select hydrophobes, resn ALA+GLY+VAL+ILE+LEU+PHE+MET+TYR+TRP`
 - Zaznaczenie atomów w okolicy ligandu oprócz innych ligandów (heteroatomów): `select okolice, (ligand around 8) and not het`
 - lepsze - bo zaznacza całe reszty: `select br. all within 8 of ligand`
+- tylko w białku: `select okolica, br. bialko within 5 of ligand`
 
 ## Szybkie pokazanie miejsca wiązania
 
