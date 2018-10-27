@@ -132,6 +132,11 @@ select complete_res, br. near_ten
 # wywala wszystko co jest dalej niż 10 A od objektu
 remove * beyond 10 of objekt
 
+# rename object
+set_name old_name, new_name
+
+# label size
+set label_size, 20
 ```
 
 ## Movies
