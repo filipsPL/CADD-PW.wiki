@@ -12,7 +12,7 @@ Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](ht
 ### Instalacja licencji
 
 * uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
-* pobieramy klucz licencyjny: `wget http://10.26.16.123/cadd/license.cxl`
+* pobieramy klucz licencyjny: `wget http://10.26.16.130/cadd/license.cxl`
 * instalujemy klucz licencyjny `cp license.cxl ~/.chemaxon/`
 * Uruchamiamy program klikając na ikonkę "MarvinSketch (64bit)" na pulpicie.
 
@@ -35,9 +35,9 @@ Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](ht
 ### Sposób 1 - zalecany
 
 * uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
-* pobieramy program: `wget http://10.26.16.74/cadd/marvin_linux_18.24.deb`
+* pobieramy program: `wget http://10.26.16.130/cadd/marvin_linux_18.24.deb`
 * uruchamiamy aktualizację: `sudo dpkg -i marvin_linux_18.24.deb` (podajemy hasło, którym logowaliśmy się do komputera)
-* pobieramy klucz licencyjny: `wget http://10.26.16.74/cadd/license.cxl`
+* pobieramy klucz licencyjny: `wget http://10.26.16.130/cadd/license.cxl`
 * instalujemy klucz licencyjny `cp license.cxl ~/.chemaxon/`
 * Uruchamiamy program klikając na ikonkę "MarvinSketch (64bit)" na pulpicie.
 
