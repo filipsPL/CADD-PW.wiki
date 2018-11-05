@@ -137,6 +137,9 @@ set_name old_name, new_name
 
 # label size
 set label_size, 20
+
+# rozmiar sfery (np woda)
+set sphere_scale, 0.1
 ```
 
 ## Movies
