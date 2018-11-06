@@ -3,8 +3,8 @@
 2. Bazy danych - sekwencje itp. :ok:
 3. Bazy danych - małe cząsteczki - wstęp: zinc, pubchem, emolecules; chembldb, bioizostery - wstęp; :ok:
 4.  bioizostery - ćwiczenia - itp., inne bazy danych | ćwiczenia małe molekuły 24.X :ok:
-5. (instalacja marvina)
-6. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy i ćwiczenia
+5. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy rysowania i 31.X :ok: (grupa czwartkowa jeszcze nie miała)
+6. 
 7. cd ćwiczeń marvina, instalacja/konfiguracja KNIME
 8. ... test Marvin
 9.  wstęp KNIME, KNIME 1
