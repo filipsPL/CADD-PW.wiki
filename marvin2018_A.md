@@ -1,8 +1,16 @@
-# Wstęp :: **GRUPA C**
+GRUPA 2018 A
+=======
 
-- Odpowiedzi proszę wklejać do dokumentu Office, który po zakończonej pracy należy zapisać i wysłać na mój adres mailowy: ![kontakt](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png)
-- **Na pierwszej stronie proszę podać**: IDENTYFIKATOR, imię, nazwisko, grupę oraz strukturę w formacie SMILES, dla której przeprowadzają państwo obliczenia.
-- typowe wartości pH w różnych obszarach przewodu pokarmowego pokazane są na rysunku na dole strony; proszę przyjąć dolne wartości zakresów.
+# Wstęp
+
+1. Pobieramy dokument, do którego będziemy wklejać odpowiedzi na pytanie 1.
+2. Sprawdzamy na liście obecności, jaka struktura została nam przydzielona (w formacie SMILES)
+3. Wypełniamy tabelę w dokumencie odpowiedzi
+4. Odpowiadamy na pytanie 1
+5. Odpowiadamy na pytanie 2 (_uwaga: te dwa punkty można zamienić miejscami_)
+6. Odpowiedzi wysyłamy na adres: ![kontakt](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png). 
+
+:warning: typowe wartości pH w różnych obszarach przewodu pokarmowego pokazane są na rysunku na dole tej strony; proszę przyjąć dolne wartości zakresów.
 
 Życzę powodzenia! :+1: 
 
@@ -24,8 +32,8 @@ Dla cząsteczki, której SMILES są podane na liście obecności, proszę policz
 
 ## Zadanie 2
 
-* Wkleić zasymulowane widmo 1H NMR
-* Podać wartość momentu dipolowego. Załączyć odpowiedni rysunek pokazujący ten wektor.
+* Wyznaczyć kilka niskoenergetycznych konformacji cząsteczki ("conformers"), zapisać je w pliku SDF (w jednym pliku)
+
 
 ----
 
