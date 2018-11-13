@@ -3,10 +3,10 @@ GRUPA 2018 A
 
 # Wstęp
 
-1. Pobieramy dokument, do którego będziemy wklejać odpowiedzi na pytanie 1.
+1. [Pobieramy dokument](https://github.com/filipsPL/CADD-PW/raw/master/testy/CADD_1.odt) - template do odpowiedzi
 2. Sprawdzamy na liście obecności, jaka struktura została nam przydzielona (w formacie SMILES)
 3. Wypełniamy tabelę w dokumencie odpowiedzi
-4. Odpowiadamy na pytania. Odpowiedzi na pytanie 1 wklejami/wpisujemy do w/w dokumentu tekstowego.
+4. Odpowiadamy na pytania.
 6. Odpowiedzi wysyłamy na adres: ![kontakt](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png). 
 
 :warning: typowe wartości pH w różnych obszarach przewodu pokarmowego pokazane są na rysunku na dole tej strony; proszę przyjąć dolne wartości zakresów.
@@ -31,7 +31,7 @@ Dla cząsteczki, której SMILES są podane na liście obecności, proszę policz
 
 ## Zadanie 2
 
-* Wyznaczyć kilka niskoenergetycznych konformacji cząsteczki ("conformers"), zapisać je w pliku SDF (w jednym pliku)
+* Wyznaczyć kilka niskoenergetycznych konformacji cząsteczki ("conformers"), zapisać je w pliku SDF (w jednym pliku) (nie trzeba nic wklejać do dokumentu tekstowego)
 
 
 ----
