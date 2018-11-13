@@ -15,9 +15,9 @@ GRUPA 2018 A
 
 # Zadania
 
-Dla cząsteczki, której SMILES są podane na liście obecności, proszę policzyć:
-
 ## Zadanie 1
+
+Dla cząsteczki, której SMILES są podane na liście obecności, proszę policzyć:
 
 1. pKa wszystkich grup których to może dotyczyć (załączyć rysunek); dołączyć odpowiedni wykres udziału poszczególnych form w zależności od pH
 2. Czy związek ma szansę wchłaniać się w jamie ustnej, żołądku, jelitach? Odpowiedź krótko uzasadnić.
