@@ -6,8 +6,7 @@ GRUPA 2018 A
 1. Pobieramy dokument, do którego będziemy wklejać odpowiedzi na pytanie 1.
 2. Sprawdzamy na liście obecności, jaka struktura została nam przydzielona (w formacie SMILES)
 3. Wypełniamy tabelę w dokumencie odpowiedzi
-4. Odpowiadamy na pytanie 1
-5. Odpowiadamy na pytanie 2 (_uwaga: te dwa punkty można zamienić miejscami_)
+4. Odpowiadamy na pytania. Odpowiedzi na pytanie 1 wklejami/wpisujemy do w/w dokumentu tekstowego.
 6. Odpowiedzi wysyłamy na adres: ![kontakt](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png). 
 
 :warning: typowe wartości pH w różnych obszarach przewodu pokarmowego pokazane są na rysunku na dole tej strony; proszę przyjąć dolne wartości zakresów.
