@@ -9,7 +9,8 @@ GRUPA 2018 B
 4. Odpowiadamy na pytania.
 6. Odpowiedzi wysyłamy na adres: ![kontakt](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png). 
 
-:warning: typowe wartości pH w różnych obszarach przewodu pokarmowego pokazane są na rysunku na dole tej strony; proszę przyjąć dolne wartości zakresów.
+- :warning: typowe wartości pH w różnych obszarach przewodu pokarmowego pokazane są na rysunku na dole tej strony; proszę przyjąć dolne wartości zakresów.
+- :bulb: Wykonanie zrzutu ekranu: <kbd>Ctrl</kbd>+<kbd>PrtScr</kbd>
 
 Życzę powodzenia! :+1: 
 
