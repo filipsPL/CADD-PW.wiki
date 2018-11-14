@@ -26,6 +26,7 @@
 
 # KNIME
 
+* [Przeczyszczenie komputera](cleanup)
 * [Instalacja](Instalacja) 
 * [Podstawy](Knime_podstawy)
 
