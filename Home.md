@@ -1,3 +1,5 @@
+:zap: **UWAGA:** w czwartek, 15 listopada, zajęcia odbywają się normalnie. Do zobaczenia, F. Stefaniak
+
 # Wstęp
 * [Informacje, kontakt](Informacje)
   * [Przygotowanie komputera](przygotowanie_komputera)
