@@ -38,6 +38,9 @@
 ## Bioizostery
 
 * [Wykład: bioizostery](https://filipspl.github.io/CADD-PW/bioizostery.html#/)
+
+![COOH](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/COOH.png)
+
 * http://www.swissbioisostere.ch/ - baza izosterów (COOH)
 
 
