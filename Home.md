@@ -1,4 +1,4 @@
-:zap: **UWAGA:** w czwartek, 15 listopada, zajęcia odbywają się normalnie. Do zobaczenia, F. Stefaniak
+:zap: [Ankietka](https://goo.gl/forms/BMfhOdRltFaNjU0q2)
 
 # Wstęp
 * [Informacje, kontakt](Informacje)
