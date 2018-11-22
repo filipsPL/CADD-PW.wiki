@@ -19,11 +19,11 @@
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem
 
-<!--
-* :arrow_right: [Marvin - zadania](marvin2018_X) :bulb:
--->
-* [Sprawdzian - komentarz](marvin2017_komentarz)
 
+* :arrow_right: [Marvin - zadania](marvin2018_X) :bulb:
+<!--
+* [Sprawdzian - komentarz](marvin2017_komentarz)
+-->
 
 
 # KNIME
