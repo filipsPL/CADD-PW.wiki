@@ -140,6 +140,11 @@ set label_size, 20
 
 # rozmiar sfery (np woda)
 set sphere_scale, 0.1
+
+# rozczłonkowanie wszytskich states - w tę i we wtę
+
+set all_states, 1
+set all_states, 0
 ```
 
 ## Movies
