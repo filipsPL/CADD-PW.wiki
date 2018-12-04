@@ -5,11 +5,11 @@
 4.  bioizostery - ćwiczenia - itp., inne bazy danych | ćwiczenia małe molekuły 24.X :ok:
 5. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy rysowania i 31.X :ok: 
 6. przewidywanie parametrów fiz chem i symulacje 7 XI:ok: (grupa czwartkowa jeszcze nie miała)
-7. sprawdzian marvin 14.XI :ok: (grupa czwartkowa jeszcze nie miała)
-8. 
-9.  wstęp KNIME, KNIME 1
-10. KNIME2
-11. KNIME3 (przeszukiwania, Machine learning), początek projektu
+7. sprawdzian marvin 14.XI :ok: :ok:
+8. wstęp KNIME, KNIME 1 :ok: :ok:
+9. KNIME2 :ok: :x:
+10. KNIME3 (przeszukiwania, Machine learning, raporty)
+11. początek projektu
 12. KNIME4 - koniec projektu? | krystalizacja, pdb [przed świętami]
 13. baza danych PDB, pymol
 14. --
