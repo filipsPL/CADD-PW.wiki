@@ -29,3 +29,7 @@ Stefaniak F (2015). Prediction of compounds activity in nuclear receptor signali
 ## Zupełnie inne
 
 * https://asciinema.org/ - nagrywanie sesji terminalowej.
+
+## To fetch
+
+- [Exploring RNA oligomerization and ligand binding by fluorescence correlation spectroscopy and small angle X-ray scattering](https://www.ncbi.nlm.nih.gov/pubmed/24136613)
