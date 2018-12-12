@@ -1,5 +1,3 @@
-:zap: [Ankietka](https://goo.gl/forms/BMfhOdRltFaNjU0q2)
-
 # Wstęp
 * [Informacje, kontakt](Informacje)
   * [Przygotowanie komputera](przygotowanie_komputera)
