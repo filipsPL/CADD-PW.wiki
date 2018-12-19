@@ -7,12 +7,12 @@
 6. przewidywanie parametrów fiz chem i symulacje 7 XI:ok: (grupa czwartkowa jeszcze nie miała)
 7. sprawdzian marvin 14.XI :ok: :ok:
 8. wstęp KNIME, KNIME 1 :ok: :ok:
-9. KNIME2 :ok: :x:
-10. KNIME3 (przeszukiwania, Machine learning, raporty)
-11. początek projektu
-12. KNIME4 - koniec projektu? | krystalizacja, pdb [przed świętami]
-13. baza danych PDB, pymol
-14. --
+9. KNIME2 :ok: :ok:
+10. KNIME3 (przeszukiwania, Machine learning, raporty) :ok:
+11. początek projektu 
+12. KNIME4 - koniec projektu [przed świętami] - środa :ok: czwartek :x:
+13. po świętach: koniec projektu knime | krystalizacja, pdb baza danych PDB, pymol
+14. pymol | test pymol
 15. test pymol
 
 
