@@ -29,7 +29,7 @@
 -->
 * [Instalacja](Instalacja) 
 * [Podstawy](Knime_podstawy)
-* [Projekt](projekt2_KNIME_2017A) :zap:
+* [Projekt](projekt2_KNIME_2017A)
 
 # Bioinformatyka
 
