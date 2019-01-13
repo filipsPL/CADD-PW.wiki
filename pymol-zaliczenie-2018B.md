@@ -1,5 +1,7 @@
 ### Zadanie
 
+Proszę wyszukać w bazie PDB wskazaną strukturę i znaleźć jej tytuł, metodę doświadczalną, którą została rozwiązana (Method) oraz jej rozdzielczość (Resolution).
+
 Proszę przygotować strukturę o kodzie wskazanym w arkuszu obecności:
 - pobrać strukturę do pymola
 - zostawić tylko jeden łańcuch
@@ -19,5 +21,18 @@ Proszę przygotować strukturę o kodzie wskazanym w arkuszu obecności:
 Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi:
 
 - trzy wygenerowane obrazki, z **imieniem, nazwiskiem oraz kodem białka** w nazwie pliku
+- treść maila powinna zawierać następujące informacje:
+
+```
+Imię, nazwisko:
+Nr indeksu:
+Identyfikator:
+Kod białka:
+Grupa sprawdzianu: 2018A/B/C
+
+Tytuł białka:
+Metoda doświadczalna:
+Rozdzielczość:
+```
 
 Mój adres: ![email address](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png)
