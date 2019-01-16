@@ -46,6 +46,8 @@
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
 
+* [Pymol - zaliczenie](pymol-zaliczenie-2017A) :hot_pepper: 
+
 <!--
 * [Pymol - zaliczenie](pymol-zaliczenie-2017D) :hot_pepper: 
 
