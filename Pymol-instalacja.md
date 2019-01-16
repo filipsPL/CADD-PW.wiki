@@ -2,7 +2,7 @@
 
 ## Uruchamianie :hot_pepper: 
 - uruchamiamy terminal (Start -> terminal) lub klawiszami <kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>t</kbd>
-- wpisujemy `/opt/pymol-svn/pymol`
+- wpisujemy `pymol` i <kbd>enter</kbd>
 
 ------
 
