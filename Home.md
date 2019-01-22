@@ -1,3 +1,5 @@
+:zap: https://docs.google.com/forms/d/e/1FAIpQLSdDnp1B0VIQsTPgoHm44iHyNV0_FafESZZvoMQQF9AhPM88Xg/viewform?usp=sf_link
+
 # Wstęp
 * [Informacje, kontakt](Informacje)
   * [Przygotowanie komputera](przygotowanie_komputera)
@@ -45,7 +47,9 @@
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
+* [Pymol - zaliczenie](pymol-zaliczenie-2018A) :hot_pepper: 
 * [Pymol - zaliczenie](pymol-zaliczenie-2018B) :hot_pepper: 
+* [Pymol - zaliczenie](pymol-zaliczenie-2018C) :hot_pepper: 
 
 <!--
 * [Pymol - zaliczenie](pymol-zaliczenie-2017D) :hot_pepper: 
