@@ -145,6 +145,10 @@ set sphere_scale, 0.1
 
 set all_states, 1
 set all_states, 0
+
+# np dla cartoons, np (liczby 0 - default, 1,2,3) - rysunkowe, czarno-białe itp.
+set ray_trace_mode, 3
+
 ```
 
 ## Movies
