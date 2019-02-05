@@ -37,6 +37,8 @@
 
 - `cartoon`: `loop` `rect` `oval` `tube` | `automatic` -- zmiana reprezentacji makaronowej. Pokazać <kbd>TAB</kbd> do dokończenia komendy (po przyciśnięciu <kbd>ESC</kbd>
 - `set stereo mode, 10`, `stereo` - lub z menu głównego
+- `set ray_trace_mode, 3` - dla cartoons, np (liczby 0 - default, 1,2,3)
+
 - wiązania wodorowe `distance wodorowe, receptor, ligand, mode=2`
 - dokąd idą wiązania? select residue, show as sticks/lines
 
