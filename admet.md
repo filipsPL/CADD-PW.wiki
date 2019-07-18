@@ -10,10 +10,10 @@ Properties Using Graph-Based Signatures Douglas E. V. Pires,*,†,‡,§ Tom L. 
 ![DOI: 10.1021/acs.jmedchem.5b00104](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/admet/admet-mala%20korelacja1.png)
 
 ## WWW
-* http://bleoberis.bioc.cam.ac.uk/pkcsm/prediction - pkCSM: predicting small-molecule pharmacokinetic properties using graph-based signatures
+* http://biosig.unimelb.edu.au/pkcsm/prediction - pkCSM: predicting small-molecule pharmacokinetic properties using graph-based signatures
 * http://www.organic-chemistry.org/prog/peo/ - calculates on-the-fly various drug-relevant properties
 * http://lmmd.ecust.edu.cn:8000/ - A comprehensive source and free tool for evaluating chemical ADMET properties
-* http://tox.charite.de/tox/ - a webserver for the prediction of oral toxicities of small molecules in rodents! 
+* http://tox.charite.de/protox_II/index.php?site=compound_input - a webserver for the prediction of oral toxicities of small molecules in rodents! 
 * http://www.swisstargetprediction.ch/ - website allows you to predict the targets of a small molecule
 
 * http://toxnet.nlm.nih.gov/newtoxnet/hsdb.htm - a toxicology database that focuses on the toxicology of potentially hazardous chemicals. It provides information on human exposure, industrial hygiene, emergency handling procedures, environmental fate, regulatory requirements, nanomaterials, and related areas. The information in HSDB has been assessed by a Scientific Review Panel.
