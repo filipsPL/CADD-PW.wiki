@@ -6,7 +6,7 @@
 
 `https://docs.google.com/spreadsheets/d/` oraz
 
-`1plTMXUkLYAx95O9yKBdroCh7IDtlYKskP8PUN38CMTA/edit?usp=sharing`
+`135T_zems4blsQfZ6w1r78eRTh7yQR_OkwD0-93c82_w/edit?usp=sharing`
 
 ## Będziemy potrzebować
 
