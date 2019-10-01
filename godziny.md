@@ -1,3 +1,23 @@
+:three:  :four:
+# 2019/20
+1. Wstęp
+2. Bazy danych - sekwencje itp. 
+3. Bazy danych - małe cząsteczki - wstęp: zinc, pubchem, emolecules; chembldb, bioizostery - wstęp;
+4.  bioizostery - ćwiczenia - itp., inne bazy danych | ćwiczenia małe molekuły
+5. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy rysowania
+6. przewidywanie parametrów fiz chem i symulacje
+7. sprawdzian marvin 14.XI
+8. wstęp KNIME, KNIME 1
+9. KNIME2
+10. KNIME3 (przeszukiwania, Machine learning, raporty)
+11. początek projektu 
+12. KNIME4 - koniec projektu
+13. po świętach: koniec projektu knime | krystalizacja, pdb baza danych PDB, pymol
+14. pymol | test pymol
+15. test pymol
+
+
+
 # 2018/19
 1. Wstęp :ok:
 2. Bazy danych - sekwencje itp. :ok:
