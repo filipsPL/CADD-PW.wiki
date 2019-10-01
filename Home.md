@@ -1,5 +1,3 @@
-:zap: [ankieta końcowa](https://docs.google.com/forms/d/e/1FAIpQLSdDnp1B0VIQsTPgoHm44iHyNV0_FafESZZvoMQQF9AhPM88Xg/viewform?usp=sf_link)
-
 # Wstęp
 * [Informacje, kontakt](Informacje)
   * [Przygotowanie komputera](przygotowanie_komputera)
