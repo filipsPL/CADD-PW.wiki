@@ -29,7 +29,11 @@
 -->
 * [Instalacja](Instalacja) 
 * [Podstawy](Knime_podstawy)
+
+<!--
 * [Projekt](projekt2_KNIME_2017A)
+-->
+
 
 # Bioinformatyka
 
@@ -45,11 +49,11 @@
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
+
+<!--
 * [Pymol - zaliczenie](pymol-zaliczenie-2018A) :hot_pepper: 
 * [Pymol - zaliczenie](pymol-zaliczenie-2018B) :hot_pepper: 
 * [Pymol - zaliczenie](pymol-zaliczenie-2018D) :hot_pepper: 
-
-<!--
 * [Pymol - zaliczenie](pymol-zaliczenie-2017D) :hot_pepper: 
 
 
