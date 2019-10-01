@@ -2,6 +2,7 @@
 * [Informacje, kontakt](Informacje)
   * [Przygotowanie komputera](przygotowanie_komputera)
 * [Słowniczek](Słowniczek)
+* [Wykład 1](https://docs.google.com/presentation/d/1UFcYO2pDSaRL9nh8CsCqSc4K1DSB-PD_jRabdv4Yvys/edit?usp=sharing)
 * [Patenty - przykłady](Patenty-przyklady)
 
 # Bazy danych
