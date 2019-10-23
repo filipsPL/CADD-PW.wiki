@@ -1,3 +1,5 @@
+* :warning: [kasowanie zbędnych plików](cleanup)
+
 # Wstęp
 * [Informacje, kontakt](Informacje)
   * [Przygotowanie komputera](przygotowanie_komputera)
