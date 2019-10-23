@@ -13,9 +13,8 @@ SMILES: `CCCCCN1C=C(C(=O)C2=CC=CC3=CC=CC=C23)C2=CC=CC=C12`
 
 ## Zadanie 2
 
-Dla związków **4** oraz **27**:
+Dla cząsteczki o strukturze:
 
-![bioisosters](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/bazy_danych/bioizostery.png)
-(DOI: 10.1021/acs.jmedchem.7b01344, J. Med. Chem. 2017 ASAP)
+![multifunctional molecule](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/bazy_danych/find-bioizosteres.png)
 
-- zaproponować po dwie pochodne o prawdopodobnie lepszej aktywności. Wybór uzasadnić.
+- proszę zaproponować trzy pochodne o prawdopodobnie lepszej aktywności. Wybór uzasadnić.
