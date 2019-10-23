@@ -8,9 +8,8 @@ Dla związku o wzorze:
 
 SMILES: `CCCCCn3c1ccccc1c(c3)C(=O)c4c2ccccc2c(OC)cc4` (Dr. Alc. Dep., 60, 2, 1 August 2000, Pages 133-140)
 
-- Znaleźć informację o aktywności i selektywności
+- Znaleźć informację o aktywności i selektywności tego związku
 - jakiego działania możemy się spodziewać?
-- Czy związek jest handlowo dostępny?
 
 ## 2
 
