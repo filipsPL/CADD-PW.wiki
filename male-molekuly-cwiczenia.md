@@ -1,17 +1,17 @@
 # Małe molekuły - ćwiczenia
 
-## 1
+## Zadanie 1
 
 Dla związku o wzorze:
 
-![JWH-081](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/bazy_danych/dopalacz2.png)
+![JWH-081](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/elementy/bazy_danych/JWH-018.png)
 
-SMILES: `CCCCCn3c1ccccc1c(c3)C(=O)c4c2ccccc2c(OC)cc4` (Dr. Alc. Dep., 60, 2, 1 August 2000, Pages 133-140)
+SMILES: `CCCCCN1C=C(C(=O)C2=CC=CC3=CC=CC=C23)C2=CC=CC=C12`
 
 - Znaleźć informację o aktywności i selektywności tego związku
 - jakiego działania możemy się spodziewać?
 
-## 2
+## Zadanie 2
 
 Dla związków **4** oraz **27**:
 
