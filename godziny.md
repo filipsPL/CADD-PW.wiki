@@ -1,9 +1,9 @@
 :three:  :four:
 # 2019/20
 1. Wstęp :three:  :four:
-2. Bazy danych - sekwencje itp. :three:
-3. Bazy danych - małe cząsteczki - wstęp: zinc, pubchem, emolecules; chembldb, bioizostery - wstęp;
-4.  bioizostery - ćwiczenia - itp., inne bazy danych | ćwiczenia małe molekuły
+2. Bazy danych - sekwencje itp. :three:  :four:
+3. Bazy danych - małe cząsteczki - wstęp: zinc, pubchem, emolecules; chembldb, bioizostery - wstęp; :three:
+4. bioizostery - ćwiczenia - itp., inne bazy danych | ćwiczenia małe molekuły :three:
 5. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy rysowania
 6. przewidywanie parametrów fiz chem i symulacje
 7. sprawdzian marvin 14.XI
@@ -16,7 +16,7 @@
 14. pymol | test pymol
 15. test pymol
 
-
+p 0625, w 0740, z 0830, s 130A
 
 # 2018/19
 1. Wstęp :ok:
