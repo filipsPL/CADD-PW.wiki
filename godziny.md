@@ -2,7 +2,7 @@
 # 2019/20
 1. Wstęp :three:  :four:
 2. Bazy danych - sekwencje itp. :three:  :four:
-3. Bazy danych - małe cząsteczki - wstęp: zinc, pubchem, emolecules; chembldb, bioizostery - wstęp; :three:
+3. Bazy danych - małe cząsteczki - wstęp: zinc, pubchem, emolecules; chembldb, bioizostery - wstęp; :three: :four:
 4. bioizostery - ćwiczenia - itp., inne bazy danych | ćwiczenia małe molekuły :three:
 5. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy rysowania
 6. przewidywanie parametrów fiz chem i symulacje
