@@ -1,11 +1,11 @@
 :three:  :four:
 # 2019/20
-1. Wstęp :three:  :four:
+1. Wstęp :three: :four:
 2. Bazy danych - sekwencje itp. :three:  :four:
 3. Bazy danych - małe cząsteczki - wstęp: zinc, pubchem, emolecules; chembldb, bioizostery - wstęp; :three: :four:
 4. bioizostery - ćwiczenia - itp., inne bazy danych | ćwiczenia małe molekuły :three: :four:
 5. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy rysowania :three:
-6. przewidywanie parametrów fiz chem i symulacje
+6. przewidywanie parametrów fiz chem i symulacje :three:
 7. sprawdzian marvin 
 8. wstęp KNIME, KNIME 1
 9. KNIME2
