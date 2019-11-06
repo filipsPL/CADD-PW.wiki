@@ -13,7 +13,7 @@ Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](ht
 
 * uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
 * `rm license.cxl`
-* pobieramy klucz licencyjny: `wget http://10.26.16.130/cadd/license.cxl`
+* pobieramy klucz licencyjny: `wget http://10.26.16.100/cadd/license.cxl`
 * instalujemy klucz licencyjny `cp license.cxl ~/.chemaxon/`
 * Uruchamiamy program klikając na ikonkę "MarvinSketch (64bit)" na pulpicie.
 
