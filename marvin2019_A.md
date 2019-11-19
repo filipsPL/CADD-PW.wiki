@@ -1,4 +1,4 @@
-GRUPA 2018 A
+GRUPA: 2019 A
 =======
 
 # Wstęp
