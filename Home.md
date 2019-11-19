@@ -19,7 +19,7 @@
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem
 
 <!--
-* :arrow_right: [Marvin - zadania](marvin2018_X) :bulb:
+* :arrow_right: [Marvin - zadania](marvin2019_A) :bulb:
 * [Sprawdzian - komentarz](marvin2017_komentarz)
 -->
 
