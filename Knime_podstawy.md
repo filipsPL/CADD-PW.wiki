@@ -7,6 +7,10 @@
   * [Skróty klawiszowe](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#skróty-klawiszowe)
   * [Opis niektórych węzłów](https://github.com/filipsPL/CADD-PW/wiki/Knime-podstawy#opis-niektórych-węzłów)
 
+## Dane
+
+Proszę pobrać na dysk [plik z danymi](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/csv/JAK2-clean.csv) (wartości IC50 dla enzymu JAK2)
+
 ## Troubleshooting
 
 czyli często spotykane problemy
