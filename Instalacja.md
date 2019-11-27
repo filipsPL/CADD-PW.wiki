@@ -1,4 +1,9 @@
-![knime logo](https://www.knime.org/files/logo.jpg)
+# uruchomienie
+
+```bash
+cd knime-full_3.4.2/
+./knime
+```
 
 # Instalacja na zajęciach
 
