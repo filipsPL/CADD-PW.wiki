@@ -4,11 +4,11 @@
 2. Bazy danych - sekwencje itp. :three:  :four:
 3. Bazy danych - małe cząsteczki - wstęp: zinc, pubchem, emolecules; chembldb, bioizostery - wstęp; :three: :four:
 4. bioizostery - ćwiczenia - itp., inne bazy danych | ćwiczenia małe molekuły :three: :four:
-5. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy rysowania :three:
-6. przewidywanie parametrów fiz chem i symulacje :three:
-7. sprawdzian marvin 
-8. wstęp KNIME, KNIME 1
-9. KNIME2
+5. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy rysowania :three: :four:
+6. przewidywanie parametrów fiz chem i symulacje :three: :four:
+7. sprawdzian marvin :three: :four:
+8. wstęp KNIME, KNIME 1 :three: :four:
+9. KNIME2 :three: :four:
 10. KNIME3 (przeszukiwania, Machine learning, raporty)
 11. początek projektu 
 12. KNIME4 - koniec projektu
