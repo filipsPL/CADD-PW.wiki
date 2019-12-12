@@ -9,11 +9,11 @@
 7. sprawdzian marvin :three: :four:
 8. wstęp KNIME, KNIME 1 :three: :four:
 9. KNIME2 :three: :four:
-10. KNIME3 (przeszukiwania, Machine learning, raporty)
-11. początek projektu 
-12. KNIME4 - koniec projektu
-13. po świętach: koniec projektu knime | krystalizacja, pdb baza danych PDB, pymol
-14. pymol | test pymol
+10. KNIME3 (przeszukiwania, Machine learning, raporty) :three: :four:
+11. początek projektu (przed świętami)
+12. KNIME4 - koniec projektu (po świętach)
+13. krystalizacja, pdb baza danych PDB, pymol
+14. pymol
 15. test pymol
 
 p 0625, w 0742, z 0830, s 130A
