@@ -11,8 +11,8 @@
 9. KNIME2 :three: :four:
 10. KNIME3 (przeszukiwania, Machine learning, raporty) :three: :four:
 11. początek projektu (przed świętami) :three: :four:
-12. KNIME4 - koniec projektu (po świętach) (50 min); krystalizacja, pdb baza danych PDB, pymol :three:
-13. krystalizacja, pdb baza danych PDB, pymol
+12. KNIME4 - koniec projektu (po świętach) (50 min); krystalizacja :three:
+13. baza danych PDB, pymol
 14. pymol
 15. test pymol
 
