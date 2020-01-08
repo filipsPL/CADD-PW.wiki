@@ -35,8 +35,7 @@
 * [Projekt](projekt2_KNIME_2017A) :zap: :evergreen_tree: :santa: :gift: 
 
 
-
-# Bioinformatyka
+# Bioinformatyka strukturalna
 
 ### Wstęp
 * [Baza PDB](baza_PDB)
@@ -46,7 +45,7 @@
 
 ### PyMOL
 * [Instalacja](Pymol-instalacja)
-* [PyMOL](PyMOL)
+* [PyMOL](PyMOL) :arrow_left:
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
