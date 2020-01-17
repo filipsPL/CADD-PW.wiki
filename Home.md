@@ -18,9 +18,8 @@
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem
 
-
-* :arrow_right: [Marvin - zadania](marvin2019_D) :bulb:
 <!--
+* :arrow_right: [Marvin - zadania](marvin2019_D) :bulb:
 * [Sprawdzian - komentarz](marvin2017_komentarz)
 -->
 
@@ -32,7 +31,7 @@
 * [Instalacja](Instalacja) 
 * [Podstawy](Knime_podstawy)
 
-* [Projekt](projekt2_KNIME_2017A) :zap: :evergreen_tree: :santa: :gift: 
+* [Projekt](projekt2_KNIME_2017A)
 
 
 # Bioinformatyka strukturalna
@@ -44,8 +43,8 @@
 * [Modelowanie homologiczne](modelowanie_homologiczne)
 
 ### PyMOL
-* [Instalacja](Pymol-instalacja)
 * [PyMOL](PyMOL) :arrow_left:
+* [Instalacja](Pymol-instalacja)
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
