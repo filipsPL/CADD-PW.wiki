@@ -2,7 +2,7 @@
 
 Proszę wyszukać w bazie PDB wskazaną strukturę i znaleźć jej tytuł, metodę doświadczalną, którą została rozwiązana (Method) oraz jej rozdzielczość (Resolution).
 
-Proszę przygotować strukturę o kodzie wskazanym w arkuszu obecności:
+Następnie w programie pymol proszę:
 - pobrać strukturę do pymola
 - zostawić tylko jeden łańcuch (jeśli jest kilka)
 - ustawić tło koloru **białego (white)**
@@ -30,7 +30,7 @@ Identyfikator:
 Kod białka:
 Grupa sprawdzianu: 2018A/B/C
 
-Tytuł białka:
+Tytuł wpisu w bazie PDB:
 Metoda doświadczalna:
 Rozdzielczość:
 ```
