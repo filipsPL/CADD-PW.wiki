@@ -1,3 +1,5 @@
+# GRUPA: 2019D
+
 ### Zadanie
 
 Proszę wyszukać w bazie PDB wskazaną strukturę i znaleźć jej tytuł, metodę doświadczalną, którą została rozwiązana (Method) oraz jej rozdzielczość (Resolution).
@@ -19,16 +21,15 @@ Następnie w programie pymol proszę:
 
 ### Zaliczenie
 
-Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi:
+Aaaaaaby zaliczyć sprawdzian, proszę wysłać mailem:
 
 - trzy wygenerowane obrazki, z **imieniem, nazwiskiem oraz kodem białka** w nazwie pliku
 - treść maila powinna zawierać następujące informacje:
 ```
 Imię, nazwisko:
 Nr indeksu:
-Identyfikator:
 Kod białka:
-Grupa sprawdzianu: 2018A/B/C
+Grupa sprawdzianu: 2019D
 
 Tytuł wpisu w bazie PDB:
 Metoda doświadczalna:
