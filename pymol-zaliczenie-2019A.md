@@ -1,3 +1,4 @@
+# GRUPA: 2019A
 ### Zadanie
 
 Proszę wyszukać w bazie PDB wskazaną strukturę i znaleźć jej tytuł, metodę doświadczalną, którą została rozwiązana (Method) oraz jej rozdzielczość (Resolution).
