@@ -1,3 +1,5 @@
+# GRUPA: 2019B
+
 ### Zadanie
 
 Proszę wyszukać w bazie PDB wskazaną strukturę i znaleźć jej tytuł, metodę doświadczalną, którą została rozwiązana (Method) oraz jej rozdzielczość (Resolution).
@@ -27,9 +29,8 @@ Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi:
 ```
 Imię, nazwisko:
 Nr indeksu:
-Identyfikator:
 Kod białka:
-Grupa sprawdzianu: 2018A/B/C
+Grupa sprawdzianu: 2019B
 
 Tytuł wpisu w bazie PDB:
 Metoda doświadczalna:
