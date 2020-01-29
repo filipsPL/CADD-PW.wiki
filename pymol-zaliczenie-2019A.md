@@ -26,9 +26,8 @@ Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi:
 ```
 Imię, nazwisko:
 Nr indeksu:
-Identyfikator:
 Kod białka:
-Grupa sprawdzianu: 2018A/B/C
+Grupa sprawdzianu: 2019A/B/C
 
 Tytuł wpisu w bazie PDB:
 Metoda doświadczalna:
