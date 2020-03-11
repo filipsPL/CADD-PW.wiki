@@ -1,4 +1,4 @@
-- [zdolna młodzież](mlodziez2020) :star: 
+- [Olga i Marta](mlodziez2020) :star: 
 
 # Wstęp
 * [Informacje, kontakt](Informacje)
