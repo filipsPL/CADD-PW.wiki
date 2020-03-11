@@ -1,3 +1,5 @@
+- [zdolna młodzież](mlodziez2020) :star: 
+
 # Wstęp
 * [Informacje, kontakt](Informacje)
   * [Przygotowanie komputera](przygotowanie_komputera)
