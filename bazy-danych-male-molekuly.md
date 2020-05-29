@@ -43,6 +43,9 @@
 
 * http://www.swissbioisostere.ch/ - baza izosterów (COOH)
 
+## Target prediction
+
+- [SwissTargetPrediction](http://www.swisstargetprediction.ch/) - website allows you to estimate the most probable macromolecular targets of a small molecule, assumed as bioactive. The prediction is founded on a combination of 2D and 3D similarity with a library of 370'000 known actives on more than 3000 proteins from three different species.
 
 ## Metabolity
 * http://www.hmdb.ca/ - detailed information about small molecule metabolites found in the human body
