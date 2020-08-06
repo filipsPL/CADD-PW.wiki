@@ -14,3 +14,4 @@
 - Movie - program -state loop
 - File - save movie as: `movie.png`
 - `avconv -r 30 -i movie%4d.png test.mp4`
+- lub `mencoder -ovc x264 -x264encopts preset=slow -mf fps=30:type=png 'mf://*.png' -o film1.mp4`
