@@ -11,6 +11,12 @@
 
 -------
 
+**Simple 360 Scene Rotation**
+- To make a movie that simply rotates around your scene 360 degrees, in the menu click on:
+- Movie->Program->Camera->X-Roll->N Seconds
+
+------
+
 - Movie - program -state loop
 - File - save movie as: `movie.png`
 - `avconv -r 30 -i movie%4d.png test.mp4`
