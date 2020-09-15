@@ -2,6 +2,12 @@
 
 ---------
 
+Ogólnie rzecz biorąc:
+1. zapisać/zdefiniować sceny, które chcemy mieć w fimie (Scene - append)
+2. z nich stworzyć film, dla każdej sceny: movie - program - scene loop - nautate; albo program - state loop.
+
+---------
+
 - `viewport 390,390` - initial, potem larger
 
 - Scene->Store->F1
