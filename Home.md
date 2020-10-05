@@ -1,5 +1,3 @@
-- [Olga i Marta](mlodziez2020) :star: 
-
 # Wstęp
 * [Informacje, kontakt](Informacje)
   * [Przygotowanie komputera](przygotowanie_komputera)
@@ -47,7 +45,10 @@
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
+
+<!--
 * [Pymol - zaliczenie](pymol-zaliczenie-2019D) :hot_pepper: :star: 
+-->
 
 <!--
 ## Koniec
