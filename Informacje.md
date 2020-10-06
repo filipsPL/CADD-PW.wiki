@@ -12,6 +12,7 @@
 
 ![okulary](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Anaglyph_glasses.png/220px-Anaglyph_glasses.png)
 
+<!--
 ## Punktacja
 
 Punkty całkowite = 0.5(%obecności) + 0.5(% punktów z zadań)
@@ -22,6 +23,8 @@ W trakcie kursu studenci dostaną do wykonania trzy zadania:
 * [ ] PyMOL
 
 Wyniki, podpisane imieniem i nazwiskiem, należy przesłać mailem do mnie. Z każdego zadania można uzyskać max 10 punktów.
+
+-->
 
 ### Proponowana klasyfikacja punkty -> ocena
 
