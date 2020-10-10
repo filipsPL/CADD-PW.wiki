@@ -4,16 +4,15 @@
 * Pubmed: http://www.ncbi.nlm.nih.gov/pubmed/
 * Google scholar: https://scholar.google.pl/
 
-## Powiązanie target-choroba
-
-* https://www.targetvalidation.org/ -  brings together information on the relationships between potential drug targets and diseases
-
 ## Patenty
 * google patents: http://www.google.com/patents
 * espace net: http://worldwide.espacenet.com/
   * depatis net: https://depatisnet.dpma.de
 * WIPO: https://patentscope.wipo.int/search/en/search.jsf
 
+## Powiązanie target-choroba
+
+* https://www.targetvalidation.org/ -  brings together information on the relationships between potential drug targets and diseases
 
 # Sekwencja
 
