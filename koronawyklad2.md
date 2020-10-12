@@ -1,6 +1,7 @@
 # 🦠 Koronawykład #2 (online)
 
-# Bazy danych
+- Zasoby ogólne
+- Zasoby danych dot. celów molekularnych
 
 ## Literatura
 * Pubmed: http://www.ncbi.nlm.nih.gov/pubmed/
