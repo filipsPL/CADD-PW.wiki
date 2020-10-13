@@ -1,1 +1,3 @@
-# 🦠 Koronawykład #3 (online)
+# 🦠 Koronawykład #2 (online)
+
+- Zasoby danych dot. małych cząsteczek
