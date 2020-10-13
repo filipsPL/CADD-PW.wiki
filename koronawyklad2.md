@@ -33,3 +33,7 @@
 * https://www.ebi.ac.uk/Tools/psa/emboss_needle/ - Dwie sekwencje (Pairwise)
 * http://www.ebi.ac.uk/Tools/msa/clustalo/ - Multiple Sequence Alignment
 
+## :bulb: Więcej informacji i zasobów
+
+- [Bazy danych](Bazy-danych)
+- [Bazy danych - ćwiczenia](Bazy_danych_ćwiczenia)
