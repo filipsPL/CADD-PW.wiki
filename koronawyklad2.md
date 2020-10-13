@@ -4,11 +4,11 @@
 - Zasoby danych dot. celów molekularnych
 
 ## Literatura
-* Pubmed: http://www.ncbi.nlm.nih.gov/pubmed/
+* Pubmed: https://www.ncbi.nlm.nih.gov/pubmed/
 * Google scholar: https://scholar.google.pl/
 
 ## Patenty
-* google patents: http://www.google.com/patents
+* google patents: https://www.google.com/patents
 
 ## Cele molekularne / choroby
 
@@ -17,7 +17,7 @@
 ## Sekwencje
 
 * [Wstęp](sekwencje-wstęp)
-* http://www.uniprot.org/ high-quality and freely accessible resource of protein sequence and functional information.
+* https://www.uniprot.org/ high-quality and freely accessible resource of protein sequence and functional information.
 
 ## Szukanie podobnych sekwencji
 
