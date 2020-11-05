@@ -62,10 +62,10 @@
 
 # Materiały dodatkowe
 
-## Dokowanie
+## Dokowanie molekularne
 
-* Dokowanie - wstęp
-* [rDock](rDock)
+* [Dokowanie - wstęp](dokowanie)
+* [rDock](rDock) - standalone docking program
 
 ## ADMET
 * [ADMET](admet)
