@@ -23,6 +23,17 @@ http://www.biochemistry.ucla.edu/biochem/Faculty/Hubbell/protocols/Displaying%20
 
 `run /home/fstefaniak/sources/color_by_mutation_pymol.py`
 
+Command line:
+```
+# labels
+label i. 31 and n. P and 5E54, "5E54"
+
+# iteracje
+models=cmd.get_names(); for model in models: print(model); cmd.select("selection","i. 31 and n. P and %s" % model); cmd.label("selection", "AAA")
+# nie działa label
+```
+
+
 ## APBS
 
 - ustawić ścieżki do programów, np:
