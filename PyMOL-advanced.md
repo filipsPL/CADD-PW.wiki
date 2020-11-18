@@ -27,6 +27,7 @@ Command line:
 ```
 # labels
 label i. 31 and n. P and 5E54, "5E54"
+set label_position,(3,1,1)
 
 # iteracje
 models=cmd.get_names(); for model in models: print(model); cmd.select("selection","i. 31 and n. P and %s" % model); cmd.label("selection", "AAA")
