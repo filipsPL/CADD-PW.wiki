@@ -136,8 +136,13 @@ remove * beyond 10 of objekt
 # rename object
 set_name old_name, new_name
 
-# label size
-set label_size, 20
+# label size and stuff, see: https://pymol.org/dokuwiki/?id=setting:label
+# 1. - label with labelling wizard
+set label_size, 36
+set label_bg_outline, true
+set label_bg_color, silver
+set label_connector, true
+
 
 # rozmiar sfery (np woda)
 set sphere_scale, 0.1
