@@ -1,6 +1,6 @@
 # Wstęp
 * [Informacje, kontakt](Informacje)
-  * [Przygotowanie komputera](przygotowanie_komputera)
+  * [Przygotowanie komputera](przygotowanie_komputera) :zap: 
 * [Słowniczek](Słowniczek)
 * [Patenty - przykłady](Patenty-przyklady)
 
@@ -45,9 +45,9 @@
 * [Modelowanie homologiczne](modelowanie_homologiczne)
 
 ### PyMOL
-* [PyMOL](PyMOL) :arrow_left:
+* [PyMOL](PyMOL) :zap: 
 * [Instalacja](Pymol-instalacja)
- * [co robimy podczas zajęć](pymol-scenariusz)
+ * [co robimy podczas zajęć](pymol-scenariusz) :zap: 
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
 
