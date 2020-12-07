@@ -1,4 +1,20 @@
 :three:  :four:
+
+# 20/21
+
+1. Zdalne :three:  :four:
+2. Zdalne :three:  :four:
+3. Zdalne :three:  :four:
+4. tour de PyMOL :three:  :four:
+5. test PyMOL
+6. KNIME - intro
+7. KNIME 
+8. KNIME
+9.
+10.
+11.
+
+
 # 2019/20
 1. Wstęp :three: :four:
 2. Bazy danych - sekwencje itp. :three:  :four:
