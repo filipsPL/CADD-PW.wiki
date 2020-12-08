@@ -50,7 +50,8 @@
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
-* [Pymol - praca samodzielna](pymol-zaliczenie-2020B) :hot_pepper: :star: [kody pdb](pymol-kody-pdb)
+* [Pymol - praca samodzielna](pymol-zaliczenie-2020B) :hot_pepper: :star:
+  * [kody pdb](pymol-kody-pdb)
 
 <!--
 * [Pymol - zaliczenie](pymol-zaliczenie-2019D) :hot_pepper: :star: 
