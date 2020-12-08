@@ -45,11 +45,12 @@
 * [Modelowanie homologiczne](modelowanie_homologiczne)
 
 ### PyMOL
-* [PyMOL](PyMOL) :zap: 
+* [PyMOL](PyMOL)
 * [Instalacja](Pymol-instalacja)
- * [co robimy podczas zajęć](pymol-scenariusz) :zap: 
+ * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
+* [Pymol - praca samodzielna](pymol-zaliczenie-2020B) :hot_pepper: :star:
 
 <!--
 * [Pymol - zaliczenie](pymol-zaliczenie-2019D) :hot_pepper: :star: 
