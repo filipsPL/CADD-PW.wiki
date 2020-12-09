@@ -3,11 +3,11 @@
 - uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
 - w terminalu wpisujemy:
 ```bash
-cd knime-full_3.4.2/
+cd cd knime_4.3.0/
 ./knime
 ```
 
-# Instalacja na zajęciach
+# Instalacja na zajęciach :star: 
 
 * uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
 * ściągamy knime: `wget http://10.26.17.140/knime/knime.tar.xz`
