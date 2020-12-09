@@ -10,11 +10,11 @@ cd knime-full_3.4.2/
 # Instalacja na zajęciach
 
 * uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
-* ściągamy knime: `wget http://10.26.16.137/cadd/knime.tar.gz`
-* rozpakowujemy: `tar xzfv knime.tar.gz`
+* ściągamy knime: `wget http://10.26.17.140/knime/knime.tar.xz`
+* rozpakowujemy: `tar xfv knime.tar.xz`
 * `cd knime_4.3.0`
 * Uruchamiamy program poleceniem: `./knime`
-* Zapytani o nazwę workplace wpisujemy `/home/cadd2017/Dokumenty/filip` (zamieniając filip na swój identyfikator) i **odklikujemy** (jeśli trzeba) "Use this as the default and do not ask again" :warning: 
+* Zapytani o nazwę workplace wpisujemy `/home/cadd2020/Dokumenty/filip` (zamieniając filip na swój identyfikator) i **odklikujemy** (jeśli trzeba) "Use this as the default and do not ask again" :warning: 
 
 * gdy knime się uruchomi, klikamy na jego ikonkę prawym przyciskiem myszy -> dodaj do panelu uruchamiania
 
