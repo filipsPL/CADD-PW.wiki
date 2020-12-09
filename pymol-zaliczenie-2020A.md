@@ -27,9 +27,7 @@ Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi mailem:
 Imię, nazwisko:
 Nr indeksu:
 Kod białka:
-Grupa sprawdzianu: 2020A/B/C
-
-Tytuł wpisu w bazie PDB:
+Grupa sprawdzianu: 2020A/B/C/D/E/...
 ```
 
 Mój adres: ![email address](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png)
