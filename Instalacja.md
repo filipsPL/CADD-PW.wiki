@@ -19,6 +19,9 @@ cd knime-full_3.4.2/
 * gdy knime się uruchomi, klikamy na jego ikonkę prawym przyciskiem myszy -> dodaj do panelu uruchamiania
 
 * podczas następnego uruchamiania wybieramy nasz workplace z listy
+* :warning: jeśli knime **uruchomił się bez problemu** i wszystko działa, to:
+  * zamykamy knime
+  * w terminalu wpisujemy `rm knime.tar.xz`
 
 # Instalacja np w domu
 
