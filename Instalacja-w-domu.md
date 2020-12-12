@@ -16,4 +16,13 @@ Zaznaczamy:
 ![instalacja](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/knime-install-Screenshot_20201212_083707.png.png)
 
 
-5. Klikamy dalej, instalujemy
+5. Klikamy dalej, instalujemy. Jeśli knime chce się uruchomić ponownie, to go uruchamiamy.
+6. Sprawdzamy, czy wszystko zostało zainstalowane. W lewym dolnym rogu, w okienku "Node repository", wpisujemy rdkit. Powinny pojawić się odpowiednie węzły, jak na obrazku:
+
+![nodes](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/knime-install-Screenshot_20201212_084259.png)
+
+Analogicznie sprawdźmy, czy jest węzeł "sdf reader" (poniżej, ostatni na liście):
+
+![sdf](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/knime-install-Screenshot_20201212_084714.png)
+
+Jeśli wszystko jest i działa, to komputer jest gotowy do zajęć :+1: 
