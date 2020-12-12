@@ -33,7 +33,8 @@
 <!--
 * [Przeczyszczenie komputera](cleanup)
 -->
-* [Instalacja](Instalacja) 
+* [Instalacja](Instalacja)
+* [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Podstawy](Knime_podstawy)
 
 # Bioinformatyka strukturalna
