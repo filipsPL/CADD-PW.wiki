@@ -25,4 +25,12 @@ Analogicznie sprawdźmy, czy jest węzeł "sdf reader" (poniżej, ostatni na li�
 
 ![sdf](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/knime-install-Screenshot_20201212_084714.png)
 
+i czy jest węzeł "MarvinSketch" (poniżej, ostatni na liście):
+
+![sdf](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/knime-install-Screenshot_20201214_204753.png)
+
+
 Jeśli wszystko jest i działa, to komputer jest gotowy do zajęć :+1: 
+
+
+7. Pobieramy plik [https://github.com/filipsPL/CADD-PW/raw/master/csv/JAK2-clean.csv](https://github.com/filipsPL/CADD-PW/raw/master/csv/JAK2-clean.csv) i zapisujemy na dysku.
