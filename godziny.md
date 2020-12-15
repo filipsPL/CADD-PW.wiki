@@ -5,14 +5,14 @@
 1. Zdalne :three:  :four:
 2. Zdalne :three:  :four:
 3. Zdalne :three:  :four:
-4. tour de PyMOL :three:  :four:
-5. test PyMOL
+4. PyMOL :three:  :four:
+5. test PyMOL :three:  :four:
 6. KNIME - intro
 7. KNIME 
-8. KNIME
-9.
-10.
-11.
+8. 13-14 stycznia zdalne: pdb, fiz-chem
+9. KNIME3 (przeszukiwania, Machine learning, raporty), początek projektu
+10. koniec projektu? marvin
+11. marvin, koniec
 
 
 # 2019/20
