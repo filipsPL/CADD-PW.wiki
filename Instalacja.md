@@ -1,9 +1,9 @@
-# uruchomienie
+# uruchomienie :star: 
 
 - uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
 - w terminalu wpisujemy:
 ```bash
-cd cd knime_4.3.0/
+cd knime_4.3.0/
 ./knime
 ```
 
