@@ -1,6 +1,6 @@
 # Wstęp
 * [Informacje, kontakt](Informacje)
-  * [Przygotowanie komputera](przygotowanie_komputera) :zap: 
+  * [Przygotowanie komputera](przygotowanie_komputera)
 * [Słowniczek](Słowniczek)
 * [Patenty - przykłady](Patenty-przyklady)
 
@@ -36,6 +36,7 @@
 * [Instalacja](Instalacja)
 * [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Podstawy](Knime_podstawy)
+* [Sprawdzian](Knime_2020_A)
 
 # Bioinformatyka strukturalna
 
@@ -51,7 +52,7 @@
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
-* [Pymol - praca samodzielna](pymol-zaliczenie-2020C) :hot_pepper: :star:
+* [Pymol - praca samodzielna](pymol-zaliczenie-2020C)
   * [kody pdb](pymol-kody-pdb)
 
 <!--
