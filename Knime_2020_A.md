@@ -13,7 +13,7 @@ https://raw.githubusercontent.com/filipsPL/CADD-PW/master/csv/JAK1.csv).
 
 ## 2. Dla tych danych:
 - **przygotować wykres punktowy 3D** (3D scatter plot):
-  - na osiach TPSA / logP / AMW
+  - na osiach TPSA / logP / Masa molowa
   - punkty pokolorowane wg inhibicji JAK1
   - wykres zapisać jako png
 - wybrać 10 reprezentatywnych związków (Diversity picker) i tabelę zapisać jako PDF **oraz** SDF.
