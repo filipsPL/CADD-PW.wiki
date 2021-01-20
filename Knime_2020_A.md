@@ -32,3 +32,5 @@ Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi **cztery pliki**, z imieniem 
 2. Plik PDF z tabelą z 10 reprezentatywnymi związkami
 3. Plik png z macierzą korelacji
 4. obrazek workflow'u jako plik svg
+
+:warning: UWAGA! Po wysłaniu plików mailem proszę skasować tymczasowe pliki z komputera (png, pdf, svg).
