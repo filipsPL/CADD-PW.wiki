@@ -1,6 +1,6 @@
 # KNIME - praca samodzielna | grupa 2020-C
 
-## 1. skonstruować schemat wg poleceń:
+## 1. Skonstruować schemat wg poleceń:
 - przeczytać dane aktywności związków na kinazę JAK1 z pliku [dostępnego tutaj](
 https://raw.githubusercontent.com/filipsPL/CADD-PW/master/csv/JAK1.csv).
 - usunąć kolumnę `ACTIVITY_ID`
