@@ -1,4 +1,4 @@
-# KNIME - praca samodzielna | grupa 2020-A
+# KNIME - praca samodzielna | grupa 2020-C
 
 ## 1. skonstruować schemat wg poleceń:
 - przeczytać dane aktywności związków na kinazę JAK1 z pliku [dostępnego tutaj](
@@ -16,10 +16,8 @@ https://raw.githubusercontent.com/filipsPL/CADD-PW/master/csv/JAK1.csv).
   - na osiach TPSA / logP / Masa molowa
   - punkty pokolorowane wg inhibicji JAK1
   - wykres zapisać jako png
-- wybrać 10 reprezentatywnych związków (Diversity picker) i tabelę zapisać jako PDF **oraz** SDF.
-<!--
+- wybrać 15 reprezentatywnych związków (Diversity picker) i tabelę zapisać jako PDF.
 - sprawdzić korelację liniową między wartościami Molecular weight, TPSA, logP (:bulb: tip: linear correlation) i zapisać macierz jako png (:bulb: tip: view: correlation matrix)
--->
 
 ## 3. Workflow
 
@@ -32,5 +30,5 @@ https://raw.githubusercontent.com/filipsPL/CADD-PW/master/csv/JAK1.csv).
 Aaaaaaby zaliczyć sprawdzian, proszę wysłać mi **cztery pliki**, z imieniem i nazwiskiem jako nazwą pliku:
 1. wykres 3D w pliku png
 2. Plik PDF z tabelą z 10 reprezentatywnymi związkami
-3. Plik sdf ze strukturami 10 reprezentatywnych związków
+3. Plik png z macierzą korelacji
 4. obrazek workflow'u jako plik svg
