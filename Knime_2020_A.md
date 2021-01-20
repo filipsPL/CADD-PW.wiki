@@ -1,4 +1,4 @@
-# KNIME - praca samodzielna | grupa 2020-C
+# KNIME - praca samodzielna | grupa 2020-B
 
 ## 1. skonstruować schemat wg poleceń:
 - przeczytać dane aktywności związków na kinazę JAK1 z pliku [dostępnego tutaj](
