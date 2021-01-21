@@ -36,7 +36,7 @@
 * [Instalacja](Instalacja)
 * [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Podstawy](Knime_podstawy)
-* [Sprawdzian](Knime_2020_A)
+* [Sprawdzian](Knime_2020_C)
 
 # Bioinformatyka strukturalna
 
