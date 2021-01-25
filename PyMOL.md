@@ -157,6 +157,13 @@ set ray_trace_mode, 3
 
 ```
 
+```
+# podpisanie całej struktury
+pseudoatom forLabel
+label forLabel, "This Protein is a Carbohydrate Active Enzyme"
+set label_color, black
+```
+
 ## Movies
 
 - `mplay`
