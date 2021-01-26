@@ -1,11 +1,5 @@
 
-# MarvinSketch
-
-> MarvinSketch allows users to quickly draw molecules through basic functions on the GUI and advanced functionalities such as sprout drawing, customisable shortcuts, abbreviated groups, default and user-defined templates and context-sensitive popup menus.
-
-Program można pobrać za darmo (wymagana rejestracja) ze [strony producenta](https://www.chemaxon.com/download/marvin-suite/#mbeans) (Marvin Beans). Dostępne wersje na platformy Linux, Windows, Mac.
-
-# Instalacja:
+# MarvinSketch - instalacja
 
 Program na odpowiednią platformę można pobrać z https://chemaxon.com/products/marvin/download
 
