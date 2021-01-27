@@ -3,7 +3,14 @@
 
 Program na odpowiednią platformę można pobrać z https://chemaxon.com/products/marvin/download
 
-# Instalacja klucza licencyjnego:
+## Instalacja na zajęciach
+
+* pobieramy program [stąd](https://drive.google.com/file/d/1f7ZVOlpJxyQDlW5Z7tiKZV8NeBobhETF/view?usp=sharing)
+* uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
+* przechodzimy do katalogu z pobranymi plikami `cd Pobrane` ew `cd Downloads`
+* uruchamiamy instalację: `sudo dpkg -i marvin_linux_21.1_openjdk11.deb` (podajemy hasło, którym logowaliśmy się do komputera)
+
+## Instalacja klucza licencyjnego:
 
 Find a program "LicenseManager", click on the "License server configuration" menu item (on the left), and paste your license key. Hit "Apply", and you're done!
 
