@@ -157,6 +157,12 @@ set ray_trace_mode, 3
 
 ```
 
+Loop over all objects and do something:
+
+```python
+[cmd.extract("%s-ligand" % (x), "organic and %s" % (x) ) for x in cmd.get_object_list('*M') ]
+```
+
 ```
 # podpisanie całej struktury
 pseudoatom forLabel
