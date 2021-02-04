@@ -143,6 +143,8 @@ set label_bg_outline, true
 set label_bg_color, silver
 set label_connector, true
 
+label (sele), "%s-%s" % (resn, resi)
+
 
 # rozmiar sfery (np woda)
 set sphere_scale, 0.1
