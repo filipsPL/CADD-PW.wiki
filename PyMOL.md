@@ -161,6 +161,9 @@ Loop over all objects and do something:
 
 ```python
 [cmd.extract("%s-ligand" % (x), "organic and %s" % (x) ) for x in cmd.get_object_list('*M') ]
+
+[cmd.pseudoatom("label--"+x) for x in cmd.get_object_list('*M') ]
+[cmd.label(x, '"%s" ' % ( x.upper()[:4] ) ) for x in cmd.get_object_list('label--*') ]
 ```
 
 ```
