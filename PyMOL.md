@@ -148,6 +148,9 @@ set label_bg_outline, true; set label_bg_color, silver; set label_connector, tru
 
 label (sele), "%s-%s" % (resn, resi)
 
+# przeźroczyste tło w renderach
+
+set ray_opaque_background, off
 
 # rozmiar sfery (np woda)
 set sphere_scale, 0.1
