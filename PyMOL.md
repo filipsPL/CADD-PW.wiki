@@ -143,7 +143,10 @@ set label_bg_outline, true
 set label_bg_color, silver
 set label_connector, true
 
-## All in one:
+# All in one 1:
+set label_size, 36; set label_bg_outline, true; set label_bg_color, silver; set label_connector, true
+
+## All in one 2:
 set label_bg_outline, true; set label_bg_color, silver; set label_connector, true; set label_connector_color, silver; set label_connector_mode, 2
 
 label (sele), "%s-%s" % (resn, resi)
