@@ -136,6 +136,9 @@ remove * beyond 10 of objekt
 # rename object
 set_name old_name, new_name
 
+# cienkie linie
+set line_width, 0.5
+
 # label size and stuff, see: https://pymol.org/dokuwiki/?id=setting:label
 # 1. - label with labelling wizard
 set label_size, 36
