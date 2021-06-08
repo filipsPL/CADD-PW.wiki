@@ -182,11 +182,26 @@ set ray_trace_mode, 3
 Loop over all objects and do something:
 
 ```python
+[print(x) for x in cmd.get_object_list('Filip*') ]
+
+[cmd.enable(x) for x in cmd.get_object_list('Filip*') ]
+
 [cmd.extract("%s-ligand" % (x), "organic and %s" % (x) ) for x in cmd.get_object_list('*M') ]
 
 [cmd.pseudoatom("label--"+x) for x in cmd.get_object_list('*M') ]
 [cmd.label(x, '"%s" ' % ( x.upper()[:4] ) ) for x in cmd.get_object_list('label--*') ]
 ```
+
+Simple script:
+```python
+for x in cmd.get_object_list('Filip*'):
+        print(x)
+        cmd.enable(x);
+        cmd.ray()
+        cmd.png("%s.png" % (x) )
+        cmd.disable(x);
+```
+
 
 ```
 # podpisanie całej struktury
