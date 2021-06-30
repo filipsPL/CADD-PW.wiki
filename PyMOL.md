@@ -184,6 +184,8 @@ Loop over all objects and do something:
 ```python
 [print(x) for x in cmd.get_object_list('Filip*') ]
 
+[cmd.align(x, 'ligand') for x in cmd.get_object_list('mm*') ]
+
 [cmd.enable(x) for x in cmd.get_object_list('Filip*') ]
 
 [cmd.extract("%s-ligand" % (x), "organic and %s" % (x) ) for x in cmd.get_object_list('*M') ]
