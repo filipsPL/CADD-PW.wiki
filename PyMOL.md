@@ -194,6 +194,11 @@ Loop over all objects and do something:
 
 [cmd.align(x, 'ligand') for x in cmd.get_object_list('mm*') ]
 
+# small molecules, with psico
+# https://pymolwiki.org/index.php/Mcsalign
+# https://pymolwiki.org/index.php/Psico
+[cmd.mcsalign(x, 'ligand') for x in cmd.get_object_list('mm*') ]
+
 [cmd.enable(x) for x in cmd.get_object_list('Filip*') ]
 
 [cmd.extract("%s-ligand" % (x), "organic and %s" % (x) ) for x in cmd.get_object_list('*M') ]
