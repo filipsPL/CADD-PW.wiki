@@ -73,6 +73,14 @@
 
 
 ## Zaawansowane
+
+### Rozszerzenia
+
+- https://pymolwiki.org/index.php/Psico
+
+
+### Komendy
+
 | co napisać | co to robi |
 |-----|------|
 |`cartoon loop`|Pocienia cartoon ([więcej przykładów](http://pymol.sourceforge.net/newman/user/S0260cartoons.html))|
