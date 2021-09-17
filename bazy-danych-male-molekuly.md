@@ -26,7 +26,9 @@
 
 * http://www.drugbank.ca/ (:mag_right: 1-phenyl-2-aminopropane)
 * http://drugcentral.org/
-* Badania Kliniczne: https://clinicaltrials.gov/
+* Badania Kliniczne:
+  * Na świecie: https://clinicaltrials.gov/
+  * W Polsce: https://www.badaniaklinicznewpolsce.pl/baza-badan-klinicznych/#/
 
 ### Inne
 
