@@ -4,15 +4,12 @@
 
 ## Lista obecności:
 
-`https://docs.google.com/spreadsheets/d/` oraz
-
-`135T_zems4blsQfZ6w1r78eRTh7yQR_OkwD0-93c82_w/edit?usp=sharing`
+tba
 
 ## Będziemy potrzebować
 
 ![okulary](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Anaglyph_glasses.png/220px-Anaglyph_glasses.png)
 
-<!--
 ## Punktacja
 
 Punkty całkowite = 0.5(%obecności) + 0.5(% punktów z zadań)
@@ -24,9 +21,7 @@ W trakcie kursu studenci dostaną do wykonania trzy zadania:
 
 Wyniki, podpisane imieniem i nazwiskiem, należy przesłać mailem do mnie. Z każdego zadania można uzyskać max 10 punktów.
 
--->
-
-### Proponowana klasyfikacja punkty -> ocena
+### Punkty -> ocena
 
 - 91 – 100% bardzo dobry (5.0), (skrót słowny: bdb);
 - 81 – 90% plus dobry (4.5), (skrót słowny: +db);
