@@ -1,14 +1,7 @@
 # Wstęp
-* [Informacje, kontakt](Informacje)
-  * [Przygotowanie komputera](przygotowanie_komputera)
+* [Informacje, kontakt](Informacje) <!--  * [Przygotowanie komputera](przygotowanie_komputera) -->
 * [Słowniczek](Słowniczek)
 * [Patenty - przykłady](Patenty-przyklady)
-
-# 🦠 Koronawykłady
-
-1. Wykład #1 - dostępny online
-2. [Wykład #2](koronawyklad2)
-3. [Wykład #3](koronawyklad3)
 
 # Bazy danych
 
