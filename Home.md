@@ -3,6 +3,11 @@
 * [Słowniczek](Słowniczek)
 * [Patenty - przykłady](Patenty-przyklady)
 
+# Zajęcia zdalne
+
+* [Zajęcia #2](koronawyklad2)
+
+
 # Bazy danych
 
 * [Bazy danych](Bazy-danych)
