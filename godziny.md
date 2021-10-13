@@ -1,5 +1,15 @@
 :three:  :four:
 
+# 21/22
+
+1. Zdalne intro :three:  :four:
+2. Zdalne ogólne + sekwencje :three:  :four:
+
+
+3. Zdalne ligandy :three:  :four:
+
+
+
 # 20/21
 
 1. Zdalne :three:  :four:
