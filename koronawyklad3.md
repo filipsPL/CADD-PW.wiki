@@ -6,19 +6,19 @@
 
 * https://zinc15.docking.org/ (:mag_right: aspirin)
 * https://pubchem.ncbi.nlm.nih.gov/
-* http://www.chemspider.com/
-* http://www.emolecules.com/
+* https://www.chemspider.com/
+* https://www.emolecules.com/
 
 ## Aktywność małych cząsteczek
 
 * https://www.ebi.ac.uk/chembl/ (:mag_right: 1-phenyl-2-aminopropane, similarity > 99%)
 * Także https://pubchem.ncbi.nlm.nih.gov/ - BioAssay
-* http://www.bindingdb.org/bind/index.jsp
+* https://www.bindingdb.org/bind/index.jsp
 
 ## Leki
 
-* http://www.drugbank.ca/ (:mag_right: 1-phenyl-2-aminopropane)
-* http://drugcentral.org/
+* https://www.drugbank.ca/ (:mag_right: 1-phenyl-2-aminopropane)
+* https://drugcentral.org/
 * Badania Kliniczne: https://clinicaltrials.gov/
 
 ## Bioizostery
