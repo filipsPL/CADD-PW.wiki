@@ -6,7 +6,7 @@
 # Zajęcia zdalne
 
 * [Zajęcia #2](koronawyklad2)
-
+* [Zajęcia #3](koronawyklad3)
 
 # Bazy danych
 
