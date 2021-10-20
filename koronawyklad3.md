@@ -13,7 +13,7 @@
 
 * https://www.ebi.ac.uk/chembl/ (:mag_right: 1-phenyl-2-aminopropane, similarity > 99%)
 * Także https://pubchem.ncbi.nlm.nih.gov/ - BioAssay
-* https://www.bindingdb.org/bind/index.jsp
+* http://www.bindingdb.org/bind/index.jsp
 
 ## Leki
 
