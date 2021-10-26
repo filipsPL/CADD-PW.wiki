@@ -1,3 +1,7 @@
+# Lista obecności
+
+Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/1Jhcu2RANTfQrD13I0yuBl_0i` oraz  `Vs82uz4cNmKLsqsMpGo/edit?usp=sharing`
+
 # Wstęp
 * [Informacje, kontakt](Informacje) <!--  * [Przygotowanie komputera](przygotowanie_komputera) -->
 * [Słowniczek](Słowniczek)
