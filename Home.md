@@ -16,9 +16,9 @@
   * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia)
 
 
-# Struktury chemiczne
-* [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
+# Struktury chemiczne i parametry fiz-chem :rocket:
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
+* [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem
 
 <!--
