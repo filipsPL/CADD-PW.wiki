@@ -4,10 +4,10 @@
 
 1. Zdalne intro :three:  :four:
 2. Zdalne ogólne + sekwencje :three:  :four:
+3. Zdalne ligandy, bioizostery :three:  :four:
+---
 
-
-3. Zdalne ligandy :three:  :four:
-
+4. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy rysowania :three: :four:
 
 
 # 20/21
