@@ -14,7 +14,7 @@ Program na odpowiednią platformę można pobrać z https://chemaxon.com/product
 
 Find a program "LicenseManager", click on the "License server configuration" menu item (on the left), and paste your license key. Hit "Apply", and you're done!
 
-Klucz licencyjny przesłany mailem. Proszę nie udostępniać :warning: 
+Klucz licencyjny przesłany mailem (przez USOS). Proszę nie udostępniać :warning: 
 
 # Pomoc
 
