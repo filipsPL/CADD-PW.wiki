@@ -5,16 +5,16 @@ Program na odpowiednią platformę można pobrać z https://chemaxon.com/product
 
 ## Instalacja na zajęciach
 
-* pobieramy program [stąd](https://drive.google.com/file/d/1f7ZVOlpJxyQDlW5Z7tiKZV8NeBobhETF/view?usp=sharing)
+* pobieramy program [stąd](https://drive.google.com/file/d/1iiX16WLaVH00WkdwVWGY4gKv6Ty0kH4W/view?usp=sharing)
 * uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
 * przechodzimy do katalogu z pobranymi plikami `cd Pobrane` ew `cd Downloads`
-* uruchamiamy instalację: `sudo dpkg -i marvin_linux_21.1_openjdk11.deb` (podajemy hasło, którym logowaliśmy się do komputera)
+* uruchamiamy instalację: `sudo dpkg -i marvin_linux_21.16_openjdk11.deb` (podajemy hasło, którym logowaliśmy się do komputera)
 
 ## Instalacja klucza licencyjnego:
 
 Find a program "LicenseManager", click on the "License server configuration" menu item (on the left), and paste your license key. Hit "Apply", and you're done!
 
-Klucz licencyjny dostępny w wirtualnym dziekanacie. Proszę nie udostępniać :warning: 
+Klucz licencyjny przesłany mailem. Proszę nie udostępniać :warning: 
 
 # Pomoc
 
