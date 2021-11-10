@@ -4,8 +4,8 @@ GRUPA: 2021 A
 # Wstęp
 
 1. [Pobieramy dokument](https://github.com/filipsPL/CADD-PW/raw/master/testy/CADD_1.odt) - template do odpowiedzi
-2. Sprawdzamy na liście obecności, jaka struktura została nam przydzielona (w formacie SMILES)
-3. Wypełniamy tabelę w dokumencie odpowiedzi
+2. Sprawdzamy w arkuszu google (zakładka SMILES), jaka struktura została nam przydzielona (w formacie SMILES)
+3. Wypełniamy tabelę w nagłówku dokumentu odpowiedzi
 4. Odpowiadamy na pytania.
 6. Odpowiedzi wysyłamy na adres: ![kontakt](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png). 
 
