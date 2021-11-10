@@ -22,7 +22,7 @@ GRUPA: 2021 A
 Dla cząsteczki, której SMILES są podane na liście obecności, proszę policzyć:
 
 1. pKa wszystkich grup których to może dotyczyć (załączyć rysunek); dołączyć odpowiedni wykres udziału poszczególnych form w zależności od pH
-2. Czy związek ma szansę wchłaniać się w jamie ustnej, żołądku, jelitach? Odpowiedź krótko uzasadnić.
+2. Czy związek ma szansę wchłaniać się w jamie ustnej, żołądku, jelitach? Odpowiedź krótko uzasadnić (1-2 zdania).
 3. Dla wartości pH typowych dla śliny, żołądka, jelita proszę:
    1. Policzyć logD w tych pH; podać wartości oraz załączyć odpowiednie wizualizacje
 4. Policzyć PSA (polar surface area 2D)
