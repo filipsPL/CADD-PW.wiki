@@ -28,7 +28,7 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem
-* :arrow_right: [Marvin - zadania](marvin2021_A) :bulb:
+* :arrow_right: [Marvin - zadania](marvin2021_B) :bulb:
 
 
 # KNIME
@@ -38,7 +38,7 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 * [Instalacja](Instalacja)
 * [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Podstawy](Knime_podstawy)
-* [Sprawdzian](Knime_2020_C)
+<!-- * [Sprawdzian](Knime_2020_C) -->
 
 # Bioinformatyka strukturalna
 
