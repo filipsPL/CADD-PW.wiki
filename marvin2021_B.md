@@ -24,7 +24,7 @@ Dla cząsteczki, której SMILES są podane na liście obecności, proszę policz
 1. pKa wszystkich grup których to może dotyczyć (załączyć rysunek); dołączyć odpowiedni wykres udziału poszczególnych form w zależności od pH
 2. Czy związek ma szansę wchłaniać się w jamie ustnej, żołądku, jelitach? Odpowiedź krótko uzasadnić (1-2 zdania).
 3. Dla wartości pH typowych dla śliny, żołądka, jelita proszę: policzyć logD (w tych pH); podać wartości oraz załączyć odpowiednie wizualizacje
-4. Policzyć HLB
+4. Policzyć HLB number i PSA (TPSA)
 5. Policzyć ładunki cząstkowe na poszczególnych atomach - załączyć wizualizację (wartości oraz mapowanie ładunków na powierzchnię cząsteczki)
 
 
