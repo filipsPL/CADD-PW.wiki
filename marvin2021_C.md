@@ -32,5 +32,13 @@ Dla cząsteczki, której SMILES są podane na liście obecności, proszę policz
 
 (otrzymane w tym zadaniu pliki załączyć do maila, nie wklejać do dokumentu tekstowego)
 
+
+
+----
+
+![pH](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/marvin/digestive.gif)
+
+(Za: Review of in vitro digestion models for rapid screening of emulsion-based systems, David Julian McClements and   Yan Lia, Food Funct., 2010,1, 32-59)
+
 1. Proszę zoptymalizować trójwymiarową geometrię cząsteczki i zapisać w formacie mrv.
 2. Wyznaczyć kilka niskoenergetycznych konformacji cząsteczki ("conformers"), zapisać je w pliku SDF (w jednym pliku)
