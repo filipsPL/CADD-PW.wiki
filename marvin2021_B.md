@@ -31,3 +31,11 @@ Dla cząsteczki, której SMILES są podane na liście obecności, proszę policz
 ## Zadanie 2
 
 Wyznaczyć liczbę donorów i akceptorów wiązań wodorowych (HBA, HBD); pokazać wykres tychże w zależności od pH.
+
+
+
+----
+
+![pH](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/marvin/digestive.gif)
+
+(Za: Review of in vitro digestion models for rapid screening of emulsion-based systems, David Julian McClements and   Yan Lia, Food Funct., 2010,1, 32-59)
