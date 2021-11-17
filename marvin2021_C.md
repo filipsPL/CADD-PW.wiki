@@ -30,6 +30,9 @@ Dla cząsteczki, której SMILES są podane na liście obecności, proszę policz
 
 ## Zadanie 2
 
+1. Proszę zoptymalizować trójwymiarową geometrię cząsteczki i zapisać w formacie mrv.
+2. Wyznaczyć kilka niskoenergetycznych konformacji cząsteczki ("conformers"), zapisać je w pliku SDF (w jednym pliku)
+
 (otrzymane w tym zadaniu pliki załączyć do maila, nie wklejać do dokumentu tekstowego)
 
 
