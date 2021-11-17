@@ -28,7 +28,7 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem
-* :arrow_right: [Marvin - zadania](marvin2021_B) :bulb:
+* :arrow_right: [Marvin - zadania](marvin2021_C) :bulb:
 
 
 # KNIME
