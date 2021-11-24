@@ -2,10 +2,6 @@
 
 Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/1Jhcu2RANTfQrD13I0yuBl_0i` oraz  `Vs82uz4cNmKLsqsMpGo/edit?usp=sharing`
 
-# Ankieta 1
-
-➡️ Proszę o wypełnienie krótkiej ankiety: https://docs.google.com/forms/d/e/1FAIpQLSegd9ggAlsKIAfoZeHXeI1b8VG4K4oVXMoCrvbFGW5WsEQL_g/viewform?usp=sf_link
-
 # Wstęp
 * [Informacje, kontakt](Informacje) <!--  * [Przygotowanie komputera](przygotowanie_komputera) -->
 * [Słowniczek](Słowniczek)
@@ -28,7 +24,6 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem
-* :arrow_right: [Marvin - zadania](marvin2021_C) :bulb:
 
 
 # KNIME
