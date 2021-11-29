@@ -5,9 +5,18 @@
 1. Zdalne intro :three:  :four:
 2. Zdalne ogólne + sekwencje :three:  :four:
 3. Zdalne ligandy, bioizostery :three:  :four:
----
-
 4. wstęp, parametry fiz-chem - wykład; formaty plików - wstęp; MarvinSketch - instalacja, podstawy rysowania :three: :four:
+5. przewidywanie parametrów fiz chem i symulacje :three: :four:
+6. sprawdzian marvin :three: :four:
+7. wstęp KNIME, KNIME 1 :three: :four:
+8. KNIME2 :four:
+9. KNIME3 (przeszukiwania, Machine learning, raporty) :three: :four:
+10. początek projektu (przed świętami) :three: :four:
+11. KNIME4 - koniec projektu (po świętach) (50 min); krystalizacja :three: :four:
+12. baza danych PDB, pymol :three: :four: (4: kolory, tło)
+13. pymol; test pymol?
+14. test pymol
+
 
 
 # 20/21
