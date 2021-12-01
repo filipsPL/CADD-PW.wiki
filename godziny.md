@@ -9,8 +9,8 @@
 5. przewidywanie parametrów fiz chem i symulacje :three: :four:
 6. sprawdzian marvin :three: :four:
 7. wstęp KNIME, KNIME 1 :three: :four:
-8. KNIME2 :four:
-9. KNIME3 (przeszukiwania, Machine learning, raporty)
+8. KNIME2 - do fingerprintów :three: :four:
+9. KNIME3 (przeszukiwania, raporty)
 10. początek projektu (przed świętami)
 11. KNIME4 - koniec projektu
 12. baza danych PDB, pymol
