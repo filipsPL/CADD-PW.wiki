@@ -1,0 +1,26 @@
+```bash
+sudo nmap -sn 192.168.4.0/24 | tee hostslist.txt
+
+# https://unix.stackexchange.com/questions/92664/how-to-deploy-programs-on-multiple-machines
+
+sudo apt-get install sshpass
+ssh-keygen -t rsa
+
+# file with ips
+ips.txt
+
+
+# copy keys
+pass=""
+user=""
+
+while read ip; do 
+  sshpass -p "$pass" ssh ssh-copy-id -i ~/.ssh/id_rsa.pub $user@$ip;
+done < ips.txt
+
+# install package
+while read ip user pass; do 
+  ssh $user@$ip "apt-get install package; 
+done < ips.txt
+
+```
