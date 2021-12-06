@@ -18,6 +18,13 @@ while read ip; do
   sshpass -p "$pass" ssh ssh-copy-id -i ~/.ssh/id_rsa.pub $user@$ip;
 done < ips.txt
 
+# or in parallel
+
+cat ips.txt | parallel --jobs 6 --progress sshpass -p "$pass" ssh ssh-copy-id -i ~/.ssh/id_rsa.pub $user@{}; 
+
+
+
+
 # install package
 while read ip user pass; do 
   ssh $user@$ip "apt-get install package; 
