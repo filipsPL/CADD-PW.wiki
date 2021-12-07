@@ -13,10 +13,11 @@ Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych
 
 :bulb: **UWAGI:**
 
+- Odpowiedzi proszę umieścić w [pobranym dokumencie](https://github.com/filipsPL/CADD-PW/raw/master/testy/CADD_2-knime.odt)
 - W tabeli pobranej z bazy ChemblDb aktywność związku (czyli w tym przypadku wartość IC50) znajduje się w kolumnie *STANDARD_VALUE*
 - Dla wartości IC50 - im niższa wartość, tym związek jest bardziej aktywny. Proszę pamiętać przy sortowaniu wyników, wyłanianiu związków najbardziej aktywnych itp. Patrz [wpis na wiki](https://github.com/filipsPL/CADD-PW/wiki/S%C5%82owniczek#aktywno%C5%9B%C4%87-ic50-ec50-ki).
 - proszę pamiętać o normalizacji struktur
-- Do przygotowanego workflow proszę dodać adnotację (`new workflow annotation`) ze swoim imieniem, nazwiskiem, nr indeksu.
+- do przygotowanego workflow proszę dodać adnotację (`new workflow annotation`) ze swoim imieniem, nazwiskiem, nr indeksu.
 
 # Odpowiedzi
 
@@ -27,3 +28,6 @@ Odpowiedzi należy przysłać na adres:
 Należy załączyć:
 - dokument z odpowiedziami w formie dokumentu LibreOffice (lub PDF) 
 - wyeksportowany obrazek workflow'u jako svg (file -> export to SVG)
+
+
+:warning: po wysłaniu odpowiedzi, proszę skasować pliki tymczasowe z komputera (dokument tekstowy i svg).
