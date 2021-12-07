@@ -1,6 +1,6 @@
 # PROJEKT
 
-Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych inhibitorów białek. Dla wskazanego na liście targetu należy pobrać dane z bazy danych ChemBlDb (najlepiej IC50) i za pomocą platformy KNIME dokonać odpowiednich analiz. Analizy te mają pomóc odpowiedzieć na postawione niżej pytania:
+Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych inhibitorów białek. Dla [wskazanego na liście celu molekularnego](knime2021-targets) należy pobrać dane z bazy danych ChemBlDb (najlepiej IC50) i za pomocą platformy KNIME dokonać odpowiednich analiz. Analizy te mają pomóc odpowiedzieć na postawione niżej pytania:
 
 # Pytania
 
@@ -13,11 +13,11 @@ Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych
 
 :bulb: **UWAGI:**
 
-- Odpowiedzi proszę umieścić w [pobranym dokumencie](https://github.com/filipsPL/CADD-PW/raw/master/testy/CADD_2-knime.odt)
-- W tabeli pobranej z bazy ChemblDb aktywność związku (czyli w tym przypadku wartość IC50) znajduje się w kolumnie *STANDARD_VALUE*
-- Dla wartości IC50 - im niższa wartość, tym związek jest bardziej aktywny. Proszę pamiętać przy sortowaniu wyników, wyłanianiu związków najbardziej aktywnych itp. Patrz [wpis na wiki](https://github.com/filipsPL/CADD-PW/wiki/S%C5%82owniczek#aktywno%C5%9B%C4%87-ic50-ec50-ki).
-- proszę pamiętać o normalizacji struktur
+- odpowiedzi proszę umieścić w [pobranym dokumencie](https://github.com/filipsPL/CADD-PW/raw/master/testy/CADD_2-knime.odt)
+- proszę pamiętać o normalizacji struktur chemicznych
 - do przygotowanego workflow proszę dodać adnotację (`new workflow annotation`) ze swoim imieniem, nazwiskiem, nr indeksu.
+- W tabeli pobranej z bazy ChemblDb aktywność związku (czyli najczęściej IC50) znajduje się w kolumnie *STANDARD_VALUE*
+- Dla wartości IC50 - im niższa wartość, tym związek jest bardziej aktywny. Proszę pamiętać przy sortowaniu wyników, wyłanianiu związków najbardziej aktywnych itp. Patrz [wpis na wiki](https://github.com/filipsPL/CADD-PW/wiki/S%C5%82owniczek#aktywno%C5%9B%C4%87-ic50-ec50-ki).
 
 # Odpowiedzi
 
