@@ -1,13 +1,13 @@
 # PROJEKT
 
-Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych inhibitorów białek. Dla wskazanego na liście obecności targetu należy pobrać dane z bazy danych ChemBlDb (najlepiej IC50) i za pomocą platformy KNIME dokonać odpowiednich analiz. Analizy te mają pomóc odpowiedzieć na postawione niżej pytania:
+Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych inhibitorów białek. Dla wskazanego na liście targetu należy pobrać dane z bazy danych ChemBlDb (najlepiej IC50) i za pomocą platformy KNIME dokonać odpowiednich analiz. Analizy te mają pomóc odpowiedzieć na postawione niżej pytania:
 
 # Pytania
 
 1. Jaka jest statystyka aktywności (IC50 lub alternatywna miara, np Kd, Ki itp) dla tych związków? Jaka jest wartość średnia, minimalna, maksymalna? (:bulb: proszę wkleić screen odpowiedniej tabeli)
 1. Czy aktywność tych związków jest skorelowana z logP, TPSA, masą molową? (:bulb: _wykres 3D? inny wykres? inny rysunek?_ - proszę wkleić i opisać obserwację jednym krótkim zdaniem)
 1. Ile cząsteczek zawiera fragment pirydyny? (:bulb: proszę wkleić screen początku tabeli wynikowej)
-1. Jaka jest struktura 10 najaktywniejszych związków? (:bulb: _tabela - screenshot?_)
+1. Jaka jest struktura 10 najaktywniejszych związków? (:bulb: _tabela - screenshot_)
 
 
 
