@@ -3,8 +3,7 @@
 - uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
 - w terminalu wpisujemy:
 ```bash
-cd knime_4.3.0/
-./knime
+cd knime_4.3.0/ && ./knime
 ```
 
 # Instalacja na zajęciach :star: 
