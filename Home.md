@@ -30,8 +30,8 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 <!--
 * [Przeczyszczenie komputera](cleanup)
 -->
-* [Instalacja](Instalacja)
-* [Instalacja na domowym komputerze](Instalacja-w-domu) 
+* [Uruchomienie KNIME](Instalacja)
+  * [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Podstawy](Knime_podstawy)
 * [Projekt KNIME](projekt2_KNIME_2021C) :arrow_left: 
 
