@@ -6,9 +6,8 @@ Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych
 
 1. Jak wygląda rozkład (dystrybucja) parametrów logP, TPSA, masa molowa? (:bulb: box plot)
 1. Czy aktywność tych związków jest skorelowana z innymi deskryptorami (proszę policzyć wszystkie dostępne - `descriptor calculation`)? (:bulb: _wykres 3D? inny wykres? inny rysunek?_ - proszę wkleić i opisać obserwację jednym krótkim zdaniem)
-1. Ile cząsteczek zawiera fragment tiofenu? (:bulb: proszę wkleić screen początku tabeli wynikowej)
 1. Jaka jest struktura 10 najaktywniejszych związków? (:bulb: _tabela - screenshot_)
-
+1. Ile cząsteczek zawiera fragment furanu? (:bulb: proszę wkleić screen początku tabeli wynikowej)
 
 
 :bulb: **UWAGI:**
