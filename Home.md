@@ -33,7 +33,9 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 * [Uruchomienie KNIME](Instalacja)
   * [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Podstawy](Knime_podstawy)
-* [Projekt KNIME](projekt2_KNIME_2021C) :arrow_left: 
+* [Projekt KNIME :: grupa A](projekt2_KNIME_2021A) :arrow_left: 
+* [Projekt KNIME :: grupa B](projekt2_KNIME_2021B) :arrow_left: 
+* [Projekt KNIME :: grupa C](projekt2_KNIME_2021C) :arrow_left: 
 
 # Bioinformatyka strukturalna
 
