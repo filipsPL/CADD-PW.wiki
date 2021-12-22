@@ -15,5 +15,5 @@
 
 # Konserwacja
 
+* https://consurf.tau.ac.il/
 * http://loschmidt.chemi.muni.cz/hotspotwizard/
-* http://bental.tau.ac.il/new_ConSurfDB/
