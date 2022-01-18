@@ -9,7 +9,7 @@ W programie pymol wczytać strukturę a następnie:
 - ustawić tło koloru **białego (white)**
 - usunąć wodę ze struktury
 - wyekstrahować ligand (jeśli mamy więcej niż jeden ligand to wybrać największy organiczny)
-- ustawić reprezentację liganda: spheres
+- ustawić reprezentację liganda: **spheres**
 - reprezentacja białka: cartoon (kolor: **rainbow**)
 - znaleźć wiązania wodorowe między ligandem a białkiem; zmienić ich kolor na widoczny (np niebieski)
 - w białku pokazać (show lines) i podpisać (labels) aminokwasy, które tworzą wiązania wodorowe
