@@ -56,9 +56,7 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 
 
 <!--
-* [Pymol - praca samodzielna](pymol-zaliczenie-2020C)
-  * [kody pdb](pymol-kody-pdb)
-* [Pymol - zaliczenie](pymol-zaliczenie-2019D) :hot_pepper: :star: 
+* [Pymol - praca samodzielna](pymol-zaliczenie-2022A)
 -->
 
 <!--
