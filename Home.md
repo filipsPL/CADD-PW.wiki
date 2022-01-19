@@ -55,9 +55,9 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
 
 
-<!--
-* [Pymol - praca samodzielna](pymol-zaliczenie-2022A)
--->
+
+* [Pymol - praca samodzielna](pymol-zaliczenie-2022A) :hot_pepper: 
+
 
 <!--
 ## Koniec
