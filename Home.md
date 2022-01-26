@@ -68,5 +68,4 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 
 ***
 
-* [notatki](bazy_notatki)
 * [godziny](godziny)
