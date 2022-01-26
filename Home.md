@@ -63,21 +63,8 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 
 # Materiały dodatkowe
 
-## Dokowanie molekularne
-
-* [Dokowanie - wstęp](dokowanie)
-* [rDock](rDock) - standalone docking program
-
-## ADMET
+* [dokowanie](dokowanie)
 * [ADMET](admet)
-* [Ćwiczenia](admet_cwiczenia)
-
-***
-
-# Inne
-
-* [English Communication for Scientists](http://www.nature.com/scitable/ebooks/english-communication-for-scientists-14053993/contents)
-
 
 ***
 
