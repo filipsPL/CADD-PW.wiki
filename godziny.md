@@ -14,8 +14,9 @@
 10. początek projektu
 11. KNIME4 - koniec projektu
 12. baza danych PDB, pymol
-13. pymol; test pymol?
+13. pymol
 14. test pymol
+15. dokowanie i ADMET
 
 
 
