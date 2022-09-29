@@ -1,6 +1,9 @@
 ## Kontakt
 
-![email address](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/info/email.png)
+Adres email znajduje się na poniższym obrazku:
+
+![obraz](https://user-images.githubusercontent.com/11406606/193009416-6d4487d7-8e43-438e-b423-13de0478c7f2.png)
+
 
 ## Lista obecności:
 
