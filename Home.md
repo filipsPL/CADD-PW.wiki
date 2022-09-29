@@ -1,6 +1,6 @@
 # Lista obecności
 
-Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/1Jhcu2RANTfQrD13I0yuBl_0i` oraz  `Vs82uz4cNmKLsqsMpGo/edit?usp=sharing`
+Proszę skleić poniższy link w jedno: 
 
 # Wstęp
 * [Informacje, kontakt](Informacje) <!--  * [Przygotowanie komputera](przygotowanie_komputera) -->
@@ -53,7 +53,7 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
-* :arrow_right: [Pymol - praca samodzielna](pymol-zaliczenie-2022D) :hot_pepper: 
+<!-- * :arrow_right: [Pymol - praca samodzielna](pymol-zaliczenie-2022D) :hot_pepper: -->
 
 
 <!--
