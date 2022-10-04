@@ -1,16 +1,11 @@
 # Lista obecności
 
-Proszę skleić poniższy link w jedno: 
+Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/17Vf6d1_WGSr` oraz `D1cz1QR2UtGCObttarCr-gK7sHRhHq_8/edit?usp=sharing`
 
 # Wstęp
 * [Informacje, kontakt](Informacje) <!--  * [Przygotowanie komputera](przygotowanie_komputera) -->
 * [Słowniczek](Słowniczek)
 * [Patenty - przykłady](Patenty-przyklady)
-
-# Zajęcia zdalne
-
-* [Zajęcia #2](koronawyklad2)
-* [Zajęcia #3](koronawyklad3)
 
 # Bazy danych
 
