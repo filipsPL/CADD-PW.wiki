@@ -10,16 +10,16 @@
   * depatis net: https://depatisnet.dpma.de
 * WIPO: https://patentscope.wipo.int/search/en/search.jsf
 
-## Powiązanie target-choroba
+## Cel molekularny -- choroba
 
-* https://www.targetvalidation.org/ -  brings together information on the relationships between potential drug targets and diseases
+* https://platform.opentargets.org/ -  brings together information on the relationships between potential drug targets and diseases
 
 # Sekwencja
 
 * [Wstęp](sekwencje-wstęp)
 
-* http://www.uniprot.org/ high-quality and freely accessible resource of protein sequence and functional information.
-* http://www.ebi.ac.uk/interpro/ - provides functional analysis of proteins by classifying them into families and predicting domains and important sites
+* https://www.uniprot.org/ high-quality and freely accessible resource of protein sequence and functional information.
+* https://www.ebi.ac.uk/interpro/ - provides functional analysis of proteins by classifying them into families and predicting domains and important sites
 
 ## Szukanie podobnych sekwencji
 
