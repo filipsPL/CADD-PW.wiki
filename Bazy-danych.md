@@ -5,9 +5,9 @@
 * Google scholar: https://scholar.google.pl/
 
 ## Patenty
-* google patents: http://www.google.com/patents
+* google patents: https://www.google.com/patents
 * espace net: http://worldwide.espacenet.com/
-  * depatis net: https://depatisnet.dpma.de
+  * depatisnet: https://www.dpma.de/english/search/depatisnet/index.html
 * WIPO: https://patentscope.wipo.int/search/en/search.jsf
 
 ## Cel molekularny -- choroba
