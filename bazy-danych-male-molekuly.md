@@ -1,7 +1,13 @@
 # Małe molekuły (small molecules)
 
 ## Struktury - dostawcy (vendors)
-* Library providers: [Sigma-Aldrich Millipore](https://www.sigmaaldrich.com/PL/pl/structure-search) [enamine](https://enaminestore.com/search) | [life chemicals](https://shop.lifechemicals.com/) 
+* Library providers: 
+  * [Sigma-Aldrich Millipore](https://www.sigmaaldrich.com/PL/pl/structure-search)
+  * [enamine](https://enaminestore.com/search)
+  * [life chemicals](https://shop.lifechemicals.com/) 
+  * ...
+
+Meta-bazy danych:
 
 * https://zinc15.docking.org/ (:mag_right: aspirin)
   * Alternatywnie starsza wersja: http://zinc.docking.org/
