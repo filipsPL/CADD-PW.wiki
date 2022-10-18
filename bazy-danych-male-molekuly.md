@@ -1,18 +1,19 @@
 # Małe molekuły (small molecules)
 
 ## Struktury - dostawcy (vendors)
+* Library providers: [Sigma-Aldrich Millipore](https://www.sigmaaldrich.com/PL/pl/structure-search) [enamine](https://enaminestore.com/search) | [life chemicals](https://shop.lifechemicals.com/) 
 
-* http://zinc15.docking.org/ (:mag_right: aspirin)
+* https://zinc15.docking.org/ (:mag_right: aspirin)
   * Alternatywnie starsza wersja: http://zinc.docking.org/
 * https://pubchem.ncbi.nlm.nih.gov/
-* http://www.chemspider.com/
-* http://www.emolecules.com/
+* https://www.chemspider.com/
+* https://www.emolecules.com/
 
 ## Aktywność małych cząsteczek
 
 * https://www.ebi.ac.uk/chembl/ (:mag_right: 1-phenyl-2-aminopropane, similarity > 99%)
 * Także https://pubchem.ncbi.nlm.nih.gov/ - BioAssay
-* http://www.bindingdb.org/bind/index.jsp
+* https://www.bindingdb.org/bind/index.jsp
 
 ### Inne
 
@@ -24,15 +25,15 @@
 
 ## Leki
 
-* http://www.drugbank.ca/ (:mag_right: 1-phenyl-2-aminopropane)
-* http://drugcentral.org/
+* https://www.drugbank.ca/ (:mag_right: 1-phenyl-2-aminopropane)
+* https://drugcentral.org/
 * Badania Kliniczne:
   * Na świecie: https://clinicaltrials.gov/
   * W Polsce: https://www.badaniaklinicznewpolsce.pl/baza-badan-klinicznych/#/
 
 ### Inne
 
-* http://bidd.nus.edu.sg/group/ttd/ttd.asp (:mag_right: ALK)
+* https://bidd.nus.edu.sg/group/ttd/ttd.asp (:mag_right: ALK)
 * https://www.ebi.ac.uk/chembl/drugstore
 * http://www.genome.jp/kegg/drug/ -  a comprehensive drug information resource for approved drugs in Japan, USA, and Europe unified based on the chemical structures and/or the chemical components, and associated with target, metabolizing enzyme, and other molecular interaction network information.
 * http://chemoinfo.ipmc.cnrs.fr/MOLDB/index.html - e-Drug3D offers a facility to explore FDA approved drugs and active metabolites.
