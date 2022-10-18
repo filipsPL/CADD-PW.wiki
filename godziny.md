@@ -1,5 +1,24 @@
 :three:  :four:
 
+# 22/23
+
+1. intro
+2. ogólne + sekwencje bez blasta i alignmentu :three:  :four:
+3. blast, alignment; małe molekuły
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+
+
 # 21/22
 
 1. Zdalne intro :three:  :four:
