@@ -4,11 +4,11 @@
 
 1. intro
 2. ogólne + sekwencje bez blasta i alignmentu :three:  :four:
-3. blast, alignment; małe molekuły
-4.
-5.
-6.
-7.
+3. blast, alignment; małe molekuły :three:  :four:
+4. małe molekuły :three:  :four:
+5. małe molekuły 2 :three:  :four:
+6. Formaty struktur, parametry fiz-chem :three:
+7. przewidywanie parametrów fiz chem i symulacje
 8.
 9.
 10.
