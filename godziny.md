@@ -12,11 +12,11 @@
 8. sprawdzian fiz-chem
 9. KNIME
 10. KNIME
-11. KNIME
-12. KNIME - projekt
-13. x-ray, pymol
+11. KNIME - projekt
+12. x-ray, pymol
+13. pymol
 14. pymol
-15. pymol
+
 
 
 # 21/22
