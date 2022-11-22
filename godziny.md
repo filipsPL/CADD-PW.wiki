@@ -7,16 +7,16 @@
 3. blast, alignment; małe molekuły :three:  :four:
 4. małe molekuły :three:  :four:
 5. małe molekuły 2 :three:  :four:
-6. Formaty struktur, parametry fiz-chem :three:
+6. Formaty struktur, parametry fiz-chem :three: :four:
 7. przewidywanie parametrów fiz chem i symulacje
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
+8. sprawdzian fiz-chem
+9. KNIME
+10. KNIME
+11. KNIME
+12. KNIME - projekt
+13. x-ray, pymol
+14. pymol
+15. pymol
 
 
 # 21/22
