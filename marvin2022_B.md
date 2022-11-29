@@ -1,4 +1,4 @@
-GRUPA: 2022 A
+GRUPA: 2022 B
 =======
 
 # Wstęp
