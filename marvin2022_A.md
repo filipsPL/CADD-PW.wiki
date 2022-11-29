@@ -1,4 +1,4 @@
-GRUPA: 2021 A
+GRUPA: 2022 A
 =======
 
 # Wstęp
@@ -19,7 +19,7 @@ GRUPA: 2021 A
 
 ## Zadanie 1
 
-Dla cząsteczki, której SMILES są podane na liście obecności, proszę policzyć:
+Dla wskazanej cząsteczki proszę wyznaczyć:
 
 1. pKa wszystkich grup których to może dotyczyć (załączyć rysunek); dołączyć odpowiedni wykres udziału poszczególnych form w zależności od pH
 2. Czy związek ma szansę wchłaniać się w jamie ustnej, żołądku, jelitach? Odpowiedź krótko uzasadnić (1-2 zdania).
