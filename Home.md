@@ -19,7 +19,7 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem
-* :arrow_right: [Zaliczenie - grupa A](pymol-zaliczenie-2022A) :rocket: 
+* :arrow_right: [Zaliczenie - grupa A](marvin2022_A) :rocket: 
 
 # KNIME
 <!--
