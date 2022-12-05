@@ -8,8 +8,8 @@
 4. małe molekuły :three:  :four:
 5. małe molekuły 2 :three:  :four:
 6. Formaty struktur, parametry fiz-chem :three: :four:
-7. przewidywanie parametrów fiz chem i symulacje
-8. sprawdzian fiz-chem
+7. przewidywanie parametrów fiz chem i symulacje :three: :four:
+8. sprawdzian fiz-chem :three: :four:
 9. KNIME
 10. KNIME
 11. KNIME - projekt
