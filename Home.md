@@ -18,13 +18,11 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 # Struktury chemiczne i parametry fiz-chem :rocket:
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
-* [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem
-* :arrow_right: [Zaliczenie - grupa C](marvin2022_C) :rocket: 
+* [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem 
 
 # KNIME
-<!--
 * [Przeczyszczenie komputera](cleanup)
--->
+* [Wykład](https://filipspl.github.io/CADD-PW/knime.html#/)
 * [Uruchomienie KNIME](Instalacja)
   * [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Podstawy](Knime_podstawy)
