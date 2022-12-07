@@ -5,8 +5,8 @@
 ```bash
 cd knime_4.3.0/ && ./knime
 ```
-
-# Instalacja na zajęciach :star: 
+<!--
+# Instalacja na zajęciach
 
 * uruchamiamy terminal (Start - terminal) lub skrót klawiszowy `ctrl`+`alt`+`t`
 * ściągamy knime: `wget http://10.26.17.140/knime/knime.tar.xz`
@@ -21,6 +21,8 @@ cd knime_4.3.0/ && ./knime
 * :warning: jeśli knime **uruchomił się bez problemu** i wszystko działa, to:
   * zamykamy knime
   * w terminalu wpisujemy `rm knime.tar.xz`
+
+-->
 
 # Instalacja np w domu
 
