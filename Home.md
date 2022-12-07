@@ -21,7 +21,7 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem 
 
 # KNIME
-* [Przeczyszczenie komputera](cleanup)
+* [Czyszczenie komputera](cleanup)
 * [Wykład](https://filipspl.github.io/CADD-PW/knime.html#/)
 * [Uruchomienie KNIME](Instalacja)
   * [Instalacja na domowym komputerze](Instalacja-w-domu) 
