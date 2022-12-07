@@ -22,9 +22,9 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 
 # KNIME
 * [Czyszczenie komputera](cleanup)
-* [Wykład](https://filipspl.github.io/CADD-PW/knime.html#/)
 * [Uruchomienie KNIME](Instalacja)
   * [Instalacja na domowym komputerze](Instalacja-w-domu) 
+* [Wykład](https://filipspl.github.io/CADD-PW/knime.html#/)
 * [Podstawy](Knime_podstawy)
 <!--
 * [Projekt KNIME :: grupa A](projekt2_KNIME_2021A) :arrow_left: 
