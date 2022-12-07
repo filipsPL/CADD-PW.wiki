@@ -35,6 +35,7 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 # Bioinformatyka strukturalna
 
 ### Wstęp
+* [Wykład](https://filipspl.github.io/CADD-PW/krysztaly.html#/)
 * [Baza PDB](baza_PDB)
 * [Wybór struktury w PDB](Wybór_struktury_w_PDB)
 * [Pocket finding and druggability](pocket_finding)
