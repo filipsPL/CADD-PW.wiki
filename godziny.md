@@ -10,7 +10,7 @@
 6. Formaty struktur, parametry fiz-chem :three: :four:
 7. przewidywanie parametrów fiz chem i symulacje :three: :four:
 8. sprawdzian fiz-chem :three: :four:
-9. KNIME
+9. KNIME - teoria, fingerprinty :three: | teoria, pierwsze węzły i programy :four:
 10. KNIME
 11. KNIME - projekt
 12. x-ray, pymol
