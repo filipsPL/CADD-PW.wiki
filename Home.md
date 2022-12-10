@@ -18,7 +18,7 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
 # Struktury chemiczne i parametry fiz-chem :rocket:
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
-* [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem 
+* [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem  `CCCNC1=CC=CC=C1`
 
 # KNIME
 * [Czyszczenie komputera](cleanup)
