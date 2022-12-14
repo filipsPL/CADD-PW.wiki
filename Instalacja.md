@@ -24,6 +24,7 @@ cd knime_4.3.0/ && ./knime
 
 -->
 
+<!--
 # Instalacja np w domu
 
 - Dostępny na wszystkie platformy na stronie: https://www.knime.org/downloads/overview
@@ -36,3 +37,4 @@ _Opcjonalnie_:
 - Aby cieszyć się wszystkimi nodami, należy dodać dodatkowe repozytoria, jak na obrazku:
 
 ![KNIME repos](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/KNIME/repos.png)
+-->
