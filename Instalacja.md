@@ -5,6 +5,9 @@
 ```bash
 cd knime_4.3.0/ && ./knime
 ```
+Potem ew File -> switch workspace -> i wybrać swój workspace.
+
+
 <!--
 # Instalacja na zajęciach
 
