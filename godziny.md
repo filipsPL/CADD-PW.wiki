@@ -11,8 +11,8 @@
 7. przewidywanie parametrów fiz chem i symulacje :three: :four:
 8. sprawdzian fiz-chem :three: :four:
 9. KNIME - teoria, fingerprinty :three: | teoria, pierwsze węzły i programy :four:
-10. KNIME - cd :three: | cd :four: 
-11. KNIME - projekt
+10. KNIME - pierwszy program :three: | cd :four: 
+11. KNIME do końca :3: | resztka + początek projektu :4:
 12. x-ray, pymol
 13. pymol
 14. pymol
