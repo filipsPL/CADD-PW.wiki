@@ -17,6 +17,7 @@ Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych
 - proszę pamiętać o normalizacji struktur chemicznych
 - do przygotowanego workflow proszę dodać adnotację (`new workflow annotation`) ze swoim imieniem, nazwiskiem, nr indeksu.
 - Dla wartości pIC50 - im wyższa wartość, tym związek jest bardziej aktywny. Proszę pamiętać przy sortowaniu wyników, wyłanianiu związków najbardziej aktywnych itp.
+- jako logP proszę użyć zmiennej SlogP, jako masy molowej AMW lub ExactMW.
 
 # Odpowiedzi
 
