@@ -26,6 +26,7 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
   * [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Wykład](https://filipspl.github.io/CADD-PW/knime.html#/)
 * [Podstawy](Knime_podstawy)
+* [KNIME - projekt, grupa A (czwartek)](projekt2_KNIME_2022A) :christmas_tree: 
 <!--
 * [Projekt KNIME :: grupa A](projekt2_KNIME_2021A) :arrow_left: 
 * [Projekt KNIME :: grupa B](projekt2_KNIME_2021B) :arrow_left: 
