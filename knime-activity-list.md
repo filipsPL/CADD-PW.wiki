@@ -1,4 +1,6 @@
-Plik z danymi do pobrania. Aby zapisać, proszę kliknąć prawym przyciskiem myszy na link, wybrać "zapisz jako".
+Plik z danymi do pobrania. 
+
+:warning: Aby zapisać, proszę kliknąć prawym przyciskiem myszy na link, wybrać "zapisz element docelowy jako".
 
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-0.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-10.csv)
