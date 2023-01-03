@@ -2,6 +2,8 @@ Plik z danymi do pobrania.
 
 :warning: Aby zapisać, proszę kliknąć prawym przyciskiem myszy na link, wybrać "zapisz element docelowy jako".
 
+## Grupa A
+
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-0.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-10.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-11.csv)
@@ -19,6 +21,9 @@ Plik z danymi do pobrania.
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-22.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-23.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-24.csv)
+
+## Grupa B
+
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-25.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-26.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-27.csv)
@@ -45,6 +50,9 @@ Plik z danymi do pobrania.
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-46.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-47.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-48.csv)
+
+## Grupa C
+
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-49.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-4.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-5.csv)
