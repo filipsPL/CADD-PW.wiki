@@ -26,7 +26,7 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
   * [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Wykład](https://filipspl.github.io/CADD-PW/knime.html#/)
 * [Podstawy](Knime_podstawy)
-* [KNIME - projekt, grupa B](projekt2_KNIME_2022C) :fireworks: 
+* [KNIME - projekt, grupa C](projekt2_KNIME_2022C) :fireworks: 
 
 
 # Bioinformatyka strukturalna
