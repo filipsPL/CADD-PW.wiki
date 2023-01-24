@@ -32,6 +32,8 @@ Kod białka:
 Grupa sprawdzianu: 2023A/B/C/D/E/...
 ```
 
+- [x] Po wysłaniu pakietu proszę skasować wygenerowane pliki z komputera.
+
 # Skróty klawiszowe
 
 Zrzuty ekranu, okna lub obszaru:
