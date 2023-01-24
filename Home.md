@@ -28,8 +28,6 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
   * [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Wykład](https://filipspl.github.io/CADD-PW/knime.html#/)
 * [Podstawy](Knime_podstawy)
-* [KNIME - projekt, grupa C](projekt2_KNIME_2022C)
-
 
 # Bioinformatyka strukturalna
 
@@ -46,7 +44,7 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
-<!-- * :arrow_right: [Pymol - praca samodzielna](pymol-zaliczenie-2022D) :hot_pepper: -->
+<!-- * :arrow_right: [Pymol - praca samodzielna](pymol-zaliczenie-2023A) :hot_pepper: -->
 
 
 <!--
