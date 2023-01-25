@@ -64,10 +64,9 @@
 1. 2VTT
 1. 3KF7
 1. 3D83
-<!--
 
 
-# Grupa D
+# Grupa C
 
 1. 6HMB
 1. 4EYJ
@@ -573,5 +572,3 @@
 1. 4BGH
 1. 4JIK
 1. 6P5S
-
--->
