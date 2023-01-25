@@ -44,7 +44,7 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
-* :arrow_right: [Pymol - praca samodzielna](pymol-zaliczenie-2023A) :hot_pepper:
+* :arrow_right: [Pymol - praca samodzielna](pymol-zaliczenie-2023B) :hot_pepper: :b: 
 
 
 <!--
