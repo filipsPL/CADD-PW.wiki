@@ -1,6 +1,6 @@
 # Lista obecności
 
-<!-- [ankieta](https://forms.gle/AF8gKeDPb73iAKYf7) :arrow_left: -->
+[ankieta](https://forms.gle/AF8gKeDPb73iAKYf7) :arrow_left: :arrow_left: :arrow_left:
 
 Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/17Vf6d1_WGSr` oraz `D1cz1QR2UtGCObttarCr-gK7sHRhHq_8/edit?usp=sharing`
 
@@ -44,7 +44,7 @@ Proszę skleić poniższy link w jedno: `https://docs.google.com/spreadsheets/d/
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
-<!-- * :arrow_right: [Pymol - praca samodzielna](pymol-zaliczenie-2023A) :hot_pepper: -->
+* :arrow_right: [Pymol - praca samodzielna](pymol-zaliczenie-2023A) :hot_pepper:
 
 
 <!--
