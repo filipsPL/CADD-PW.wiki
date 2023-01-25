@@ -1,4 +1,4 @@
-# Zadanie - grupa A
+# Zadanie - grupa C
 
 Dla [wskazanej na liście struktury](pymol-kody-pdb) proszę:
 
