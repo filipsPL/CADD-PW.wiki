@@ -42,7 +42,8 @@
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
-* :arrow_right: [Pymol - praca samodzielna](pymol-zaliczenie-2023C) :hot_pepper: :c:
+
+<!-- * :arrow_right: [Pymol - praca samodzielna](pymol-zaliczenie-2023C) :hot_pepper: :c: -->
 
 
 <!--
