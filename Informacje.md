@@ -9,7 +9,7 @@ Adres email znajduje się na poniższym obrazku:
 
 ![okulary](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Anaglyph_glasses.png/220px-Anaglyph_glasses.png)
 
-## Punktacja
+## Punktacja i oceny (regulamin przedmiotu)
 
 W trakcie zajęć zdobyć będzie można 3 x 10 punktów ze sprawdzianów oraz 15 punktów za obecność (po jednym punkcie za obecność na jednych zajęciach).
 
