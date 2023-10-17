@@ -1,6 +1,6 @@
 - Rejestrujemy się na stronie: https://account.chemaxon.com/register podając adres mailowy z domeny PW
-- Potwierdzamy adres email, aktywujemy konto. Następnie
-- na stronie https://chemaxon.com/research-license  kliknąć **Apply**
+- Potwierdzamy adres email, aktywujemy konto.
+- Na stronie https://chemaxon.com/research-license  kliknąć **Apply**
 - I will use the license for: **Research**
 - Please select at least 3 contributions: dowolnie, proponuję: **Survey/user test, Citation in poster or article, Testimonial**
 - Dalsze pola zgodnie z prawdą (Student, "Warsaw University of Technology")
