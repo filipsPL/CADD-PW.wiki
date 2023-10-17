@@ -1,0 +1,3 @@
+- Rejestrujemy się na stronie: https://account.chemaxon.com/register podając adres mailowy z domeny PW
+- Potwierdzamy adres email, aktywujemy konto. Następnie
+- na stronie https://chemaxon.com/research-license 
