@@ -9,8 +9,7 @@
 
 Meta-bazy danych:
 
-* https://zinc15.docking.org/ (:mag_right: aspirin)
-  * Alternatywnie starsza wersja: http://zinc.docking.org/
+* https://zinc.docking.org/
 * https://pubchem.ncbi.nlm.nih.gov/
 * https://www.chemspider.com/
 * https://www.emolecules.com/
