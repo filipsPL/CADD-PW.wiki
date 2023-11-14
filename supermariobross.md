@@ -1,6 +1,6 @@
 # 1. Ankieta
 
-Proszę o wypełnienie krótkiej, anonimowej ankiety. Dziękuję.
+Proszę o wypełnienie [krótkiej, anonimowej ankiety](https://docs.google.com/forms/d/e/1FAIpQLSeXIP16wpPDpJ3GC85CMKsyKFkyObkcGBeZL_j5cw7wjhRi7g/viewform?usp=sf_link). Dziękuję.
 
 # 2. Aktualizacja pakietu Marvin
 
