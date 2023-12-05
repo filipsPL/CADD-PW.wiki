@@ -1,7 +1,22 @@
-GRUPA: 2023 A
-=======
+# :bulb: Ogłoszenie
+
+Zamiast ostatnich zajęć 24 stycznia proponuję wykład on-line w TYM tygodniu (czwartek lub piątek).
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+
+# Sprawdzian
+
+<br />
+<br />
 
 # :bulb: Proszę przeczytać dokładnie poniższe instrukcje.
+
+<br />
+<br />
 
 # Wstęp
 
