@@ -11,8 +11,8 @@ GRUPA: 2023 A
 4. Odpowiadamy na pytania.
 6. Odpowiedzi wysyłamy na mój adres (do znalezienia [tutaj](https://github.com/filipsPL/CADD-PW/wiki/Informacje#kontakt))
 
-- :warning: typowe wartości pH w różnych obszarach przewodu pokarmowego pokazane są na rysunku na dole tej strony; proszę przyjąć dolne wartości zakresów.
-- :warning: po wysłaniu arkusza odpowiedzi (i upewnieniu się, że mail wyszedł z załącznikiem) **należy skasować wszystkie pliki związane z kolokwium z komputera** (tj pulpitu, pobranych itp)
+- typowe wartości pH w różnych obszarach przewodu pokarmowego pokazane są na rysunku na dole tej strony; proszę przyjąć dolne wartości zakresów.
+- po wysłaniu arkusza odpowiedzi (i upewnieniu się, że mail wyszedł z załącznikiem) **należy skasować wszystkie pliki związane z kolokwium z komputera** (tj pulpitu, pobranych itp)
 - Wykonanie zrzutu ekranu: <kbd>Ctrl</kbd>+<kbd>PrtScr</kbd>
 
 Życzę powodzenia! :+1: 
@@ -30,7 +30,6 @@ Dla wskazanej cząsteczki proszę wyznaczyć:
    1. pokazać wykres zależności rozpuszczalności (w **mg/ml**!) od pH
    2. ile wynosi rozpuszczalność (**mg/ml**!) w pH śliny, żołądka, jelita?
 6. Wyznaczyć kilka niskoenergetycznych konformerów cząsteczki i zapisać w formacie sdf.
-
 
 
 ----
