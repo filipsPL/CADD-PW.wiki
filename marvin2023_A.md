@@ -11,7 +11,7 @@ GRUPA: 2023 A
 
 - :warning: typowe wartości pH w różnych obszarach przewodu pokarmowego pokazane są na rysunku na dole tej strony; proszę przyjąć dolne wartości zakresów.
 - :warning: po wysłaniu arkusza odpowiedzi (i upewnieniu się, że mail wyszedł z załącznikiem) **należy skasować wszystkie pliki związane z kolokwium z komputera** (tj pulpitu, pobranych itp)
-- :bulb: Wykonanie zrzutu ekranu: <kbd>Ctrl</kbd>+<kbd>PrtScr</kbd>
+- :information_source: Wykonanie zrzutu ekranu: <kbd>Ctrl</kbd>+<kbd>PrtScr</kbd>
 
 Życzę powodzenia! :+1: 
 
