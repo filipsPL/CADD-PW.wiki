@@ -1,6 +1,8 @@
 GRUPA: 2023 A
 =======
 
+# :bulb: Proszę przeczytać dokładnie poniższe instrukcje.
+
 # Wstęp
 
 1. [Pobieramy dokument](https://github.com/filipsPL/CADD-PW/raw/master/testy/CADD_1.odt) - template do odpowiedzi
@@ -11,13 +13,11 @@ GRUPA: 2023 A
 
 - :warning: typowe wartości pH w różnych obszarach przewodu pokarmowego pokazane są na rysunku na dole tej strony; proszę przyjąć dolne wartości zakresów.
 - :warning: po wysłaniu arkusza odpowiedzi (i upewnieniu się, że mail wyszedł z załącznikiem) **należy skasować wszystkie pliki związane z kolokwium z komputera** (tj pulpitu, pobranych itp)
-- :information_source: Wykonanie zrzutu ekranu: <kbd>Ctrl</kbd>+<kbd>PrtScr</kbd>
+- Wykonanie zrzutu ekranu: <kbd>Ctrl</kbd>+<kbd>PrtScr</kbd>
 
 Życzę powodzenia! :+1: 
 
 # Zadania
-
-## Zadanie 1
 
 Dla wskazanej cząsteczki proszę wyznaczyć:
 
@@ -26,14 +26,11 @@ Dla wskazanej cząsteczki proszę wyznaczyć:
 3. Dla wartości pH typowych dla śliny, żołądka, jelita proszę:
    1. Policzyć logD w tych pH; podać wartości oraz załączyć odpowiednie wizualizacje
 4. Policzyć PSA (polar surface area 2D)
-3. Policzyć rozpuszczalność w wodzie:
+5. Policzyć rozpuszczalność w wodzie:
    1. pokazać wykres zależności rozpuszczalności (w **mg/ml**!) od pH
    2. ile wynosi rozpuszczalność (**mg/ml**!) w pH śliny, żołądka, jelita?
+6. Wyznaczyć kilka niskoenergetycznych konformerów cząsteczki i zapisać w formacie sdf.
 
-
-## Zadanie 2
-
-* Wyznaczyć kilka niskoenergetycznych konformacji cząsteczki ("conformers"), zapisać je w pliku SDF (w jednym pliku) (nie trzeba nic wklejać do dokumentu tekstowego)
 
 
 ----
