@@ -16,10 +16,12 @@
   * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia)
 
 
-# Struktury chemiczne i parametry fiz-chem :rocket:
+# Struktury chemiczne i parametry fiz-chem
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem  `CCCNC1=CC=CC=C1`
+*  :rocket: :rocket: :rocket: [marvin - sprawdzian](marvin2023_A)
+
 
 # KNIME
 * [Czyszczenie komputera](cleanup)
