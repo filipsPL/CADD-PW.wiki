@@ -27,6 +27,7 @@
   * [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Wykład](https://filipspl.github.io/CADD-PW/knime.html#/)
 * [Podstawy](Knime_podstawy)
+* [Knime - projekt](projekt2_KNIME_2023A) :rocket: 
 
 # Bioinformatyka strukturalna
 
