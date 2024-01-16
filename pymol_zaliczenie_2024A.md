@@ -1,8 +1,6 @@
-# Zadanie - grupa A
-
 Dla [wskazanej na liście struktury](pymol-kody-pdb) proszę:
 
-- odnaleźć jej stronę w bazie PDB, zrobić screenshot
+- odnaleźć jej stronę w bazie PDB, zrobić i zapisać screenshot
 
 W programie pymol wczytać strukturę a następnie:
 
@@ -21,7 +19,7 @@ W programie pymol wczytać strukturę a następnie:
 # Pakiet do wysłania
 
 - [x] screenshot z bazy pdb
-- [x] trzy wygenerowane obrazki, z **numerem indeksu oraz kodem białka** w nazwie pliku (np `2030666_3XP2_1.png`)
+- [x] trzy wygenerowane obrazki w formacie png
 
 Treść maila powinna zawierać następujące informacje:
 
@@ -29,7 +27,6 @@ Treść maila powinna zawierać następujące informacje:
 Imię, nazwisko:
 Nr indeksu:
 Kod białka:
-Grupa sprawdzianu: 2023A/B/C/D/E/...
 ```
 - [x] Po wysłaniu pakietu proszę skasować wygenerowane pliki z komputera.
 
