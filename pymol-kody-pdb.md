@@ -1,23 +1,5 @@
 # Grupa A
 
-1. 3QTZ
-1. 6CZ4
-1. 6IBX
-1. 5TIU
-1. 6Y80
-1. 1KE6
-1. 4QP9
-1. 5W80
-1. 6SOV
-1. 5CEQ
-1. 3V51
-1. 1PYE
-1. 3N51
-1. 3RKB
-1. 2QHN
-1. 5EI6
-1. 6GUH
-1. 3R02
 1. 2C3J
 1. 2R3N
 1. 4X7L
@@ -39,6 +21,7 @@
 1. 1OIT
 1. 3EYH
 
+<!--
 # Grupa B
 
 1. 4NFN
@@ -64,7 +47,24 @@
 1. 2VTT
 1. 3KF7
 1. 3D83
-
+1. 3QTZ
+1. 6CZ4
+1. 6IBX
+1. 5TIU
+1. 6Y80
+1. 1KE6
+1. 4QP9
+1. 5W80
+1. 6SOV
+1. 5CEQ
+1. 3V51
+1. 1PYE
+1. 3N51
+1. 3RKB
+1. 2QHN
+1. 5EI6
+1. 6GUH
+1. 3R02
 
 # Grupa C
 
@@ -572,3 +572,5 @@
 1. 4BGH
 1. 4JIK
 1. 6P5S
+
+-->
