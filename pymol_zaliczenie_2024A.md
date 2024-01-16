@@ -1,3 +1,11 @@
+# 1. Ankieta
+
+Proszę o wypełnienie [krótkiej, anonimowej ankiety nt. zajęć](https://docs.google.com/forms/d/e/1FAIpQLSfbtIRKrxyeU_nMAKPDxQdLmvbO1FUC94GCVctPUASiIj76Qw/viewform?usp=sf_link).
+
+=========
+
+# 2. Zadania
+
 Dla [wskazanej na liście struktury](pymol-kody-pdb) proszę:
 
 - odnaleźć jej stronę w bazie PDB, zrobić i zapisać screenshot
