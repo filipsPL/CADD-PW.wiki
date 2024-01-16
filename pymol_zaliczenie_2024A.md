@@ -2,7 +2,6 @@
 
 Proszę o wypełnienie [krótkiej, anonimowej ankiety nt. zajęć](https://docs.google.com/forms/d/e/1FAIpQLSfbtIRKrxyeU_nMAKPDxQdLmvbO1FUC94GCVctPUASiIj76Qw/viewform?usp=sf_link).
 
-=========
 
 # 2. Zadania
 
