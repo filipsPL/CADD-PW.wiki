@@ -27,7 +27,7 @@
   * [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Wykład](https://filipspl.github.io/CADD-PW/knime.html#/)
 * [Podstawy](Knime_podstawy)
-* [Knime - projekt](projekt2_KNIME_2023A) :rocket: 
+* [Knime - projekt](projekt2_KNIME_2023A)
 
 # Bioinformatyka strukturalna
 
@@ -44,6 +44,7 @@
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
+* [Pymol - zaliczenie](pymol_zaliczenie_2024A) :rocket: 
 
 <!-- * :arrow_right: [Pymol - praca samodzielna](pymol-zaliczenie-2023C) :hot_pepper: :c: -->
 
