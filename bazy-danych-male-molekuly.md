@@ -27,6 +27,7 @@ Meta-bazy danych:
 * https://drugcentral.org/
 * Badania Kliniczne:
   * Na świecie: https://clinicaltrials.gov/
+  * W Europie: https://www.clinicaltrialsregister.eu/ctr-search/search
   * W Polsce: https://www.badaniaklinicznewpolsce.pl/baza-badan-klinicznych/#/
 
 ## Bioizostery
