@@ -32,5 +32,5 @@
 
 ## Alignment
 * Dopasowanie sekwencji, uliniowienie sekwencji: [wikipedia](https://pl.wikipedia.org/wiki/Dopasowanie_sekwencji)
-* https://www.ebi.ac.uk/Tools/psa/emboss_needle/ - Dwie sekwencje (Pairwise)
-* http://www.ebi.ac.uk/Tools/msa/clustalo/ - Multiple Sequence Alignment
+* https://www.ebi.ac.uk/jdispatcher/psa/emboss_needle - Dwie sekwencje (Pairwise)
+* https://www.ebi.ac.uk/jdispatcher/msa/clustalo - Multiple Sequence Alignment
