@@ -12,7 +12,7 @@ Meta-bazy danych:
 * https://zinc.docking.org/
 * https://pubchem.ncbi.nlm.nih.gov/
 * https://www.chemspider.com/
-* https://www.emolecules.com/
+* https://search.emolecules.com/
 
 ## Aktywność małych cząsteczek
 
