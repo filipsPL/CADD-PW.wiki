@@ -1,21 +1,21 @@
 :three:  :four:
 
-# 23/24
+# 24/25
 
-1. intro
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
-8. 
-9. 
-10. 
-11. 
-12. 
-13. 
-14. 
+1. xxx
+2. intro :ok: 
+3. bazy danych - sekwencje :ok: 
+4. 23.10. bazy danych - ligandy :ok: 
+5. 30.10. bazy danych - badania kliczne, izostery | formaty, parametry fiz chem
+6. 6.11 przewidywanie parametrów fiz chem i symulacje
+7. 13.11 sprawdzian fiz-chem
+8. 20.11 xxx
+9. 27.11 KNIME
+10. KNIME
+11. KNIME
+12. x-ray, pymol
+13. x-ray, pymol
+14. x-ray, pymol
 15.
 
 
