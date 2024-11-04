@@ -12,7 +12,7 @@ Lista obecności: `https://docs.google.com/spreadsheets/d/13ElIuMXB0HqimFshKtKkJ
    * [Bazy danych - ćwiczenia](Bazy_danych_ćwiczenia)
 * [Małe molekuły](bazy-danych-male-molekuly)
   * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia)
-
+* [Duże modele językowe](llms) :new: 
 
 # Struktury chemiczne i parametry fiz-chem
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
