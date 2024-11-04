@@ -4,11 +4,15 @@
 
 Generalnego zastosowania:
 
-* ChatGPT: https://chat.openai.com/
-* Perplexity: https://www.perplexity.ai/
+* ChatGPT: https://chat.openai.com/ :star::star::star:
+* Perplexity: https://www.perplexity.ai/ :star::star::star:
 
 Literatura i badania naukowe:
 
-* Elict: https://elicit.com/
-* consensus.app: https://consensus.app/
+* Elict: https://elicit.com/  :star::star::star:
+* consensus.app: https://consensus.app/ :star::star:
 
+Inne:
+* https://you.com/ 
+* https://scite.ai/
+* https://gemini.google.com/
