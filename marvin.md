@@ -3,6 +3,7 @@
 
 Program na odpowiednią platformę można pobrać z https://chemaxon.com/products/marvin/download
 
+<!--
 ## Instalacja na zajęciach
 
 * pobieramy program [stąd](https://drive.google.com/file/d/1iiX16WLaVH00WkdwVWGY4gKv6Ty0kH4W/view?usp=sharing)
@@ -15,6 +16,8 @@ Program na odpowiednią platformę można pobrać z https://chemaxon.com/product
 Find a program "LicenseManager", click on the "License server configuration" menu item (on the left), and paste your license key. Hit "Apply", and you're done!
 
 Klucz licencyjny przesłany mailem (przez USOS). Proszę nie udostępniać :warning: 
+
+-->
 
 # Pomoc
 
