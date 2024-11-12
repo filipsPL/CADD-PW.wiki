@@ -7,10 +7,10 @@
 3. bazy danych - sekwencje :ok: 
 4. 23.10. bazy danych - ligandy :ok: 
 5. 30.10. bazy danych - badania kliczne, izostery | formaty, parametry fiz chem
-6. 6.11 przewidywanie parametrów fiz chem i symulacje
-7. 13.11 sprawdzian fiz-chem
+6. 6.11 przewidywanie parametrów fiz chem 1
+7. 13.11 przewidywanie parametrów fiz chem 2, symulacje
 8. 20.11 xxx
-9. 27.11 KNIME
+9. 27.11  sprawdzian fiz-chem
 10. KNIME
 11. KNIME
 12. x-ray, pymol
