@@ -26,7 +26,7 @@ Dla wskazanej cząsteczki proszę wyznaczyć:
 
 ## Zadanie 2
 
-Dla wskazanej cząsteczki stwierdzono, iż pewne efekty niepożądane związane są z terminalną grupą heterocykliczną. Na podstawie bazy bioizosterów proszę zaproponować zamianę tej grupy na inną, która nie spowoduje zwiększenia masy molowej ani logP.
+Dla wskazanej cząsteczki stwierdzono, iż pewne efekty niepożądane związane są z terminalną grupą aromatyczną. Na podstawie bazy bioizosterów proszę zaproponować zamianę tej grupy na inną, która nie spowoduje zwiększenia masy molowej ani logP.
 - Proszę załączyć zrzut ekranu odpowiedniego wpisu w bazie danych
 - Przewidywania potwierdzić obliczeniami w programie Marvin - proszę podać MW i logP oryginalnego i zmodyfikowanego związku.
 
