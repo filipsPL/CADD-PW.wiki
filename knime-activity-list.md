@@ -4,7 +4,6 @@ Plik z danymi do pobrania.
 
 ## Grupa A
 
-1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-0.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-25.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-26.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-12.csv)
@@ -18,6 +17,7 @@ Plik z danymi do pobrania.
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-1.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-20.csv)
 1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-21.csv)
+1. [plik csv do pobrania](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/activity-datasets/activity-dataset-0.csv)
 
 ## Grupa B
 
