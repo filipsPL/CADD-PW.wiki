@@ -1,5 +1,3 @@
-Lista obecności: `https://docs.google.com/spreadsheets/d/13ElIuMXB0HqimFshKtKkJ_` oraz `K9fj9djH9Xhj6e_qb3_5Y/edit?usp=sharing`
-
 # Wstęp
 * [Informacje, kontakt](Informacje) <!--  * [Przygotowanie komputera](przygotowanie_komputera) -->
 * [Słowniczek](Słowniczek)
