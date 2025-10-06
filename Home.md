@@ -16,7 +16,7 @@
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem  `CCCNC1=CC=CC=C1`
-* :new: :arrow_right: :zap: [Sprawdzian Marvin Fiz-Chem](marvin2024_A)
+<!-- * :new: :arrow_right: :zap: [Sprawdzian Marvin Fiz-Chem](marvin2024_A) -->
 
 # KNIME
 * [Czyszczenie komputera](cleanup)
@@ -24,7 +24,7 @@
   * [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Wykład](https://filipspl.github.io/CADD-PW/knime.html#/)
 * [Podstawy](Knime_podstawy)
-* [Knime - projekt](projekt2_KNIME_2023A)
+<!--* [Knime - projekt](projekt2_KNIME_2023A) -->
 
 # Bioinformatyka strukturalna
 
