@@ -12,13 +12,13 @@
   * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia)
 * [Duże modele językowe](llms) :new: 
 
-# Struktury chemiczne i parametry fiz-chem
+# ➁ Struktury chemiczne i parametry fiz-chem
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem  `CCCNC1=CC=CC=C1`
 <!-- * :new: :arrow_right: :zap: [Sprawdzian Marvin Fiz-Chem](marvin2024_A) -->
 
-# KNIME
+# ➂ KNIME
 * [Czyszczenie komputera](cleanup)
 * [Uruchomienie KNIME](Instalacja)
   * [Instalacja na domowym komputerze](Instalacja-w-domu) 
@@ -26,7 +26,7 @@
 * [Podstawy](Knime_podstawy)
 <!--* [Knime - projekt](projekt2_KNIME_2023A) -->
 
-# Bioinformatyka strukturalna
+# ➃ Bioinformatyka strukturalna
 
 ### Wstęp
 * [Wykład](https://filipspl.github.io/CADD-PW/krysztaly.html#/)
