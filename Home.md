@@ -1,4 +1,4 @@
-# Wstęp
+# 🄋 Wstęp
 * [Informacje, kontakt](Informacje) <!--  * [Przygotowanie komputera](przygotowanie_komputera) -->
 * [Słowniczek](Słowniczek)
 * [Patenty - przykłady](Patenty-przyklady)
@@ -49,7 +49,7 @@
 * [Wykład końcowy](https://filipspl.github.io/CADD-PW/koniec.html)
 -->
 
-# Materiały dodatkowe
+# Ⓐ Materiały dodatkowe
 
 * [dokowanie](dokowanie)
 * [ADMET](admet)
