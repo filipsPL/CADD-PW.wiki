@@ -4,7 +4,7 @@
 * [Patenty - przykłady](Patenty-przyklady)
 * [Licencja na program Marvin](chemaxon-licencja)
 
-# Bazy danych
+# ➀ Bazy danych
 
 * [Bazy danych](Bazy-danych)
    * [Bazy danych - ćwiczenia](Bazy_danych_ćwiczenia)
