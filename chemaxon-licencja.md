@@ -4,4 +4,4 @@
 - I will use the license for: **Research**
 - Please select at least 3 contributions: dowolnie, proponuję: **Survey/user test, Citation in poster or article, Testimonial**
 - Dalsze pola zgodnie z prawdą (Student, "Warsaw University of Technology")
-- Purpose: dowolnie, proponuję coś w stylu "Prediction of properties of small molecule ligands."
+- Purpose: dowolnie, proponuję coś takiego: "As part of my master’s thesis, I design and synthesize novel small-molecule ligands. To prioritize these compounds, I aim to calculate their key physicochemical properties."
