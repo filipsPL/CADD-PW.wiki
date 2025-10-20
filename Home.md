@@ -1,3 +1,7 @@
+:eye: lista obecności: należy skleić obie części linka w jeden:
+`https://docs.google.com/spreadsheets/d/1on4IiLLeSiLQEAy` oraz `amjD3vxORxpTbinfjOFLkYnffueY/edit?usp=sharing`
+
+
 # 🄋 Wstęp
 * [Informacje, kontakt](Informacje) <!--  * [Przygotowanie komputera](przygotowanie_komputera) -->
 * [Słowniczek](Słowniczek)
