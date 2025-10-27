@@ -2,7 +2,7 @@
 
 :bulb: Proszę przeczytać dokładnie poniższe instrukcje.
 
-1. [Pobieramy dokument](https://github.com/filipsPL/CADD-PW/raw/master/testy/CADD_1_2024.odt) - template do odpowiedzi
+1. [Pobieramy dokument](https://github.com/filipsPL/CADD-PW/raw/master/testy/CADD_1_2025.odt) - template do odpowiedzi
 2. [Sprawdzamy strukturę](smiles2004), która została nam przydzielona (w formacie SMILES)
 3. Wypełniamy tabelę w nagłówku dokumentu odpowiedzi
 4. Odpowiadamy na pytania.
