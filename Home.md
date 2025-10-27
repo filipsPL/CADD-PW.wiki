@@ -20,6 +20,7 @@
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem  `CCCNC1=CC=CC=C1`
+* [Zależność a wynikanie](Zależność_a_wynikanie) :bulb: 
 <!-- * :new: :arrow_right: :zap: [Sprawdzian Marvin Fiz-Chem](marvin2024_A) -->
 
 # ➂ KNIME
