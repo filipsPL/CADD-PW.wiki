@@ -1,20 +1,20 @@
 # Large Language Model (LLM)
 
-(Ostatnia aktualizacja: 2024.11)
+(Ostatnia aktualizacja: 2025.11)
 
 ### Generalnego zastosowania:
 
-* ChatGPT: https://chat.openai.com/ :star::star::star:
-* Perplexity: https://www.perplexity.ai/ :star::star::star:
+* ChatGPT: https://chat.openai.com/
+* Claude: https://claude.ai/
+* Perplexity: https://www.perplexity.ai/
+* https://gemini.google.com/
 
 ### Literatura i badania naukowe:
 
-* Elict: https://elicit.com/  :star::star::star:
-* consensus.app: https://consensus.app/ :star::star:
+* Elict: https://elicit.com/
+* consensus.app: https://consensus.app/
 
 ### Inne:
 
-* https://claude.ai/ :star::star::star:
 * https://you.com/ 
 * https://scite.ai/
-* https://gemini.google.com/
