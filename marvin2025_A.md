@@ -7,6 +7,7 @@
 3. Wypełniamy tabelę w nagłówku dokumentu odpowiedzi
 4. Odpowiadamy na pytania.
 6. Odpowiedzi wysyłamy na mój adres (do znalezienia [tutaj](https://github.com/filipsPL/CADD-PW/wiki/Informacje#kontakt))
+7. Po wysłaniu odpowiedzi kasujemy z komputera wygenerowane pliki i dokumenty
 
 Uwagi:
 
