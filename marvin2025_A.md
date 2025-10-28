@@ -8,12 +8,7 @@
 4. Odpowiadamy na pytania.
 6. Odpowiedzi wysyłamy na mój adres (do znalezienia [tutaj](https://github.com/filipsPL/CADD-PW/wiki/Informacje#kontakt))
 7. Po wysłaniu odpowiedzi kasujemy z komputera wygenerowane pliki i dokumenty
-
-Uwagi:
-
-- typowe wartości pH w różnych obszarach przewodu pokarmowego pokazane są na rysunku na dole tej strony; proszę przyjąć dolne wartości zakresów.
-- po wysłaniu arkusza odpowiedzi (i upewnieniu się, że mail wyszedł z załącznikiem) **należy skasować wszystkie pliki związane z kolokwium z komputera** (tj pulpitu, pobranych itp)
-- Wykonanie zrzutu ekranu: <kbd>Ctrl</kbd>+<kbd>PrtScr</kbd>
+8. Tip: Wykonanie zrzutu ekranu: <kbd>Ctrl</kbd>+<kbd>PrtScr</kbd>
 
 Życzę powodzenia! :+1: 
 
@@ -32,8 +27,6 @@ Dla wskazanej cząsteczki stwierdzono, iż pewne efekty niepożądane związane 
 - Proszę załączyć zrzut ekranu odpowiedniego wpisu w bazie danych
 - Przewidywania potwierdzić obliczeniami w programie Marvin - proszę podać MW i logP oryginalnego i zmodyfikowanego związku.
 
-----
+<img width="900" height="952" alt="obraz" src="https://github.com/user-attachments/assets/c1a3e535-8627-4925-acc4-819e66b40d07" />
 
-![pH](https://raw.githubusercontent.com/filipsPL/CADD-PW/master/marvin/digestive.gif)
-
-(Za: Review of in vitro digestion models for rapid screening of emulsion-based systems, David Julian McClements and Yan Lia, Food Funct., 2010,1, 32-59)
+(wygenerowano Google Gemini Nano Banana 2.5)
