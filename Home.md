@@ -1,6 +1,7 @@
 :eye: lista obecności: należy skleić obie części linka w jeden:
 `https://docs.google.com/spreadsheets/d/1on4IiLLeSiLQEAy` oraz `amjD3vxORxpTbinfjOFLkYnffueY/edit?usp=sharing`
 
+:zap: :bulb: [ankieta](https://docs.google.com/forms/d/e/1FAIpQLSctWK_RPzLZNM3znNeGs27wsZK7O4jOwx2rmRjoznuFZS0oBQ/viewform?usp=publish-editor) :zap: :zap: 
 
 # 🄋 Wstęp
 * [Informacje, kontakt](Informacje) <!--  * [Przygotowanie komputera](przygotowanie_komputera) -->
@@ -21,7 +22,7 @@
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem  `CCCNC1=CC=CC=C1`
 * [Zależność a wynikanie](Zależność_a_wynikanie) :bulb: 
-* :new: :arrow_right: :zap: [Sprawdzian Marvin Fiz-Chem](marvin2025_A)
+<!-- * :new: :arrow_right: :zap: [Sprawdzian Marvin Fiz-Chem](marvin2025_A) -->
 
 # ➂ KNIME
 * [Czyszczenie komputera](cleanup)
