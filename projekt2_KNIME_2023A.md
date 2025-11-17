@@ -1,4 +1,4 @@
-# PROJEKT
+# PROJEKT, grupa 🅐
 
 Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych inhibitorów białek. Dla [pobranych danych](knime-activity-list) za pomocą platformy KNIME dokonać odpowiednich analiz które mają pomóc odpowiedzieć na postawione niżej pytania.
 
