@@ -16,7 +16,7 @@ Celem projektu jest analiza danych dotyczących aktywności małocząsteczkowych
 - odpowiedzi proszę umieścić w [pobranym dokumencie](https://github.com/filipsPL/CADD-PW/raw/master/testy/CADD_2-knime.odt)
 - proszę pamiętać o normalizacji struktur chemicznych
 - do przygotowanego workflow proszę dodać adnotację (`new workflow annotation`) ze swoim imieniem, nazwiskiem, nr indeksu.
-- Dla wartości pIC50 - im wyższa wartość, tym związek jest bardziej aktywny. Proszę pamiętać przy sortowaniu wyników, wyłanianiu związków najbardziej aktywnych itp.
+- Dla wartości **pIC50 - im wyższa wartość, tym związek jest bardziej aktywny**. Proszę pamiętać przy sortowaniu wyników, wyłanianiu związków najbardziej aktywnych itp.
 - jako logP proszę użyć zmiennej SlogP, jako masy molowej AMW lub ExactMW.
 - zrzut kawałka ekranu: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>PrtScr</kbd>
 
