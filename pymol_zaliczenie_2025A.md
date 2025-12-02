@@ -1,10 +1,3 @@
-# 1. Ankieta
-
-Proszę o wypełnienie [krótkiej, anonimowej ankiety nt. zajęć](https://docs.google.com/forms/d/e/1FAIpQLSfbtIRKrxyeU_nMAKPDxQdLmvbO1FUC94GCVctPUASiIj76Qw/viewform?usp=sf_link).
-
-
-# 2. Zadania
-
 Dla [wskazanej na liście struktury](pymol-kody-pdb) proszę:
 
 - odnaleźć jej stronę w bazie PDB, zrobić i zapisać screenshot
@@ -28,13 +21,8 @@ W programie pymol wczytać strukturę a następnie:
 - [x] screenshot z bazy pdb
 - [x] trzy wygenerowane obrazki w formacie png
 
-Treść maila powinna zawierać następujące informacje:
+# Po wysłaniu
 
-```
-Imię, nazwisko:
-Nr indeksu:
-Kod białka:
-```
 - [x] Po wysłaniu pakietu proszę skasować wygenerowane pliki z komputera.
 
 # Skróty klawiszowe
