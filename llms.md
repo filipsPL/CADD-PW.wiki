@@ -7,7 +7,7 @@
 * ChatGPT: https://chat.openai.com/
 * Claude: https://claude.ai/
 * Perplexity: https://www.perplexity.ai/
-* https://gemini.google.com/
+* Gemini: https://gemini.google.com/
 
 ### Literatura i badania naukowe:
 
