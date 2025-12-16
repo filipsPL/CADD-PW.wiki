@@ -20,7 +20,7 @@
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem  `CCCNC1=CC=CC=C1`
 * [Zależność a wynikanie](Zależność_a_wynikanie) :bulb: 
-<!-- * :new: :arrow_right: :zap: [Sprawdzian Marvin Fiz-Chem](marvin2025_A) -->
+* :new: :arrow_right: :zap: [Kolokwium Marvin Fiz-Chem](marvin2025_B)
 
 # ➂ KNIME
 * [Czyszczenie komputera](cleanup)
@@ -28,7 +28,7 @@
   * [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Wykład](https://filipspl.github.io/CADD-PW/knime.html#/)
 * [Podstawy](Knime_podstawy)
-<!-- * [Knime - projekt](projekt2_KNIME_2025A) :zap: :bulb: :cactus: :eye_speech_bubble: -->
+<!-- * [Knime - projekt](projekt2_KNIME_2025B) :zap: :bulb: :cactus: :eye_speech_bubble: -->
 
 
 
