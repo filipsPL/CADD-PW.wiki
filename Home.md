@@ -47,8 +47,8 @@
  * [co robimy podczas zajęć](pymol-scenariusz)
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
-<!-- * [Ankieta](https://forms.gle/n6AXEsAuv4VNjmt6A) :spiral_notepad: 
-* [Pymol - zaliczenie](pymol_zaliczenie_2025A) :rocket: -->
+* [Ankieta](https://forms.gle/n6AXEsAuv4VNjmt6A) :spiral_notepad: 
+* [Pymol - zaliczenie](pymol_zaliczenie_2025B) :rocket:
 
 
 <!--
