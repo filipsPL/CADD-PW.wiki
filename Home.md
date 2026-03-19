@@ -1,6 +1,3 @@
-:eye: lista obecności: należy skleić obie części linka w jeden:
-`https://docs.google.com/spreadsheets/d/1on4IiLLeSiLQEAy` oraz `amjD3vxORxpTbinfjOFLkYnffueY/edit?usp=sharing`
-
 # 🄋 Wstęp
 * [Informacje, kontakt](Informacje) <!--  * [Przygotowanie komputera](przygotowanie_komputera) -->
 * [Słowniczek](Słowniczek)
@@ -28,7 +25,7 @@
   * [Instalacja na domowym komputerze](Instalacja-w-domu) 
 * [Wykład](https://filipspl.github.io/CADD-PW/knime.html#/)
 * [Podstawy](Knime_podstawy)
-* [Knime - projekt](projekt2_KNIME_2025B) :zap: :bulb: :cactus: :eye_speech_bubble:
+<!-- * [Knime - projekt](projekt2_KNIME_2025B) :zap: :bulb: :cactus: :eye_speech_bubble: -->
 
 
 
@@ -48,7 +45,7 @@
 * [Pymol zaawansowany](PyMOL-advanced)
 * [Pymol zaawansowany: filmy](PyMOL-advanced-movies)
 * [Ankieta](https://forms.gle/n6AXEsAuv4VNjmt6A) :spiral_notepad: 
-* [Pymol - zaliczenie](pymol_zaliczenie_2025B) :rocket:
+<!-- * [Pymol - zaliczenie](pymol_zaliczenie_2025B) :rocket: -->
 
 
 <!--
