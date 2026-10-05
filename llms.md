@@ -18,3 +18,8 @@
 
 * https://you.com/ 
 * https://scite.ai/
+
+## Różne
+
+<img width="1000" height="787" alt="obraz" src="https://github.com/user-attachments/assets/9e22d992-b137-4fe0-9fd9-2261e5e03e64" />
+
