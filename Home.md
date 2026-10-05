@@ -10,7 +10,7 @@
    * [Bazy danych - ćwiczenia](Bazy_danych_ćwiczenia)
 * [Małe molekuły](bazy-danych-male-molekuly)
   * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia)
-* [Duże modele językowe](llms) :new: 
+* [Duże modele językowe](llms)
 
 # ➁ Struktury chemiczne i parametry fiz-chem
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
