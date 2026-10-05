@@ -7,7 +7,7 @@ Adres email znajduje się na poniższym obrazku:
 
 ## Będziemy potrzebować
 
-![okulary](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Anaglyph_glasses.png/220px-Anaglyph_glasses.png)
+<img width="644" height="410" alt="obraz" src="https://github.com/user-attachments/assets/1ed639f4-96b7-48a9-881a-5405b9812be7" />
 
 ## Punktacja i oceny (regulamin przedmiotu)
 
