@@ -2,6 +2,7 @@
 * [Informacje, kontakt](Informacje) <!--  * [Przygotowanie komputera](przygotowanie_komputera) -->
 * [Słowniczek](Słowniczek)
 * [Patenty - przykłady](Patenty-przyklady)
+* [Duże modele językowe](llms)
 <!-- * [Licencja na program Marvin](chemaxon-licencja) -->
 
 # ➀ Bazy danych
@@ -10,7 +11,6 @@
    * [Bazy danych - ćwiczenia](Bazy_danych_ćwiczenia)
 * [Małe molekuły](bazy-danych-male-molekuly)
   * [Małe molekuły - ćwiczenia](male-molekuly-cwiczenia)
-* [Duże modele językowe](llms)
 
 # ➁ Struktury chemiczne i parametry fiz-chem
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
