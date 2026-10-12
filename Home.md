@@ -2,7 +2,7 @@
 * [Informacje, kontakt](Informacje) <!--  * [Przygotowanie komputera](przygotowanie_komputera) -->
 * [Słowniczek](Słowniczek)
 * [Patenty - przykłady](Patenty-przyklady)
-* [Licencja na program Marvin](chemaxon-licencja)
+<!-- * [Licencja na program Marvin](chemaxon-licencja) -->
 
 # ➀ Bazy danych
 
