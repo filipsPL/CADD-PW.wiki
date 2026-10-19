@@ -48,10 +48,9 @@
 <!-- * [Pymol - zaliczenie](pymol_zaliczenie_2025B) :rocket: -->
 
 
-<!--
+
 ## Koniec
 * [Wykład końcowy](https://filipspl.github.io/CADD-PW/koniec.html)
--->
 
 # Ⓐ Materiały dodatkowe
 
