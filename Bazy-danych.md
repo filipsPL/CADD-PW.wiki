@@ -19,7 +19,6 @@
 * [Wstęp](sekwencje-wstęp)
 
 * https://www.uniprot.org/ high-quality and freely accessible resource of protein sequence and functional information.
-* https://www.ebi.ac.uk/interpro/ - provides functional analysis of proteins by classifying them into families and predicting domains and important sites
 
 ## Szukanie podobnych sekwencji
 
@@ -28,7 +27,6 @@
  * Smart BLAST: [Serwer NCBI](https://blast.ncbi.nlm.nih.gov/smartblast/?LINK_LOC=BlastHomeLink)
  * NCBI BLAST [Serwer EBI](http://www.ebi.ac.uk/Tools/sss/ncbiblast/) - to find regions of sequence similarity, which will yield functional and evolutionary clues about the structure and function of your novel sequence. 
 * [HHPRED](https://toolkit.tuebingen.mpg.de/#/tools/hhpred) - Homology detection & structure prediction by HMM-HMM comparison :warning: WOLNE
-
 
 :question: co to jest za białko, do czego jest podobne?
 
@@ -49,6 +47,7 @@ ANLINNCMDYEPDFRPSFRAIIRDLNSLFTPDYELLTENDMLPNMRIGALGFSGAFEDRD
 ATQFEERHLKFLQQLGKGNFGSVEMCRYDPLQDNTGEVVAVKKLQHSTEEHLRDFEREIE
 ```
 
+* https://www.ebi.ac.uk/interpro/ - provides functional analysis of proteins by classifying them into families and predicting domains and important sites
 
 ## Alignment
 * Dopasowanie sekwencji, uliniowienie sekwencji: [wikipedia](https://pl.wikipedia.org/wiki/Dopasowanie_sekwencji)
