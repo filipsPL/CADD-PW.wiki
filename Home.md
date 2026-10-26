@@ -1,3 +1,8 @@
+# Lista obecności
+
+* Proszę wpisać się na papierową listę obecności oraz pod tym linkiem (proszę skleić ten link z dwóch części): `https://docs.google.com/spreadsheets/d/1CQrK1y5Sp5r7bCedoS` oraz `PoDdN1dljxIpn4Wa9-R8UIiHU/edit?usp=sharing`.
+* 10 listopada brak zajęć
+
 # 🄋 Wstęp
 * [Informacje, kontakt](Informacje) <!--  * [Przygotowanie komputera](przygotowanie_komputera) -->
 * [Słowniczek](Słowniczek)
