@@ -20,9 +20,11 @@
 # ➁ Struktury chemiczne i parametry fiz-chem
 * [Wstęp](struktury-wstep) - formaty struktur chemicznych 
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
-<!-- * [MarvinSkech](marvin) - instalacja, rysowanie struktur i przewidywanie parametrów fiz-chem  `CCCNC1=CC=CC=C1` -->
 * [Zależność a wynikanie](Zależność_a_wynikanie) :bulb: 
-<!-- * :new: :arrow_right: :zap: [Kolokwium Marvin Fiz-Chem](marvin2025_B) -->
+
+### Kolokwium 1
+
+Pytania znajdują się [tutaj](https://github.com/filipsPL/CADD-PW/tree/master/testy/2026-27/1-fizchem/out) - proszę znaleźć właściwy zestaw po numerze indeksu.
 
 # ➂ KNIME
 * [Czyszczenie komputera](cleanup)
