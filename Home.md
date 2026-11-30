@@ -21,9 +21,12 @@
 * [Wykład: parametry fizyko-chemiczne](https://filipspl.github.io/CADD-PW/fiz-chem.html#/)
 * [Zależność a wynikanie](Zależność_a_wynikanie) :bulb: 
 
+<!--
 ### Kolokwium 1
 
 Pytania znajdują się [tutaj](https://github.com/filipsPL/CADD-PW/tree/master/testy/2026-27/1-fizchem/out) - proszę znaleźć właściwy zestaw po numerze indeksu.
+-->
+
 
 # ➂ KNIME
 * [Czyszczenie komputera](cleanup)
@@ -34,6 +37,9 @@ Pytania znajdują się [tutaj](https://github.com/filipsPL/CADD-PW/tree/master/t
 <!-- * [Knime - projekt](projekt2_KNIME_2025B) :zap: :bulb: :cactus: :eye_speech_bubble: -->
 
 
+### Kolokwium 2
+
+Pytania znajdują się [tutaj](https://github.com/filipsPL/CADD-PW/tree/master/testy/2026-27/2-KNIME/out) - proszę znaleźć właściwy zestaw po numerze indeksu.
 
 # ➃ Bioinformatyka strukturalna
 
