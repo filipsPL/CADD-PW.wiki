@@ -36,10 +36,12 @@ Pytania znajdują się [tutaj](https://github.com/filipsPL/CADD-PW/tree/master/t
 * [Podstawy](Knime_podstawy)
 <!-- * [Knime - projekt](projekt2_KNIME_2025B) :zap: :bulb: :cactus: :eye_speech_bubble: -->
 
-
+<!--
 ### Kolokwium 2
 
 Pytania znajdują się [tutaj](https://github.com/filipsPL/CADD-PW/tree/master/testy/2026-27/2-KNIME/out) - proszę znaleźć właściwy zestaw po numerze indeksu.
+-->
+
 
 # ➃ Bioinformatyka strukturalna
 
@@ -59,7 +61,9 @@ Pytania znajdują się [tutaj](https://github.com/filipsPL/CADD-PW/tree/master/t
 <!-- * [Ankieta](https://forms.gle/n6AXEsAuv4VNjmt6A) :spiral_notepad:  -->
 <!-- * [Pymol - zaliczenie](pymol_zaliczenie_2025B) :rocket: -->
 
+### Kolokwium
 
+1. Proszę [wypełnić ankietę](https://docs.google.com/forms/d/e/1FAIpQLSfGnkzx68qbyCn8-qXs7Bs2VwlxcRwSUScz2F6qmZVhS_yapA/viewform?usp=publish-editor)
 
 ## Koniec
 * [Wykład końcowy](https://filipspl.github.io/CADD-PW/koniec.html)
