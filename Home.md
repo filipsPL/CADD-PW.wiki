@@ -64,6 +64,7 @@ Pytania znajdują się [tutaj](https://github.com/filipsPL/CADD-PW/tree/master/t
 ### Kolokwium
 
 1. Proszę [wypełnić ankietę](https://docs.google.com/forms/d/e/1FAIpQLSfGnkzx68qbyCn8-qXs7Bs2VwlxcRwSUScz2F6qmZVhS_yapA/viewform?usp=publish-editor)
+2. Pytania na kolokwium znajdują się [tutaj](https://github.com/filipsPL/CADD-PW/tree/master/testy/2026-27/3-pymol/out) - proszę znaleźć właściwy zestaw po numerze indeksu.
 
 ## Koniec
 * [Wykład końcowy](https://filipspl.github.io/CADD-PW/koniec.html)
